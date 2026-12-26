@@ -352,10 +352,27 @@ class TorTransport(
         }
     }
 
-    /** Opens a stream to the partner for a call: a signed request, then the connection is the call's. */
+    /**
+     * Opens a stream to the partner for a call: a signed request, then the connection is the call's. Takes over the open
+     * connection when there is one (messages and pings keep it warm), so the call connects at once; otherwise opens one.
+     */
     fun openStream(onionHost: String, path: String, body: ByteArray, timeoutMs: Int): Stream {
         if (!ready || !ONION.matches(onionHost)) throw IOException("tor not ready")
-        val link = connect(onionHost, timeoutMs)
+        synchronized(links) { links.remove(onionHost) }?.let { open ->
+            try {
+                open.socket.soTimeout = REUSED_TIMEOUT_MS
+                return stream(open, path, body)
+            } catch (refused: Refused) {
+                // Their phone answered and said no: a new connection would hear the same.
+                throw refused
+            } catch (stale: IOException) {
+                // The circuit went away meanwhile: open a new connection below.
+            }
+        }
+        return stream(connect(onionHost, timeoutMs), path, body)
+    }
+
+    private fun stream(link: Link, path: String, body: ByteArray): Stream {
         try {
             exchange(link, path, body)
             // (A LocalSocket can't say whether it's closed: the link keeps its own flag.)
@@ -420,24 +437,10 @@ class TorTransport(
      * the certificate must match [host]. Throws on any failure.
      */
     fun fetch(host: String, path: String, maxBytes: Int, userAgent: String): ByteArray {
-        if (!ready) throw IOException("tor not ready")
-        val raw = connectTo(socksPath)
-        try {
-            raw.soTimeout = FETCH_TIMEOUT_MS
-            val rawIn = BufferedInputStream(raw.inputStream)
-            socks(rawIn, raw.outputStream, host, 443)
-            // TLS by hand (TlsStreams): no SSLSocket can sit on a Unix socket. Same checks: a trusted chain for [host].
-            val tls = TlsStreams(host, 443, rawIn, raw.outputStream)
-            tls.handshake()
-            // HTTP/1.0: the reply is the plain body, ending when the server closes the connection.
-            tls.output.apply {
-                write("GET $path HTTP/1.0\r\nHost: $host\r\nUser-Agent: $userAgent\r\nAccept: image/png\r\n\r\n".toByteArray(Charsets.US_ASCII))
-                flush()
-            }
-            val input = BufferedInputStream(tls.input)
-            val status = line(input) ?: throw EOFException()
-            if (!status.matches(Regex("HTTP/1\\.[01] 200 .*"))) throw IOException("fetch refused: ${status.take(16)}")
-            val length = headers(input)["content-length"]?.toIntOrNull()
+        get(host, path, userAgent, "image/png").use { reply ->
+            if (reply.status != 200) throw IOException("fetch refused: ${reply.status}")
+            val input = reply.body
+            val length = reply.headers["content-length"]?.toIntOrNull()
             if (length != null) {
                 if (length !in 1..maxBytes) throw IOException("file too large")
                 return read(input, length)
@@ -451,8 +454,44 @@ class TorTransport(
                 if (body.size() > maxBytes) throw IOException("file too large")
             }
             return body.toByteArray()
-        } finally {
+        }
+    }
+
+    /** A public server's answer, read as it comes: [status], [headers] (names in lower case), then the [body]. */
+    class Reply internal constructor(val status: Int, val headers: Map<String, String>, val body: InputStream, private val socket: LocalSocket) : Closeable {
+        override fun close() {
+            runCatching { socket.close() }
+        }
+    }
+
+    /**
+     * HTTPS GET of a public file through Tor, streamed, from byte [from] on (a Range request) for a big file that comes
+     * in several goes (the pet's brain). As [fetch]: the name goes to Tor, the certificate must match [host]. Any
+     * status comes back, redirects too, for the caller to judge; a read that waits 30 s fails. Close it when done.
+     */
+    fun get(host: String, path: String, userAgent: String, accept: String, from: Long = 0): Reply {
+        if (!ready) throw IOException("tor not ready")
+        val raw = connectTo(socksPath)
+        try {
+            raw.soTimeout = FETCH_TIMEOUT_MS
+            val rawIn = BufferedInputStream(raw.inputStream)
+            socks(rawIn, raw.outputStream, host, 443)
+            // TLS by hand (TlsStreams): no SSLSocket can sit on a Unix socket. Same checks: a trusted chain for [host].
+            val tls = TlsStreams(host, 443, rawIn, raw.outputStream)
+            tls.handshake()
+            // HTTP/1.0: the reply is the plain body (never chunked), ending when the server closes the connection.
+            val range = if (from > 0) "Range: bytes=$from-\r\n" else ""
+            tls.output.apply {
+                write("GET $path HTTP/1.0\r\nHost: $host\r\nUser-Agent: $userAgent\r\nAccept: $accept\r\n$range\r\n".toByteArray(Charsets.US_ASCII))
+                flush()
+            }
+            val input = BufferedInputStream(tls.input)
+            val status = line(input) ?: throw EOFException()
+            val code = STATUS.matchEntire(status)?.groupValues?.get(1)?.toInt() ?: throw IOException("not http: ${status.take(16)}")
+            return Reply(code, headers(input), input, raw)
+        } catch (failed: Exception) {
             raw.close()
+            throw failed
         }
     }
 
@@ -586,6 +625,7 @@ class TorTransport(
         const val REUSED_TIMEOUT_MS = 10_000
         const val FETCH_TIMEOUT_MS = 30_000
         val ONION = Regex("[a-z2-7]{56}\\.onion")
+        val STATUS = Regex("HTTP/1\\.[01] (\\d{3})(?: .*)?")
 
         fun line(input: InputStream): String? {
             val out = ByteArrayOutputStream()
