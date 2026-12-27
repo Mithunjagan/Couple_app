@@ -134,6 +134,7 @@ import app.pocketcalc.ui.theme.InkIcon
 import app.pocketcalc.ui.theme.InkIcons
 import app.pocketcalc.ui.theme.Key
 import app.pocketcalc.ui.theme.LocalCalm
+import app.pocketcalc.ui.theme.Looks
 import app.pocketcalc.ui.theme.Palette
 import app.pocketcalc.ui.theme.PrimaryButton
 import app.pocketcalc.ui.theme.Spot
@@ -1250,7 +1251,7 @@ private fun Composer(
                 hint = if (enabled) "Say something" else "Pair first",
                 enabled = enabled,
                 textSizeSp = 17f,
-                hintColor = 0xFFCDB4C8.toInt(),
+                hintColor = if (Looks.now.id == 0) 0xFFCDB4C8.toInt() else null,
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
             )
         }

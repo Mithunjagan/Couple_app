@@ -1,6 +1,7 @@
 package app.pocketcalc.ui.theme
 
 import android.content.Context
+import android.content.res.Configuration
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -97,10 +98,21 @@ object Looks {
     private const val THEME = "theme"
     private const val STYLE = "style"
     private const val AUTO = "auto_dark"
+    // What a light phone starts on: Strawberry Milk, whose dark pair is the first look.
+    private const val LIGHT_START = 8
 
-    /** The look you picked. [now] may differ: a light one hands over to its dark pair after dark. */
-    var picked by mutableStateOf(LookBook.Plum)
-        private set
+    /**
+     * The look you picked or, until you pick one, the phone's: the first look when the phone is dark, Strawberry Milk
+     * when it's light. [now] may differ: a light one hands over to its dark pair after dark.
+     */
+    val picked: Look get() = chosen ?: if (phoneDark) LookBook.Plum else lightStart
+
+    // Null until a look is tapped; from then on the phone's light or dark no longer changes it.
+    private var chosen by mutableStateOf<Look?>(null)
+    private val lightStart = LookBook.of(LIGHT_START)
+
+    /** Whether the phone is set to dark: read at [load], then kept up to date by [AppTheme]. */
+    internal var phoneDark by mutableStateOf(true)
 
     /** The pen you picked, or null for whichever each look comes with. */
     var pen by mutableStateOf<Pen?>(null)
@@ -126,13 +138,17 @@ object Looks {
 
     fun load(context: Context) {
         val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-        picked = LookBook.of(prefs.getInt(THEME, 0))
+        chosen = if (prefs.contains(THEME)) LookBook.of(prefs.getInt(THEME, 0)) else null
+        phoneDark = isDark(context.resources.configuration)
         pen = Pen.entries.getOrNull(prefs.getInt(STYLE, -1))
         dimsAfterDark = prefs.getBoolean(AUTO, false)
     }
 
+    /** A phone that doesn't say keeps the first look. */
+    internal fun isDark(config: Configuration) = (config.uiMode and Configuration.UI_MODE_NIGHT_MASK) != Configuration.UI_MODE_NIGHT_NO
+
     fun pick(context: Context, look: Look) {
-        picked = look
+        chosen = look
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putInt(THEME, look.id).apply()
     }
 

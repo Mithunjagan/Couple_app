@@ -11,7 +11,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.viewinterop.AndroidView
+import app.pocketcalc.ui.theme.Looks
+import app.pocketcalc.ui.theme.Palette
 import android.content.Context
 import android.view.autofill.AutofillValue
 
@@ -32,8 +35,13 @@ fun PrivateTextField(
     singleLine: Boolean = true,
     textSizeSp: Float = 18f,
     enabled: Boolean = true,
-    hintColor: Int = 0xFF7D6F8E.toInt(),
+    // Null for the look's own: what's typed must show on light paper too. The first look keeps the colours it always had.
+    textColor: Int? = null,
+    hintColor: Int? = null,
 ) {
+    val first = Looks.now.id == 0
+    val ink = textColor ?: if (first) PLAIN_TEXT else Palette.Text.toArgb()
+    val hintInk = hintColor ?: if (first) PLAIN_HINT else Palette.TextFaint.toArgb()
     val latestOnValueChange by rememberUpdatedState(onValueChange)
     AndroidView(
         modifier = modifier,
@@ -54,8 +62,6 @@ fun PrivateTextField(
                 }
                 setHint(hint)
                 textSize = textSizeSp
-                setTextColor(Color.WHITE)
-                setHintTextColor(hintColor)
                 runCatching { typeface = androidx.core.content.res.ResourcesCompat.getFont(context, app.pocketcalc.R.font.nunito) }
                 background = null
                 setText(value)
@@ -70,9 +76,16 @@ fun PrivateTextField(
             if (field.text.toString() != value) field.setText(value)
             field.hint = hint
             field.isEnabled = enabled
+            // Here rather than once at the start, so a new look repaints a field that's already open.
+            field.setTextColor(ink)
+            field.setHintTextColor(hintInk)
         },
     )
 }
+
+/** The fields' colours before there were looks: the first look keeps them, and so do the covers, whatever the look. */
+internal const val PLAIN_TEXT = Color.WHITE
+internal const val PLAIN_HINT = 0xFF7D6F8E.toInt()
 
 /**
  * A field no password manager is ever asked about. "Not important for autofill" is only advice (Android 14 and later may

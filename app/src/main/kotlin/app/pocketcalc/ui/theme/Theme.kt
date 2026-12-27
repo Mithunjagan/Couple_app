@@ -10,10 +10,12 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.foundation.background
 import androidx.compose.ui.text.ExperimentalTextApi
 import androidx.compose.ui.text.TextStyle
@@ -121,6 +123,9 @@ private val Type = Typography().run {
 /** The app's look, and [LocalCalm] for every screen (the phone's "Remove animations"). */
 @Composable
 fun AppTheme(content: @Composable () -> Unit) {
+    // Until a look is picked the app follows the phone's light or dark, also when it changes while the app is open.
+    val phoneDark = Looks.isDark(LocalConfiguration.current)
+    SideEffect { Looks.phoneDark = phoneDark }
     // Evening comes while the app is open too.
     LaunchedEffect(Looks.dimsAfterDark) {
         while (true) {
