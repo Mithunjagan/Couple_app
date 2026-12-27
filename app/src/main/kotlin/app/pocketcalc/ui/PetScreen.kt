@@ -192,7 +192,7 @@ private const val WOBBLES = 48
 private const val THINKING_AFTER_MS = 300L
 /** Her screen's frame pacing: 60 a second while something's happening, 30 while she's idle (a little slack each). */
 private const val BUSY_FRAME_NS = 14_700_000L
-private const val IDLE_FRAME_NS = 31_000_000L
+internal const val IDLE_FRAME_NS = 31_000_000L
 /** The 3D Mochi's height (feet to ear tips) as a share of the 2D art's height, so the two match. */
 private const val MOCHI_3D_HEIGHT = 0.88f
 

@@ -68,6 +68,9 @@ internal fun PetFigure(species: Species?, modifier: Modifier, motion: BunnyMotio
                     } else {
                         withFrameNanos { it }
                     }
+                    // Just being herself (breathing, ears), 30 frames a second are plenty, as in her room: a 120 Hz
+                    // screen needn't redraw her 120 times. Anything happening (a hop, a tap) runs every frame.
+                    if (last >= 0 && !motion.busy && now - last < IDLE_FRAME_NS) continue
                     if (last >= 0) motion.advance(((now - last) / 1e9f).coerceAtMost(0.05f))
                     last = now
                     frame = now
