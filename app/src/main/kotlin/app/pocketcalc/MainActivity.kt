@@ -4,6 +4,8 @@ import android.Manifest
 import android.annotation.SuppressLint
 import android.app.ActivityManager
 import app.pocketcalc.ui.theme.AppTheme
+import app.pocketcalc.ui.theme.Looks
+import app.pocketcalc.ui.theme.Palette
 import app.pocketcalc.media.MediaCache
 import app.pocketcalc.media.PeekAlert
 import app.pocketcalc.media.VoicePlayer
@@ -36,6 +38,7 @@ import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
 import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
@@ -43,6 +46,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
@@ -177,6 +181,7 @@ class MainActivity : ComponentActivity() {
             if (Build.VERSION.SDK_INT >= 33) setRecentsScreenshotEnabled(false)
         }
 
+        Looks.load(this)
         secretCode = DeviceStores.secretCode(this)
         codeIsSet = secretCode.isSet
         disguise = Disguise.current(this)
@@ -205,6 +210,14 @@ class MainActivity : ComponentActivity() {
                     importingChats -> Screen.IMPORT
                     showingSettings -> Screen.SETTINGS
                     else -> Screen.HOME
+                }
+                // Dark clock and battery on a light look; the cover and the welcome are always black.
+                val paperBehind = Palette.light && screen != Screen.COVER && screen != Screen.WELCOME
+                SideEffect {
+                    WindowCompat.getInsetsController(window, window.decorView).run {
+                        isAppearanceLightStatusBars = paperBehind
+                        isAppearanceLightNavigationBars = paperBehind
+                    }
                 }
                 // Saving a photo or a backup out of the vault asks for the cover's code, counted like a try at the cover.
                 CompositionLocalProvider(LocalAppGate provides gate) {

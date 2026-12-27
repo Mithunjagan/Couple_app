@@ -131,7 +131,7 @@ internal fun VoiceContent(uid: String, mine: Boolean) {
     val progress = playing?.takeIf { it.uid == uid }?.progress
     val shown by animateFloatAsState(progress ?: 0f, tween(120), label = "progress")
     val line = if (mine) Palette.Ink else Palette.Text
-    val filled = if (mine) Palette.Ink else Palette.Rose
+    val filled = if (mine) Palette.Ink else Palette.RoseText
     val bars = remember(attachment?.wave) { Waveform.decode(attachment?.wave.orEmpty()) }
     val ink = rememberInk()
     val moves = rememberMoves()

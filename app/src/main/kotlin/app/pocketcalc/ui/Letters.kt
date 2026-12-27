@@ -124,7 +124,7 @@ internal fun LettersCard(
             }
             SecondaryButton("Cancel", Modifier.fillMaxWidth(), color = Palette.TextDim) { writing = false }
         } else {
-            SecondaryButton("✉️  Write a letter", Modifier.fillMaxWidth(), enabled = canShare, color = Palette.Rose) { writing = true }
+            SecondaryButton("✉️  Write a letter", Modifier.fillMaxWidth(), enabled = canShare, color = Palette.RoseText) { writing = true }
         }
     }
     reading?.let { LetterDialog(it) { reading = null } }
@@ -146,7 +146,7 @@ private fun Envelope(title: String, detail: String, sealed: Boolean, fresh: Bool
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
             Text(title, color = Palette.Text, fontWeight = FontWeight.Bold, fontSize = 15.sp)
-            Text(detail, color = if (fresh) Palette.Rose else Palette.TextDim, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+            Text(detail, color = if (fresh) Palette.RoseText else Palette.TextDim, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
         }
     }
 }

@@ -45,7 +45,7 @@ private fun Working(text: String) {
         delay(12_000)
         slow = true
     }
-    CircularProgressIndicator(color = Palette.Rose, strokeWidth = 3.dp, modifier = Modifier.size(36.dp))
+    CircularProgressIndicator(color = Palette.RoseText, strokeWidth = 3.dp, modifier = Modifier.size(36.dp))
     Text(text, color = Palette.TextDim, fontSize = 14.sp)
     if (slow) {
         Text(

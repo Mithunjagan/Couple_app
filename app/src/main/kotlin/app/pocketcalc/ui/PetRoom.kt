@@ -17,6 +17,9 @@ import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
 import androidx.compose.ui.unit.dp
+import app.pocketcalc.ui.theme.Look
+import app.pocketcalc.ui.theme.Looks
+import app.pocketcalc.ui.theme.mix
 
 /** Mochi's room and the panel under it, by day (6:00 to 18:59) and by night, with the design's colours. */
 internal class RoomColors(
@@ -62,6 +65,45 @@ internal val NightRoom = RoomColors(
     panelText = Color(0xFFFFF3EA), track = Color(0xFF4C3754), full = Color(0xFFFF9DB0), meter = Color(0xFF7FD6CE),
     button = Color(0xFF46314D), buttonText = Color(0xFFFFF3EA), menu = Color(0xFF2A1B30), link = Color(0xFF8FE0D8),
     ink = Color(0xFFFFF3EA), day = false,
+)
+
+/**
+ * Her room repainted for the look in use: the first look keeps [DayRoom] and [NightRoom] as designed. By day it's always
+ * bright, whatever the look; by night a dark look goes dark, and a light one keeps its lamps on.
+ */
+internal fun roomFor(day: Boolean): RoomColors {
+    val look = Looks.now
+    if (look.id == 0) return if (day) DayRoom else NightRoom
+    return painted.getOrPut(look.id * 2 + if (day) 1 else 0) { if (day || look.light) brightRoom(look, day) else darkRoom(look) }
+}
+
+private val painted = HashMap<Int, RoomColors>()
+
+private fun brightRoom(look: Look, day: Boolean): RoomColors {
+    val ink = if (look.light) look.text else look.ink
+    // By lamplight the same paint looks a shade deeper, not greyer.
+    val wall = if (day) look.wall else mix(look.wall, look.hero, 0.45f)
+    val panel = if (day) look.cream else look.night
+    return RoomColors(
+        wall = wall, title = ink, subtitle = mix(ink, wall, 0.28f), wood = mix(Color(0xFFFFF7EC), wall, 0.18f),
+        wainscot = if (look.light) mix(look.hero, look.line, 0.09f) else mix(wall, look.rose, 0.32f), floor = mix(DayRoom.floor, wall, 0.12f), joint = mix(DayRoom.joint, wall, 0.08f),
+        sky = if (day) DayRoom.sky else NightRoom.sky,
+        rug = look.rug, rugDots = mix(look.rug, Color.White, 0.62f), jarGlass = DayRoom.jarGlass, panel = panel,
+        panelText = ink, track = mix(panel, ink, 0.14f),
+        full = if (look.light) look.rose else mix(look.heart, look.ink, 0.12f),
+        meter = if (look.light) look.mint else mix(look.mint, look.ink, 0.42f),
+        button = mix(panel, look.rose, 0.22f), buttonText = ink, menu = panel,
+        link = if (look.light) look.mintText else mix(look.mint, look.ink, 0.62f),
+        ink = if (look.light) look.line else mix(look.ink, wall, 0.3f), day = day,
+    )
+}
+
+private fun darkRoom(look: Look) = RoomColors(
+    wall = look.hero, title = look.text, subtitle = look.dim, wood = mix(look.high, Color(0xFFC08A6A), 0.45f),
+    wainscot = mix(look.hero, look.night, 0.55f), floor = mix(look.night, Color(0xFF9A6A50), 0.42f), joint = mix(look.night, Color(0xFF9A6A50), 0.26f),
+    sky = mix(NightRoom.sky, look.night, 0.35f), rug = mix(look.rug, look.night, 0.35f), rugDots = mix(look.rug, look.text, 0.6f),
+    jarGlass = NightRoom.jarGlass, panel = look.night, panelText = look.text, track = look.divider, full = look.rose, meter = look.mint,
+    button = look.high, buttonText = look.text, menu = look.night, link = look.mintText, ink = look.line, day = false,
 )
 
 /** How far above the panel her feet stand, and how big she's drawn (ears to feet is about 87% of it). */

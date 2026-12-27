@@ -53,6 +53,7 @@ import app.pocketcalc.together.SharedItem
 import app.pocketcalc.ui.theme.AppIcons
 import app.pocketcalc.ui.theme.Field
 import app.pocketcalc.ui.theme.GlassCard
+import app.pocketcalc.ui.theme.Looks
 import app.pocketcalc.ui.theme.LoveGradient
 import app.pocketcalc.ui.theme.Palette
 import app.pocketcalc.ui.theme.PrimaryButton
@@ -81,7 +82,7 @@ internal fun ThisOrThatCard(options: Pair<String, String>, mine: Int?, theirs: I
                 mine == theirs -> "You matched! 💞"
                 else -> "Opposites attract 😄"
             },
-            color = if (mine != null && mine == theirs) Palette.Rose else Palette.TextDim,
+            color = if (mine != null && mine == theirs) Palette.RoseText else Palette.TextDim,
             fontSize = 14.sp,
             fontWeight = FontWeight.SemiBold,
         )
@@ -106,12 +107,12 @@ private fun Choice(text: String, picked: Boolean, partner: Boolean, enabled: Boo
             .padding(8.dp),
     ) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(text, color = Palette.Text, fontWeight = FontWeight.ExtraBold, fontSize = 16.sp, textAlign = TextAlign.Center)
+            Text(text, color = if (picked && Looks.now.id != 0) Palette.Ink else Palette.Text, fontWeight = FontWeight.ExtraBold, fontSize = 16.sp, textAlign = TextAlign.Center)
             // Under the option, never over it: which one your partner chose.
             if (partner) {
                 Text(
                     "partner's pick",
-                    color = Palette.Night,
+                    color = if (Palette.light) Palette.TealInk else Palette.Night,
                     fontSize = 10.sp,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(top = 3.dp).clip(RoundedCornerShape(8.dp)).background(Palette.Mint).padding(horizontal = 6.dp, vertical = 1.dp),
@@ -180,7 +181,7 @@ internal fun BucketCard(
                         .clip(CircleShape)
                         .background(Palette.Mint.copy(alpha = check))
                         .border(2.dp, if (ticked) Palette.Mint else Palette.TextFaint, CircleShape),
-                ) { if (ticked) Icon(AppIcons.Check, "Done", tint = Palette.Night, modifier = Modifier.size(18.dp)) }
+                ) { if (ticked) Icon(AppIcons.Check, "Done", tint = if (Palette.light) Palette.TealInk else Palette.Night, modifier = Modifier.size(18.dp)) }
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f)) {
                     Text(
@@ -211,7 +212,7 @@ internal fun BucketCard(
                     }
                     .clip(CircleShape)
                     .background(if (canShare && draft.isNotBlank()) LoveGradient else SolidColor(Palette.GlassHigh)),
-            ) { Icon(AppIcons.Plus, "Add", tint = Color.White, modifier = Modifier.size(24.dp)) }
+            ) { Icon(AppIcons.Plus, "Add", tint = if (canShare && draft.isNotBlank()) Palette.OnRose else Palette.Bright, modifier = Modifier.size(24.dp)) }
         }
     }
 }

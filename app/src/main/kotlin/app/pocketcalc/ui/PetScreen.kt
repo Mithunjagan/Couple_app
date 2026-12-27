@@ -175,7 +175,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-private val Card = Palette.Glass
+private val Card get() = Palette.Glass
 private const val DOUBLE_TAP_MS = 320L
 /** Her words appear this fast, one character at a time (her mouth moves meanwhile). */
 private const val TYPE_MS = 35L
@@ -623,7 +623,7 @@ fun PetScreen(onBack: () -> Unit) {
         }
     }
 
-    val colors = if (Daylight.isDay(hour)) DayRoom else NightRoom
+    val colors = roomFor(Daylight.isDay(hour))
     Box(
         Modifier
             .fillMaxSize()
@@ -1168,7 +1168,7 @@ private fun PetNames(petName: String, keepsakes: Int, onForgetKeepsakes: suspend
                     }
                 } else if (!confirming) {
                     app.pocketcalc.ui.theme.PrimaryButton("Save", Modifier.fillMaxWidth()) { inVault({ it.names = Names(you, partner) }) { onClose() } }
-                    app.pocketcalc.ui.theme.SecondaryButton("Forget everything", Modifier.fillMaxWidth(), color = Palette.Rose) { confirming = true }
+                    app.pocketcalc.ui.theme.SecondaryButton("Forget everything", Modifier.fillMaxWidth(), color = Palette.RoseText) { confirming = true }
                 } else {
                     Text(
                         "$petName forgets what she's learned about you two, the words you taught her, your likes and dislikes, and these nicknames. " +
@@ -1184,7 +1184,7 @@ private fun PetNames(petName: String, keepsakes: Int, onForgetKeepsakes: suspend
                     }
                 }
             }
-            problem?.let { Text(it, color = Palette.Rose, fontSize = 14.sp) }
+            problem?.let { Text(it, color = Palette.RoseText, fontSize = 14.sp) }
         }
     }
 }
@@ -1235,7 +1235,7 @@ private fun HideSomething(petName: String, notes: PetNotes.State, onHide: suspen
                     app.pocketcalc.ui.theme.Field(error = chars > PetNotes.MAX_CHARS) {
                         PrivateTextField(value = text, onValueChange = { text = it.take(PetNotes.MAX_CHARS * 2) }, hint = "A short note", singleLine = false, modifier = Modifier.fillMaxWidth())
                     }
-                    Text("$chars / ${PetNotes.MAX_CHARS}", color = if (chars > PetNotes.MAX_CHARS) Palette.Rose else Palette.TextDim, fontSize = 12.sp)
+                    Text("$chars / ${PetNotes.MAX_CHARS}", color = if (chars > PetNotes.MAX_CHARS) Palette.RoseText else Palette.TextDim, fontSize = 12.sp)
                 }
                 val words = if (kind == Hidden.NOTE) PetNotes.clean(text) else null
                 val ready = !busy && (kind != Hidden.NOTE || (words != null && chars <= PetNotes.MAX_CHARS))
@@ -1247,7 +1247,7 @@ private fun HideSomething(petName: String, notes: PetNotes.State, onHide: suspen
                     }
                 }
             }
-            problem?.let { Text(it, color = Palette.Rose, fontSize = 14.sp) }
+            problem?.let { Text(it, color = Palette.RoseText, fontSize = 14.sp) }
         }
     }
 }
@@ -1325,7 +1325,7 @@ private fun Adopt(canAdopt: Boolean, bunny: Bunny?, onBack: () -> Unit, onAdopt:
         verticalArrangement = Arrangement.spacedBy(14.dp),
         modifier = Modifier.fillMaxSize().safeDrawingPadding().verticalScroll(rememberScrollState()).padding(16.dp),
     ) {
-        Text("Adopt a pet together", color = Color.White, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 8.dp))
+        Text("Adopt a pet together", color = Palette.Bright, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(top = 8.dp))
         Text("You both feed it, play with it and hug it. Every bit of care earns love points; it levels up and grows with them, and never dies.", color = Palette.TextDim)
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val cell = (maxWidth - 24.dp) / 3

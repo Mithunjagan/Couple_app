@@ -33,6 +33,7 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -68,6 +69,8 @@ import app.pocketcalc.chat.VanishRoom
 import app.pocketcalc.media.Photos
 import app.pocketcalc.ui.theme.AppIcons
 import app.pocketcalc.ui.theme.InkCream
+import app.pocketcalc.ui.theme.Looks
+import app.pocketcalc.ui.theme.mix
 import app.pocketcalc.ui.theme.LocalCalm
 import app.pocketcalc.ui.theme.Palette
 import app.pocketcalc.ui.theme.RoundIcon
@@ -83,8 +86,9 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-private val Dark = Color(0xFF17101C)
-private val Haze = Color(0xFF2E2338)
+// The look's own dark, darker still. (A light look hands over to its dark pair in here: Looks.lightsOut.)
+private val Dark get() = if (Looks.now.id == 0) Color(0xFF17101C) else mix(Palette.Night, Color.Black, 0.42f)
+private val Haze get() = if (Looks.now.id == 0) Color(0xFF2E2338) else mix(Palette.Glass, Color.Black, 0.2f)
 /** The last moments of a message: it crumbles into dust. */
 private const val DUST_MS = 900L
 
@@ -95,6 +99,11 @@ private const val DUST_MS = 900L
  */
 @Composable
 internal fun VanishScreen(chat: Messenger, partner: String, online: Boolean, onLeave: () -> Unit) {
+    // The lights go off when you come in, and on again when you leave.
+    DisposableEffect(Unit) {
+        Looks.lightsOut()
+        onDispose { Looks.lightsOn() }
+    }
     val room = chat.vanish
     val messages by room.messages.collectAsState()
     val scope = rememberCoroutineScope()

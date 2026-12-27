@@ -49,6 +49,7 @@ import app.pocketcalc.disguise.PutDownLock
 import app.pocketcalc.media.PeekAlert
 import app.pocketcalc.ui.theme.GlassCard
 import app.pocketcalc.ui.theme.GlowBackground
+import app.pocketcalc.ui.theme.Looks
 import app.pocketcalc.ui.theme.LoveGradient
 import app.pocketcalc.ui.theme.Palette
 import app.pocketcalc.ui.theme.ScreenTitle
@@ -79,6 +80,11 @@ fun SettingsScreen(
     onPutDownLock: (Boolean) -> Unit,
     onBack: () -> Unit,
 ) {
+    var choosingLook by remember { mutableStateOf(false) }
+    if (choosingLook) {
+        LookScreen(onBack = { choosingLook = false })
+        return
+    }
     BackHandler(onBack = onBack)
     val backups = rememberBackups(onRestored)
     val context = LocalContext.current
@@ -186,6 +192,8 @@ fun SettingsScreen(
 
                 SectionLabel("Look & data")
                 GlassCard(Modifier.fillMaxWidth(), padding = 6.dp) {
+                    Setting("Theme", "${Looks.picked.name}, drawn in ${Looks.hand.label.lowercase()}. Tap to change either.", onClick = { choosingLook = true })
+                    Divider()
                     Setting(
                         "Welcome video",
                         if (hasCustomVideo) "Your own video plays once when you open the app." else "The eyes play once when you open the app.",
@@ -246,11 +254,11 @@ private fun DisguiseTile(option: Disguise, selected: Boolean, modifier: Modifier
             contentAlignment = Alignment.Center,
             modifier = Modifier.size(56.dp).clip(RoundedCornerShape(16.dp)).background(if (selected) LoveGradient else androidx.compose.ui.graphics.SolidColor(Palette.Glass)),
         ) {
-            Image(painterResource(option.statusIcon), null, colorFilter = ColorFilter.tint(Color.White), modifier = Modifier.size(28.dp))
+            Image(painterResource(option.statusIcon), null, colorFilter = ColorFilter.tint(if (selected) Palette.OnRose else Palette.Bright), modifier = Modifier.size(28.dp))
         }
         Spacer(Modifier.height(8.dp))
         Text(stringResource(option.label), color = Palette.Text, fontWeight = FontWeight.Bold)
-        Text(if (selected) "In use" else "Tap to use", color = if (selected) Palette.Rose else Palette.TextFaint, fontSize = 12.sp)
+        Text(if (selected) "In use" else "Tap to use", color = if (selected) Palette.RoseText else Palette.TextFaint, fontSize = 12.sp)
     }
 }
 
@@ -292,7 +300,7 @@ private fun Status(name: String, on: Boolean, fix: String, onFix: () -> Unit) {
         } else {
             Text(
                 fix,
-                color = Color.White,
+                color = Palette.OnRose,
                 fontWeight = FontWeight.Bold,
                 fontSize = 14.sp,
                 modifier = Modifier.press(onClick = onFix).clip(RoundedCornerShape(14.dp)).background(LoveGradient).padding(horizontal = 14.dp, vertical = 7.dp),

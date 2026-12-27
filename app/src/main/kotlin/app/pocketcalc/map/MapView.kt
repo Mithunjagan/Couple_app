@@ -86,7 +86,7 @@ class MapState(lat: Double, lon: Double, zoom: Float) {
 }
 
 /** Where no tile has loaded yet: the land's own colour, so the map fills in without flashing. */
-private val Background = Color(MapInk.LAND)
+private val Background get() = MapTint.land()
 // OSM tiles are 256 px; drawn a little smaller than 256 dp they stay sharper on dense screens.
 private const val TILE_DP = 200
 
@@ -207,6 +207,7 @@ private fun neededTiles(state: MapState, size: IntSize, tilePx: Float): Set<Tile
 
 private fun DrawScope.drawTiles(state: MapState, tiles: Tiles, tilePx: Float) {
     val scale = state.scale(tilePx)
+    val tint = MapTint.now()
     forEachVisible(state, size.width.toInt(), size.height.toInt(), tilePx) { key, tx, ty ->
         val tileWorld = 256.0 / (1 shl key.z)
         val left = size.width / 2.0 + (tx * tileWorld - state.centerX) * scale
@@ -217,22 +218,22 @@ private fun DrawScope.drawTiles(state: MapState, tiles: Tiles, tilePx: Float) {
         val dst = IntSize((left + tileWorld * scale).roundToInt() - l, (top + tileWorld * scale).roundToInt() - t)
         val image = tiles.cached(key)
         if (image != null) {
-            drawImage(image, IntOffset.Zero, IntSize(image.width, image.height), IntOffset(l, t), dst)
+            drawImage(image, IntOffset.Zero, IntSize(image.width, image.height), IntOffset(l, t), dst, colorFilter = tint)
         } else {
-            drawFromParent(tiles, key, IntOffset(l, t), dst)
+            drawFromParent(tiles, key, IntOffset(l, t), dst, tint)
         }
     }
 }
 
 /** While a tile loads, a blurry enlarged piece of a coarser tile already in memory beats a blank square. */
-private fun DrawScope.drawFromParent(tiles: Tiles, key: TileKey, at: IntOffset, dst: IntSize) {
+private fun DrawScope.drawFromParent(tiles: Tiles, key: TileKey, at: IntOffset, dst: IntSize, tint: ColorFilter?) {
     for (up in 1..4) {
         if (key.z - up < 0) return
         val parent: ImageBitmap = tiles.cached(TileKey(key.z - up, key.x shr up, key.y shr up)) ?: continue
         val piece = parent.width shr up
         if (piece == 0) return
         val mask = (1 shl up) - 1
-        drawImage(parent, IntOffset((key.x and mask) * piece, (key.y and mask) * piece), IntSize(piece, piece), at, dst)
+        drawImage(parent, IntOffset((key.x and mask) * piece, (key.y and mask) * piece), IntSize(piece, piece), at, dst, colorFilter = tint)
         return
     }
 }

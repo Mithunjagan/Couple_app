@@ -102,7 +102,7 @@ private fun Badge(icon: ImageVector) {
         Box(
             contentAlignment = Alignment.Center,
             modifier = Modifier.size(72.dp).clip(RoundedCornerShape(24.dp)).background(LoveGradient),
-        ) { Icon(icon, null, tint = Color.White, modifier = Modifier.size(34.dp)) }
+        ) { Icon(icon, null, tint = Palette.OnRose, modifier = Modifier.size(34.dp)) }
     }
 }
 

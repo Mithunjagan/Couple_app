@@ -125,7 +125,7 @@ fun WelcomeVideoScreen(skipLabel: String, onSkip: () -> Unit, onSaved: () -> Uni
                 error != null -> Text(error.orEmpty(), color = Palette.Danger)
                 source != null -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text("Turning your video into characters…", color = Palette.TextDim)
-                    LinearProgressIndicator(progress = { progress }, color = Palette.Rose, trackColor = Palette.Stroke, modifier = Modifier.padding(top = 12.dp))
+                    LinearProgressIndicator(progress = { progress }, color = Palette.RoseText, trackColor = Palette.Stroke, modifier = Modifier.padding(top = 12.dp))
                 }
             }
         }

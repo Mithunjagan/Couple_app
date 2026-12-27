@@ -66,8 +66,8 @@ internal const val INK_LINE_MS = 520f
 internal const val INK_STAGGER_MS = 70f
 private val InkEasing = CubicBezierEasing(0f, 0f, 0.58f, 1f)
 
-/** The ink's colour (cream on the dark screens) and width. */
-val InkCream = Color(0xFFFFF3EA)
+/** The ink's colour (cream on the dark looks, dark on the light ones) and width. */
+val InkCream: Color get() = Looks.now.line
 internal const val INK_WIDTH = 1.8f
 
 /**
@@ -228,6 +228,11 @@ internal fun wobblyLine(points: FloatArray, dy: Float): Path {
  */
 fun Modifier.inkShape(fill: Color, inkColor: Color, ink: Ink?, radius: Dp, seed: Int): Modifier = drawWithCache {
     val r = radius.toPx()
+    val pen = Looks.hand
+    if (pen != Pen.INK) {
+        val draw = penned(pen, size.width, size.height, r, seed, fill, inkColor)
+        return@drawWithCache onDrawBehind { draw(ink) }
+    }
     val step = 9.dp.toPx()
     val jitter = 1.1.dp.toPx()
     val off = 2.5.dp.toPx()

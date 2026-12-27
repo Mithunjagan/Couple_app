@@ -150,13 +150,13 @@ fun CallScreen(state: CallState, onAccept: () -> Unit) {
                 is CallState.Active -> Row(horizontalArrangement = Arrangement.SpaceEvenly, modifier = Modifier.fillMaxWidth()) {
                     CallButton(
                         if (state.muted) AppIcons.MicOff else AppIcons.Mic, if (state.muted) "Unmute" else "Mute",
-                        if (state.muted) SolidColor(Color.White) else SolidColor(Palette.GlassHigh),
+                        if (state.muted) SolidColor(Palette.Bright) else SolidColor(Palette.GlassHigh),
                         tint = if (state.muted) Palette.Night else Palette.Text,
                     ) { Calls.setMuted(!state.muted) }
                     CallButton(AppIcons.HangUp, "Hang up", SolidColor(Palette.Danger)) { Calls.hangUp() }
                     CallButton(
                         AppIcons.Speaker, if (state.speaker) "Earpiece" else "Speaker",
-                        if (state.speaker) SolidColor(Color.White) else SolidColor(Palette.GlassHigh),
+                        if (state.speaker) SolidColor(Palette.Bright) else SolidColor(Palette.GlassHigh),
                         tint = if (state.speaker) Palette.Night else Palette.Text,
                     ) { Calls.setSpeaker(!state.speaker) }
                 }

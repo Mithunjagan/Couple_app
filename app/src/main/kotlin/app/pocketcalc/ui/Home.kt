@@ -61,16 +61,16 @@ import app.pocketcalc.ui.theme.InkCream
 import app.pocketcalc.ui.theme.InkIcon
 import app.pocketcalc.ui.theme.InkIcons
 import app.pocketcalc.ui.theme.LocalCalm
+import app.pocketcalc.ui.theme.Looks
 import app.pocketcalc.ui.theme.Palette
 import app.pocketcalc.ui.theme.Wobble
+import app.pocketcalc.ui.theme.pennedEdge
 import app.pocketcalc.ui.theme.press
 import app.pocketcalc.ui.theme.rememberInk
 import app.pocketcalc.ui.theme.wobblyLine
 import app.pocketcalc.ui.theme.wobblyPath
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.ui.draw.drawWithCache
-import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.drawscope.Stroke
 
 /** The four places of the private space, always one tap away in the bar at the bottom. */
 enum class Tab(val label: String, val icon: Array<String>) {
@@ -137,7 +137,7 @@ fun Home(tab: Tab, onTab: (Tab) -> Unit, page: @Composable (Tab) -> Unit) {
 private fun BottomBar(tab: Tab, petName: String?, sunny: Boolean, onTab: (Tab) -> Unit) {
     val calm = LocalCalm.current
     val background by animateColorAsState(if (sunny) Palette.Cream else Palette.Night, tween(400), label = "bar")
-    val edge = if (sunny) DayLine else InkCream
+    val edge = if (sunny && !Palette.light) DayLine else InkCream
     val blob = remember { Animatable(1f) }
     LaunchedEffect(tab) {
         if (!calm) {
@@ -155,18 +155,15 @@ private fun BottomBar(tab: Tab, petName: String?, sunny: Boolean, onTab: (Tab) -
                 lineTo(0f, size.height)
                 close()
             }
-            val stroke = Stroke(width = 1.78.dp.toPx(), cap = StrokeCap.Round)
-            onDrawBehind {
-                drawPath(fill, background)
-                drawPath(line, edge, style = stroke)
-            }
+            val draw = pennedEdge(Looks.hand, fill, line, edge, -1f, 1.78.dp.toPx())
+            onDrawBehind { draw(background) }
         },
     ) {
         Row(Modifier.fillMaxWidth().height(BarHeight).padding(top = 6.dp)) {
             for (item in Tab.entries) {
                 val selected = item == tab
                 val ink = rememberInk()
-                val idle = if (sunny) DayIdle else TabIdle
+                val idle = if (sunny && !Palette.light) DayIdle else Palette.TextDim
                 Column(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     modifier = Modifier
@@ -208,7 +205,6 @@ private fun BottomBar(tab: Tab, petName: String?, sunny: Boolean, onTab: (Tab) -
     }
 }
 
-// Unselected tabs, on the dark bar and on the cream one over Mochi's sunny room.
-private val TabIdle = Color(0xFFDCC6D6)
+// Unselected tabs on the cream bar over Mochi's sunny room.
 private val DayIdle = Color(0xFF6B4660)
 private val DayLine = Color(0xFFE3C6BA)

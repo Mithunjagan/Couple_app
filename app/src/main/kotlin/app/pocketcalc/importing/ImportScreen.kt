@@ -181,7 +181,7 @@ fun ImportScreen(beforePicker: () -> Unit, onDone: () -> Unit) {
                         deleted = picked?.let { uri ->
                             runCatching { DocumentsContract.deleteDocument(context.contentResolver, uri) }.getOrDefault(false)
                         } ?: false
-                    }) { Text("Delete the export file", color = Color.White) }
+                    }) { Text("Delete the export file", color = Palette.Bright) }
                 }
                 Button(onClick = onDone, modifier = Modifier.fillMaxWidth()) { Text("Done") }
             }
@@ -196,7 +196,7 @@ fun ImportScreen(beforePicker: () -> Unit, onDone: () -> Unit) {
 
 @Composable
 private fun Heading(text: String) {
-    Text(text, color = Color.White, fontSize = 20.sp, modifier = Modifier.padding(top = 12.dp))
+    Text(text, color = Palette.Bright, fontSize = 20.sp, modifier = Modifier.padding(top = 12.dp))
 }
 
 @Composable
@@ -209,7 +209,7 @@ private fun Choice(title: String, detail: String, onClick: () -> Unit) {
             .clickable(onClick = onClick)
             .padding(16.dp),
     ) {
-        Text(title, color = Color.White, fontSize = 17.sp)
+        Text(title, color = Palette.Bright, fontSize = 17.sp)
         Text(detail, color = Color.Gray, fontSize = 13.sp)
     }
 }

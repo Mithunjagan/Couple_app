@@ -105,6 +105,7 @@ import app.pocketcalc.ui.theme.InkCream
 import app.pocketcalc.ui.theme.InkIcon
 import app.pocketcalc.ui.theme.InkIcons
 import app.pocketcalc.ui.theme.InkLine
+import app.pocketcalc.ui.theme.Looks
 import app.pocketcalc.ui.theme.Key
 import app.pocketcalc.ui.theme.LocalCalm
 import app.pocketcalc.ui.theme.Palette
@@ -137,17 +138,20 @@ import kotlinx.coroutines.withContext
 import org.json.JSONObject
 
 /** The things on "Us", each on its own page. */
-private enum class UsPage(val title: String, val icon: Array<String>, val color: Color) {
-    DATES("Dates", InkIcons.Dates, Palette.Mint),
-    PHOTOS("Photos", InkIcons.Photos, Palette.Rose),
-    LETTERS("Letters", InkIcons.Letter, Palette.Butter),
-    BUCKET("Bucket list", InkIcons.Bucket, Palette.Rose),
-    THIS_OR_THAT("This or that", InkIcons.Mountains, Palette.Butter),
-    MOODS("Our moods", InkIcons.Wave, Palette.Mint),
+private enum class UsPage(val title: String, val icon: Array<String>, private val paint: () -> Color) {
+    DATES("Dates", InkIcons.Dates, { Palette.Mint }),
+    PHOTOS("Photos", InkIcons.Photos, { Palette.RoseText }),
+    LETTERS("Letters", InkIcons.Letter, { Palette.ButterLine }),
+    BUCKET("Bucket list", InkIcons.Bucket, { Palette.RoseText }),
+    THIS_OR_THAT("This or that", InkIcons.Mountains, { Palette.ButterLine }),
+    MOODS("Our moods", InkIcons.Wave, { Palette.Mint });
+
+    /** Asked for each time, so it follows the look. */
+    val color: Color get() = paint()
 }
 
 /** The wallpaper's doodles here, a shade darker than the chat's. */
-private val UsDoodle = Color(0xFF3C2944)
+private val UsDoodle get() = if (Looks.now.id == 0) Color(0xFF3C2944) else Palette.Doodle
 
 /**
  * "Us", as in the design: how many days you've been together in big brush numbers, your pet (heart-eyed, alive; tap
@@ -492,8 +496,8 @@ private fun UsHeader(
                 }
             }
             doodle("M12 4v5M12 15v5M4 12h5M15 12h5", 186f, 54f, 10f, 0.9f, Palette.Mint, 2.3f)
-            doodle(HEART, 204f, 108f, -14f, 0.8f, Palette.Rose, 2.6f)
-            doodle("M12 3.500l2.300 5.400 6 .5-4.600 3.800 1.600 5.900-5.400-3.300-5.200 3.500 1.500-6L3.600 9.600l5.900-.6Z", 330f.coerceAtMost(size.width / unit - 40f), 0f, 12f, 0.9f, Palette.Butter, 2.1f)
+            doodle(HEART, 204f, 108f, -14f, 0.8f, Palette.RoseText, 2.6f)
+            doodle("M12 3.500l2.300 5.400 6 .5-4.600 3.800 1.600 5.900-5.400-3.300-5.200 3.500 1.500-6L3.600 9.600l5.900-.6Z", 330f.coerceAtMost(size.width / unit - 40f), 0f, 12f, 0.9f, Palette.ButterLine, 2.1f)
             doodle("M3 13c2-5 4-5 5 0s4 5 5 0 4-5 6-1", 204f, 142f, 0f, 1f, Palette.Mint, 1.9f)
         }
         Column(
@@ -561,7 +565,7 @@ private fun Underline(drawn: Float, modifier: Modifier) {
     Canvas(modifier) {
         val unit = size.width / 142f
         scale(unit, unit, Offset.Zero) {
-            line.draw(this, drawn, Palette.Rose, Stroke(3.33f, cap = StrokeCap.Round, join = StrokeJoin.Round))
+            line.draw(this, drawn, Palette.RoseText, Stroke(3.33f, cap = StrokeCap.Round, join = StrokeJoin.Round))
         }
     }
 }
@@ -593,7 +597,7 @@ private fun QuestionCard(question: String, status: String, action: String, enabl
                         }
                         .inkShape(Palette.Ink, Palette.Ink, ink, 23.dp, seed = 33)
                         .padding(horizontal = 24.dp),
-                ) { Text(action, color = Palette.Text, fontSize = 25.sp, fontFamily = Hand, maxLines = 1) }
+                ) { Text(action, color = Palette.OnInk, fontSize = 25.sp, fontFamily = Hand, maxLines = 1) }
             }
         }
         // A strip of tape holding it to the page.
@@ -705,7 +709,7 @@ private fun MoodFace(mood: DayMood, chosen: Boolean, enabled: Boolean, modifier:
         }
         Text(
             mood.label,
-            color = if (chosen) Palette.Butter else Palette.Text,
+            color = if (chosen) Palette.ButterLine else Palette.Text,
             fontSize = 13.sp, lineHeight = 16.sp, fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false,
             modifier = Modifier.padding(top = 4.dp),
         )
@@ -741,7 +745,7 @@ private fun DashedLine() {
     }
 }
 
-private val DashColor = Color(0xFF8A6A90)
+private val DashColor get() = if (Looks.now.id == 0) Color(0xFF8A6A90) else Palette.TextFaint
 
 /** Each thing's own little move when tapped: hop, pop, fly, wobble, flip, stretch. */
 private val THING_MOVES = mapOf(
@@ -852,7 +856,7 @@ private fun DatesCard(dates: List<SharedItem>, today: LocalDate, canShare: Boole
                 onCancel = { adding = false },
             )
         } else {
-            SecondaryButton("+ Add a date", Modifier.fillMaxWidth(), enabled = canShare, color = Palette.Rose) { adding = true }
+            SecondaryButton("+ Add a date", Modifier.fillMaxWidth(), enabled = canShare, color = Palette.RoseText) { adding = true }
         }
     }
 }
@@ -886,10 +890,10 @@ private fun MoodMonth(moods: List<SharedItem>, today: LocalDate, partner: String
     }
 }
 
-private val MOOD_COLORS = mapOf(
-    DayMood.GREAT to Palette.Butter,
+private val MOOD_COLORS get() = mapOf(
+    DayMood.GREAT to Palette.ButterLine,
     DayMood.GOOD to Palette.Mint,
-    DayMood.OKAY to Color(0xFF8A6A90),
+    DayMood.OKAY to DashColor,
     DayMood.LOW to Palette.Violet,
     DayMood.UPSET to Palette.Rose,
 )
@@ -926,7 +930,7 @@ private fun AddDate(onAdd: (String, LocalDate, Boolean) -> Unit, onCancel: () ->
     }
     Row(verticalAlignment = Alignment.CenterVertically) {
         TextButton(onClick = { picking = true }) {
-            Text(date?.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)) ?: "Pick the date", color = Palette.Rose, fontSize = 20.sp, fontFamily = Hand)
+            Text(date?.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)) ?: "Pick the date", color = Palette.RoseText, fontSize = 20.sp, fontFamily = Hand)
         }
         Checkbox(checked = yearly, onCheckedChange = { yearly = it }, colors = CheckboxDefaults.colors(checkedColor = Palette.Rose, checkmarkColor = Palette.Ink))
         Text("Every year", color = Palette.Text, fontWeight = FontWeight.SemiBold)
@@ -953,7 +957,7 @@ private fun PickDate(onPicked: (LocalDate) -> Unit, onCancel: () -> Unit) {
         confirmButton = {
             TextButton(onClick = {
                 state.selectedDateMillis?.let { onPicked(Instant.ofEpochMilli(it).atZone(ZoneOffset.UTC).toLocalDate()) } ?: onCancel()
-            }) { Text("OK", color = Palette.Rose, fontSize = 22.sp, fontFamily = Hand) }
+            }) { Text("OK", color = Palette.RoseText, fontSize = 22.sp, fontFamily = Hand) }
         },
         dismissButton = { TextButton(onClick = onCancel) { Text("Cancel", color = Palette.TextDim, fontSize = 22.sp, fontFamily = Hand) } },
         colors = pickerColors(),
@@ -982,7 +986,7 @@ private fun pickerColors() = androidx.compose.material3.DatePickerDefaults.color
 @Composable
 private fun Answer(who: String, text: String) {
     Column {
-        Text(who, color = Palette.Rose, fontSize = 20.sp, lineHeight = 22.sp, fontFamily = Hand)
+        Text(who, color = Palette.RoseText, fontSize = 20.sp, lineHeight = 22.sp, fontFamily = Hand)
         Text(text, color = Palette.Text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
     }
 }

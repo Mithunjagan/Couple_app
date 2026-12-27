@@ -255,12 +255,12 @@ fun PairingScreen(startAtSafetyNumber: Boolean, onDone: () -> Unit, beforeShare:
                                     val code = myCode
                                     if (code == null) {
                                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                                            CircularProgressIndicator(color = Palette.Rose, strokeWidth = 3.dp, modifier = Modifier.size(28.dp))
+                                            CircularProgressIndicator(color = Palette.RoseText, strokeWidth = 3.dp, modifier = Modifier.size(28.dp))
                                             Text("Preparing your private address… $torProgress%", color = Palette.TextDim)
                                         }
                                         LinearProgressIndicator(
                                             progress = { torProgress / 100f },
-                                            color = Palette.Rose,
+                                            color = Palette.RoseText,
                                             trackColor = Palette.Stroke,
                                             modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(4.dp)),
                                         )
@@ -339,7 +339,7 @@ fun PairingScreen(startAtSafetyNumber: Boolean, onDone: () -> Unit, beforeShare:
                             Step.Waiting -> {
                                 GlassCard(Modifier.fillMaxWidth()) {
                                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                                        CircularProgressIndicator(color = Palette.Rose, strokeWidth = 3.dp, modifier = Modifier.size(28.dp))
+                                        CircularProgressIndicator(color = Palette.RoseText, strokeWidth = 3.dp, modifier = Modifier.size(28.dp))
                                         Text("Asking their phone…", color = Palette.Text, fontWeight = FontWeight.Bold)
                                     }
                                     Text(
@@ -440,13 +440,13 @@ private fun SafetyNumber(number: String?, onMatch: () -> Unit, onMismatch: () ->
         fontSize = 15.sp,
     )
     if (number == null) {
-        CircularProgressIndicator(color = Palette.Rose)
+        CircularProgressIndicator(color = Palette.RoseText)
         return
     }
     // 12 groups of 5 digits, 3 per line, as Signal shows it.
     GlassCard(Modifier.fillMaxWidth()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Icon(AppIcons.Lock, null, tint = Palette.Rose, modifier = Modifier.size(18.dp))
+            Icon(AppIcons.Lock, null, tint = Palette.RoseText, modifier = Modifier.size(18.dp))
             Text("  Your safety number", color = Palette.TextDim, fontWeight = FontWeight.Bold, fontSize = 14.sp)
         }
         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxWidth()) {

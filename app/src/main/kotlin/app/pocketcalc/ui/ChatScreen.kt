@@ -139,6 +139,7 @@ import app.pocketcalc.ui.theme.PrimaryButton
 import app.pocketcalc.ui.theme.Spot
 import app.pocketcalc.ui.theme.inkCard
 import app.pocketcalc.ui.theme.inkHeader
+import app.pocketcalc.ui.theme.penBubble
 import app.pocketcalc.ui.theme.inkShape
 import app.pocketcalc.ui.theme.moved
 import app.pocketcalc.ui.theme.press
@@ -765,7 +766,7 @@ private fun Header(title: String, status: ChatStatus?, canCall: Boolean, onRenam
                 Text(
                     line,
                     color = when (line) {
-                        TYPING -> Palette.Rose
+                        TYPING -> Palette.RoseText
                         ONLINE -> Palette.MintText
                         else -> Palette.TextDim
                     },
@@ -859,7 +860,7 @@ private fun Banner(status: ChatStatus?, onPair: (safetyNumberOnly: Boolean) -> U
             .inkCard(Palette.PlumHigh, Palette.Rose, radius = 18f, seed = 23)
             .padding(start = 16.dp, end = 10.dp, top = 10.dp, bottom = 10.dp),
     ) {
-        Icon(AppIcons.Lock, null, tint = Palette.Rose, modifier = Modifier.size(18.dp))
+        Icon(AppIcons.Lock, null, tint = Palette.RoseText, modifier = Modifier.size(18.dp))
         Spacer(Modifier.width(10.dp))
         Text(text, color = Palette.Text, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
         Box(
@@ -1063,8 +1064,7 @@ private fun Bubble(
                             onLongPress = { menu = true },
                         )
                     }
-                    .clip(shape)
-                    .background(if (mine) Palette.Rose else Palette.PlumHigh)
+                    .penBubble(shape, if (mine) Palette.Rose else Palette.PlumHigh)
                     .padding(horizontal = if (kind == "photo") 4.dp else 16.dp, vertical = if (kind == "photo") 4.dp else 9.dp),
             ) {
                 if (row.message.replyTo != null) Quote(quoted, mine) { row.message.replyTo?.let(onQuote) }
@@ -1190,8 +1190,7 @@ private fun TypingBubble(modifier: Modifier) {
             horizontalArrangement = Arrangement.spacedBy(6.dp),
             verticalAlignment = Alignment.CenterVertically,
             modifier = Modifier
-                .clip(TheirShape)
-                .background(Palette.PlumHigh)
+                .penBubble(TheirShape, Palette.PlumHigh)
                 .padding(horizontal = 18.dp, vertical = 15.dp),
         ) {
             listOf(Palette.Mint, Palette.Butter, Palette.Rose).forEachIndexed { i, color ->
@@ -1294,7 +1293,7 @@ private fun Quote(quoted: StoredMessage?, mine: Boolean, onTap: () -> Unit) {
             .background(if (mine) Palette.Ink.copy(alpha = 0.1f) else Palette.Rose.copy(alpha = 0.12f))
             .clickable(onClick = onTap),
     ) {
-        Box(Modifier.width(3.dp).height(42.dp).background(if (mine) Palette.Ink else Palette.Rose))
+        Box(Modifier.width(3.dp).height(42.dp).background(if (mine) Palette.Ink else Palette.RoseText))
         Column(Modifier.padding(horizontal = 10.dp, vertical = 5.dp)) {
             Text(
                 when {
@@ -1302,7 +1301,7 @@ private fun Quote(quoted: StoredMessage?, mine: Boolean, onTap: () -> Unit) {
                     quoted.fromMe -> "You"
                     else -> "Your partner"
                 },
-                color = if (mine) Palette.Ink else Palette.Rose,
+                color = if (mine) Palette.Ink else Palette.RoseText,
                 fontSize = 12.sp,
                 fontWeight = FontWeight.ExtraBold,
             )
@@ -1324,7 +1323,7 @@ private fun ReplyBar(quoted: StoredMessage, partner: String, onCancel: () -> Uni
             .padding(start = 14.dp),
     ) {
         Column(Modifier.weight(1f).padding(vertical = 7.dp)) {
-            Text(if (quoted.fromMe) "Replying to yourself" else "Replying to $partner", color = Palette.Rose, fontSize = 20.sp, lineHeight = 22.sp, fontFamily = Hand)
+            Text(if (quoted.fromMe) "Replying to yourself" else "Replying to $partner", color = Palette.RoseText, fontSize = 20.sp, lineHeight = 22.sp, fontFamily = Hand)
             Text(preview(quoted), color = Palette.TextDim, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
         }
         Box(contentAlignment = Alignment.Center, modifier = Modifier.size(44.dp).press(ink = ink, onClick = onCancel)) {

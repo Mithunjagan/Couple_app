@@ -266,6 +266,7 @@ class Fountain internal constructor(private val scope: CoroutineScope, private v
     fun burst(at: Offset, count: Int = 6, power: Float = 1f) {
         if (calm) return
         val flip = if (random.nextBoolean()) 1f else -1f
+        val colors = if (Looks.now.id == 0) COLORS else Looks.now.sparks
         for (i in 0 until count) {
             // The design's six throws, mirrored at random and varied a little each time.
             val dx = SPREAD[i % SPREAD.size] * flip * (0.85f + random.nextFloat() * 0.3f)
@@ -275,7 +276,7 @@ class Fountain internal constructor(private val scope: CoroutineScope, private v
             val reach = DRAG / (1f - exp(-DRAG * life))
             sparks += Spark(
                 at.x, at.y, dx * density * power * reach, dy * density * power * reach,
-                delay = i * 0.06f, life = life, color = COLORS[i % COLORS.size],
+                delay = i * 0.06f, life = life, color = colors[i % colors.size],
                 sway = (6f + random.nextFloat() * 8f) * density, phase = random.nextFloat() * 6.28f, spin = dx * 0.3f,
             )
         }
