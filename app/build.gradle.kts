@@ -1,4 +1,5 @@
 import java.util.Properties
+import java.security.MessageDigest
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -18,6 +19,37 @@ val extractTor = tasks.register<Sync>("extractTor") {
 }
 tasks.named("preBuild") { dependsOn(extractTor) }
 
+// Only the verified GGUF goes in the APK. Its parent may also hold logs and adapter checkpoints.
+val mochiVoice = providers.gradleProperty("mochiVoice").orNull?.let { file(it) }
+val mochiPin = providers.gradleProperty("mochiVoiceSha256").orNull.orEmpty()
+require(mochiPin.isEmpty() || mochiPin.matches(Regex("[0-9a-f]{64}"))) { "Invalid mochiVoiceSha256" }
+val voiceAssets = layout.buildDirectory.dir("generated/mochiVoice")
+if (mochiVoice != null) {
+    require(mochiVoice.isFile && mochiVoice.extension == "gguf" && mochiPin.isNotEmpty()) {
+        "Supply a GGUF with -PmochiVoice and its verified digest with -PmochiVoiceSha256"
+    }
+    require(!hasProperty("withBrain")) { "Choose one bundled voice for the setup APK" }
+    val prepareVoice = tasks.register<Sync>("prepareMochiVoice") {
+        from(mochiVoice)
+        into(voiceAssets)
+        rename { "mochi-v23.gguf" }
+        inputs.property("pin", mochiPin)
+        doLast {
+            val digest = MessageDigest.getInstance("SHA-256")
+            destinationDir.resolve("mochi-v23.gguf").inputStream().use { input ->
+                val buf = ByteArray(1024 * 1024)
+                while (true) {
+                    val n = input.read(buf)
+                    if (n < 0) break
+                    digest.update(buf, 0, n)
+                }
+            }
+            require(digest.digest().joinToString("") { "%02x".format(it) } == mochiPin) { "Mochi voice checksum mismatch" }
+        }
+    }
+    tasks.named("preBuild") { dependsOn(prepareVoice) }
+}
+
 android {
     namespace = "app.pocketcalc"
     compileSdk = 36
@@ -31,6 +63,7 @@ android {
         targetSdk = 36
         versionCode = 3
         versionName = "0.3.0"
+        buildConfigField("String", "MOCHI_VOICE_SHA256", "\"$mochiPin\"")
         // Phones are arm64; x86_64 is only for the emulator.
         ndk { abiFilters += packagedAbis }
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -100,6 +133,7 @@ android {
     // -PwithBrain=<folder holding the pet's .gguf>: the complete setup APK (about 1 GB), for a first install. Updates
     // are built without it: the brain, once unpacked, stays on the phone (PetModelFile).
     (findProperty("withBrain") as String?)?.let { sourceSets["main"].assets.srcDir(file(it)) }
+    if (mochiVoice != null) sourceSets["main"].assets.srcDir(voiceAssets)
     androidResources { noCompress += "gguf" }
 
     sourceSets["main"].jniLibs.srcDir(layout.buildDirectory.dir("generated/tor/jni"))

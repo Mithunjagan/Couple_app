@@ -65,9 +65,10 @@ object PetModelHost : PetGenerator {
             watching = true
             app.registerComponentCallbacks(LowMemory)
         }
-        val loaded = runCatching {
-            PetModelFile.ready(app)?.takeIf { fits(app, it.length()) }?.let { PetModel.load(app, it, PetPrompt.load(app).sampling) }
+        fun tryLoad(source: () -> java.io.File?) = runCatching {
+            source()?.takeIf { fits(app, it.length()) }?.let { PetModel.load(app, it, PetPrompt.load(app).sampling) }
         }.getOrNull()
+        val loaded = tryLoad { PetModelFile.candidate(app) } ?: tryLoad { PetModelFile.ready(app) }
         synchronized(lock) {
             loading = false
             // Everyone left while it loaded: it goes after the usual minute.

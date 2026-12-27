@@ -6,9 +6,11 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.animation.animateContentSize
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
-import app.pocketcalc.pet.ChatMood
+import app.pocketcalc.pet.LocalTone
+import app.pocketcalc.pet.Tone
+import app.pocketcalc.pet.ToneTurn
+import app.pocketcalc.pet.ChatReaction
 import app.pocketcalc.pet.ChatWatch
-import app.pocketcalc.pet.Felt
 import app.pocketcalc.pet.Heard
 import app.pocketcalc.pet.SosCalm
 import app.pocketcalc.pet.PetModelHost
@@ -230,12 +232,18 @@ fun PetScreen(onBack: () -> Unit) {
     val mochi3d = remember { Mochi3DState().also { it.actor.pose = motion.pose } }
     var in3d by remember { mutableStateOf(false) }
     // She notices the chat's mood unless you turned it off (PetKeeper.noticesChat).
-    var noticesChat by remember { mutableStateOf(true) }
+    var noticesChat by remember { mutableStateOf(false) }
+    var atmosphere by remember { mutableStateOf<String?>(null) }
+    var hour by remember { mutableIntStateOf(LocalTime.now().hour) }
+    fun reaction() = ChatReaction.of(if (noticesChat) atmosphere else null, SosCalm.active(),
+        pet?.energy ?: 100, hour)
     // Landed after a throw: she shakes it off.
     LaunchedEffect(mochi3d) {
         mochi3d.actor.onLanded = {
-            motion.showFace(BunnyFace.HAPPY, 800)
-            motion.play(Anim.WIGGLE)
+            if (!reaction().quiet && !motion.still) {
+                motion.showFace(BunnyFace.HAPPY, 800)
+                motion.play(Anim.WIGGLE)
+            }
         }
     }
     // Her unpredictability: idle activities, rare moments, when she talks.
@@ -245,12 +253,13 @@ fun PetScreen(onBack: () -> Unit) {
     val petPose = remember { Pose() }
     // "Remove animations" on: she holds still, only her face changes (BunnyMotion.still).
     val calm = LocalCalm.current
-    LaunchedEffect(calm) { motion.still = calm }
+    LaunchedEffect(calm) {
+        if (calm) mochi3d.actor.stopClip()
+        motion.still = calm
+    }
     val density = LocalDensity.current
     // Where the panel starts: the room and her feet are placed from it.
     var panelTop by remember { mutableFloatStateOf(0f) }
-    // Day or night in her room, checked again as time passes.
-    var hour by remember { mutableIntStateOf(LocalTime.now().hour) }
     var partnerName by remember { mutableStateOf<String?>(null) }
     var showingMenu by remember { mutableStateOf(false) }
     val heart = remember { heartPath() }
@@ -297,7 +306,7 @@ fun PetScreen(onBack: () -> Unit) {
 
     fun float(emoji: String, count: Int = 1, rise: Float = 0.5f, life: Long = 1400) {
         // Floating things are animation too: none while she holds still, nor while she's calm after an SOS.
-        if (motion.still || SosCalm.active()) return
+        if (motion.still || SosCalm.active() || (reaction().quiet && emoji != "💤")) return
         val w = area.width.toFloat()
         val g = ground(w)
         val h = petHeight()
@@ -310,7 +319,7 @@ fun PetScreen(onBack: () -> Unit) {
 
     /** Hearts thrown up from her chest. */
     fun hearts() {
-        if (SosCalm.active()) return
+        if (motion.still || reaction().quiet) return
         val w = area.width.toFloat()
         val g = ground(w)
         fountain.burst(canvasAt + Offset(g.x, g.y - petHeight() * 0.42f), count = 6, power = 1.25f)
@@ -323,11 +332,16 @@ fun PetScreen(onBack: () -> Unit) {
         }.getOrNull()
     }
 
-    fun react(anim: Anim) {
+    fun react(request: Anim) {
+        val current = reaction()
+        val anim = current.resolve(request)
         // After an SOS she's calm and plain: nothing playful.
-        if (SosCalm.active() && !SosCalm.allows(anim)) return
+        if (current == ChatReaction.SOS && !SosCalm.allows(request)) return
         // In 3D, jump, wave, eat, sleep and dance come from her own clips; everything else from the 2D engine.
         mochi3d.play(anim, motion)
+        if (current.quiet && (anim == Anim.LOOK_AROUND || anim == Anim.NUZZLE)) {
+            motion.showFace(BunnyFace.of(current.mood ?: Mood.CALM), 1600)
+        }
         when (anim) {
             Anim.NUZZLE, Anim.HEART_EYES, Anim.BLUSH -> hearts()
             Anim.YAWN, Anim.SLEEP -> float("💤", count = 2, rise = 0.35f, life = 1800)
@@ -363,12 +377,15 @@ fun PetScreen(onBack: () -> Unit) {
 
     // The chat's mood over the last hour, read here from both sides' messages: only the one word goes on to her brain.
     // None after an SOS (she stays plain), or when you turned it off.
-    suspend fun chatMood(): String? {
+    suspend fun chatMood(): Tone? {
         if (!noticesChat || SosCalm.active()) return null
         return runCatching {
             withContext(Dispatchers.IO) {
-                val felt = Session.store(context).latest(CHAT_MOOD_MESSAGES).filter { !it.media }.map { Felt.of(it.fromMe, it.sentAt, it.text) }
-                ChatMood.of(felt, System.currentTimeMillis())
+                val turns = Session.store(context).latest(CHAT_MOOD_MESSAGES)
+                    .filterNot { it.media }.map { ToneTurn(it.fromMe, it.sentAt, it.text) }
+                LocalTone.analyze(turns, System.currentTimeMillis()) {
+                    LocalTone.load { context.assets.open(LocalTone.ASSET) }
+                }
             }
         }.getOrNull()
     }
@@ -401,7 +418,10 @@ fun PetScreen(onBack: () -> Unit) {
             }
             val names = runCatching { withContext(Dispatchers.IO) { Session.pet(context).names } }.getOrDefault(Names(null, null))
             val online = if (runCatching { withContext(Dispatchers.IO) { messenger?.status()?.partnerOnline } }.getOrNull() == true) "both" else "you"
-            val heard = Heard(cue.id, by.id, System.currentTimeMillis(), state, Names(names.you, names.partner ?: partnerName), online, chatMood())
+            val tone = chatMood()?.mood.takeIf { noticesChat && !SosCalm.active() }
+            if (!voice.isNewest(turn)) return@launch
+            atmosphere = tone
+            val heard = Heard(cue.id, by.id, System.currentTimeMillis(), state, Names(names.you, names.partner ?: partnerName), online, tone)
             val keeper = runCatching { withContext(Dispatchers.IO) { Session.pet(context) } }.getOrNull()
             // Each checked sentence shows as soon as it's written; they arrive on the brain's thread.
             val live = { words: String ->
@@ -416,7 +436,8 @@ fun PetScreen(onBack: () -> Unit) {
             }
             val spoken = runCatching { withContext(voice.dispatcher) { voice.line(heard, keeper, turn, live) } }.getOrNull()
             dots.cancel()
-            if (voice.isNewest(turn)) thinking = false
+            if (!voice.isNewest(turn)) return@launch
+            thinking = false
             val reply = spoken?.reply
             if (reply == null) {
                 // Nothing fits, or a newer event took over: she keeps her move and stays quiet.
@@ -431,7 +452,10 @@ fun PetScreen(onBack: () -> Unit) {
             recent.addLast(reply.say)
             while (recent.size > 3) recent.removeFirst()
             // If the brain chose a different move and she's done with the first, she does that one too.
-            Anim.of(reply.anim)?.let { a -> if (a != now.anim && motion.playing == null && !motion.inRareMoment) react(a) }
+            Anim.of(reply.anim)?.let { a ->
+                if (tone == atmosphere && reaction().resolve(a) != reaction().resolve(now.anim) &&
+                    motion.playing == null && (!mochi3d.ready || mochi3d.actor.playing == null)) react(a)
+            }
         }
     }
 
@@ -445,7 +469,7 @@ fun PetScreen(onBack: () -> Unit) {
 
     /** Any interaction may become one of her rare moments instead of the [usual] move (or none). */
     fun move(usual: Anim?) {
-        val rare = if (SosCalm.active()) null else whims.rareMoment()
+        val rare = if (reaction().quiet || motion.still) null else whims.rareMoment()
         when {
             rare != null -> motion.play(rare)
             usual != null -> react(usual)
@@ -525,6 +549,7 @@ fun PetScreen(onBack: () -> Unit) {
             var moodCheckedAt = -10_000L
             var sleepy = false
             var nextIdleAt = 0L
+            var lastReaction: ChatReaction? = null
             while (true) {
                 val nanos = if (motion.still) {
                     // Holding still, she needn't be drawn every frame: only shown faces have to run out.
@@ -554,12 +579,25 @@ fun PetScreen(onBack: () -> Unit) {
                     if (now > floaters[i].born + floaters[i].life) floaters.removeAt(i)
                     i--
                 }
-                if (now - moodCheckedAt > 2_000) {
+                if (now - moodCheckedAt > 2_000 || lastReaction != reaction()) {
                     moodCheckedAt = now
-                    pet?.mood(LocalTime.now().hour)?.let { mood ->
-                        sleepy = mood == Mood.SLEEPY
-                        // After an SOS she's calm, whatever her mood.
-                        feel(motion, if (SosCalm.active()) Mood.CALM else mood)
+                    pet?.mood(hour)?.let { mood ->
+                        val current = reaction()
+                        if (current != lastReaction) {
+                            if (current.quiet) {
+                                mochi3d.actor.stopClip()
+                                motion.reset()
+                                floaters.clear()
+                                motion.startIdle(null)
+                                motion.showFace(BunnyFace.of(current.mood ?: Mood.CALM), 1200)
+                            }
+                            current.entry?.let { react(it) }
+                            lastReaction = current
+                            nextIdleAt = now
+                        }
+                        val shown = current.mood ?: mood
+                        sleepy = shown == Mood.SLEEPY
+                        feel(motion, shown)
                     }
                 }
                 if (sleepy && now - lastZ > 2_500) {
@@ -571,7 +609,8 @@ fun PetScreen(onBack: () -> Unit) {
                 val state = pet
                 if (state != null && now >= nextIdleAt) {
                     val hour = LocalTime.now().hour
-                    motion.startIdle(if (SosCalm.active()) null else whims.idle(hour, state.energy, state.mood(hour)))
+                    val current = reaction()
+                    motion.startIdle(if (current.quiet || motion.still) null else whims.idle(hour, state.energy, current.mood ?: state.mood(hour)))
                     nextIdleAt = now + whims.idleMillis()
                 }
             }
@@ -587,13 +626,19 @@ fun PetScreen(onBack: () -> Unit) {
         reload()
         reloadNames()
         in3d = runCatching { withContext(Dispatchers.IO) { Session.pet(context).in3d } }.getOrDefault(false)
-        noticesChat = runCatching { withContext(Dispatchers.IO) { Session.pet(context).noticesChat } }.getOrDefault(true)
+        noticesChat = runCatching { withContext(Dispatchers.IO) { Session.pet(context).noticesChat } }.getOrDefault(false)
         talk = runCatching { withContext(Dispatchers.IO) { PetTalk(PetPrompt.load(context), zone) } }.getOrNull()
         // Opened soon after an SOS: she says so, plainly; otherwise hello.
         val sos = SosCalm.last
         // Or, if the chat turned tense (or sweet again after), she notices that instead.
         // Not before there's a pet: her one word about it would be lost.
-        val chatCue = if (pet == null) null else ChatWatch.shared.next(chatMood(), System.currentTimeMillis())
+        suspend fun refreshAtmosphere(): PetCue? {
+            if (pet == null) return null
+            val observed = chatMood().takeIf { noticesChat && !SosCalm.active() }
+            atmosphere = observed?.mood
+            return ChatWatch.shared.next(observed?.eventMood, System.currentTimeMillis())
+        }
+        val chatCue = refreshAtmosphere()
         when {
             SosCalm.active() && sos != null -> speak(sos, if (sos == PetCue.SOS_SENT) By.YOU else By.PARTNER)
             chatCue != null -> speak(chatCue, By.NONE)
@@ -619,7 +664,7 @@ fun PetScreen(onBack: () -> Unit) {
             // Back on Wi-Fi: a download paused for mobile data carries on; the offer's mobile data warning comes and goes.
             withContext(Dispatchers.IO) { BrainDownload.refresh(context) }
             reload()
-            if (pet != null) ChatWatch.shared.next(chatMood(), System.currentTimeMillis())?.let { speak(it, By.NONE) }
+            refreshAtmosphere()?.let { speak(it, By.NONE) }
         }
     }
 
@@ -666,7 +711,10 @@ fun PetScreen(onBack: () -> Unit) {
         /** Which side of her a finger is on: -1 (our left) .. 1. */
         fun side(x: Float, ground: Offset, height: Float) = ((x - ground.x) / (260f * height / 900f)).coerceIn(-1f, 1f)
 
-        fun showFace(face: BunnyFace, millis: Long) = motion.showFace(face, millis.toInt())
+        fun showFace(face: BunnyFace, millis: Long) {
+            val current = reaction()
+            motion.showFace(if (current.quiet) BunnyFace.of(current.mood ?: Mood.CALM) else face, millis.toInt())
+        }
 
         fun buzz(kind: Int) {
             view.performHapticFeedback(kind)
@@ -848,7 +896,7 @@ fun PetScreen(onBack: () -> Unit) {
 
                             // Only in 3D can she be picked up and thrown.
                             override fun pick(at: Offset): Boolean {
-                                if (!(in3d && mochi3d.ready) || motion.still || SosCalm.active()) return false
+                                if (!(in3d && mochi3d.ready) || motion.still || reaction().quiet) return false
                                 if (!mochi3d.grab(at.x, at.y)) return false
                                 showFace(BunnyFace.SURPRISED, 60_000)
                                 return true
@@ -946,6 +994,7 @@ fun PetScreen(onBack: () -> Unit) {
                                 showingMenu = false
                                 val choice = !noticesChat
                                 noticesChat = choice
+                                if (!choice) atmosphere = null
                                 scope.launch { runCatching { withContext(Dispatchers.IO) { Session.pet(context).noticesChat = choice } } }
                             },
                         )
@@ -1056,7 +1105,7 @@ fun PetScreen(onBack: () -> Unit) {
         if (showingHide) HideSomething(state.name, notes, { kind, text -> hide(kind, text) }) { showingHide = false }
         if (showingKeepsakes) Keepsakes(notes.keepsakes) { showingKeepsakes = false }
         opened?.let { note -> Opened(note, state.name) { opened = null } }
-        HeartLayer(fountain, Modifier.fillMaxSize())
+        if (!calm && !reaction().quiet) HeartLayer(fountain, Modifier.fillMaxSize())
     }
 }
 

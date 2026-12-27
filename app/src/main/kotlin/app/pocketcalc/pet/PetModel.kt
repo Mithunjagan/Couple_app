@@ -2,6 +2,7 @@ package app.pocketcalc.pet
 
 import android.content.Context
 import android.content.res.AssetManager
+import app.pocketcalc.BuildConfig
 import java.io.File
 import java.io.InputStream
 import java.security.MessageDigest
@@ -162,6 +163,19 @@ object PetModelFile {
     /** True while the in-app download writes [NAME].part: nothing else touches that file meanwhile. */
     @Volatile internal var downloading = false
 
+    /** A setup build may carry an additional pinned voice. Keep the installed release voice intact. */
+    internal fun candidate(context: Context): File? {
+        val pin = BuildConfig.MOCHI_VOICE_SHA256
+        if (pin.isEmpty()) return null
+        val dir = dir(context)
+        return BundledVoice.prepare(dir, pin) {
+            val length = context.assets.openFd(BundledVoice.NAME).use { it.length }
+            if (dir.usableSpace > length + SPARE_BYTES) {
+                context.assets.open(BundledVoice.NAME, AssetManager.ACCESS_STREAMING)
+            } else null
+        }
+    }
+
     /** The verified model, or null if it isn't on this phone. Reads all 940 MB the first time: call off the main thread. */
     @Synchronized
     fun ready(context: Context): File? {
@@ -219,10 +233,13 @@ object PetModelFile {
     private fun stamp(file: File, sha: String) = "$sha:${file.length()}:${file.lastModified()}"
 
     /** True if the brain is on this phone (checked when it's loaded, not here). */
-    fun has(context: Context): Boolean = File(dir(context), NAME).isFile
+    fun has(context: Context): Boolean = File(dir(context), NAME).isFile ||
+        (BuildConfig.MOCHI_VOICE_SHA256.isNotEmpty() && File(dir(context), BundledVoice.NAME).isFile)
 
     /** True if a whole copy will be unpacked the next time she's opened: the complete APK's, or one pushed over adb. */
-    fun comesAnotherWay(context: Context): Boolean = pushed(context) != null || hasBundled(context)
+    fun comesAnotherWay(context: Context): Boolean = pushed(context) != null || hasBundled(context) ||
+        (BuildConfig.MOCHI_VOICE_SHA256.isNotEmpty() &&
+            runCatching { context.assets.openFd(BundledVoice.NAME).close() }.isSuccess)
 
     /** Where the brain is written before it's checked: unpacked, or as much as has been downloaded so far. */
     fun part(context: Context): File = File(dir(context), "$NAME.part")
