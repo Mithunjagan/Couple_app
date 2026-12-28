@@ -1,0 +1,46 @@
+{
+  "environment": {
+    "pc": "Windows 11, 12 logical cores, 7.3 GB RAM (often <700 MB free), JDK 17, Gradle 8.11.1",
+    "llama_cpp": "b13605 (2cd6e67b0) llama-server, CPU, 6 threads, ctx 512",
+    "device": "vivo V2422, Snapdragon 695, 8 GB, Android 16, serial 10BEAN0MX8001J4; only app.pocketcalc.debug and app.pocketcalc.debug.test were installed/run; app.pocketcalc lastUpdateTime unchanged (2026-12-27 11:37:07)"
+  },
+  "runs": [
+    {"step": "baseline", "command": ".\\gradlew.bat :app:testDebugUnitTest", "result": "PASS", "tests": 306, "failures": 0, "skipped": 2, "suites": 46, "duration_s": 181, "skipped_tests": ["BigBrainTrial.twentyMoments (needs PET_SERVER)", "PetTrainingSet.build (needs PET_TRAIN_DIR)"]},
+    {"step": "baseline", "command": "python tools/check_mochi_clips.py", "result": "PASS", "detail": "Idle 4.033 s, Jump 1.533 s, Wave 2.333 s, Eat 2.800 s, Sleep 4.033 s, Dance 2.033 s"},
+    {"step": "artifacts", "command": "sha256sum (3 GGUFs), unzip -p APK asset | sha256sum, dex string scan, aapt dump badging", "result": "PASS", "detail": "V2.3 GGUF and APK asset = 25799e4a...; release = 4be29979...; APK package app.pocketcalc.debug; existing app-debug.apk == share/Mochi-Voice-v2.3-debug.apk (f39384a1...), preserved"},
+    {"step": "emotion", "command": "python -I scripts/make_scenarios.py data", "result": "OK", "detail": "1,843 scenarios, 108 timelines, 145 families"},
+    {"step": "emotion", "command": "MOCHI_AUDIT_DIR=... gradlew :app:testDebugUnitTest --tests app.pocketcalc.pet.MochiAuditEval", "result": "OK", "detail": "predictions.jsonl 1,843 rows; timeline_results.jsonl 108 rows"},
+    {"step": "emotion", "command": "python -I scripts/emotion_metrics.py <audit> <repo>", "result": "OK", "detail": "parity Kotlin vs notebook reference: 1,720 windows, 0 mismatches, max dp 1.2e-15; production accuracy 0.468, macro-F1 0.382, harmful 2.1%"},
+    {"step": "voice V2.3", "command": "llama-server -m voice-recovered/pet-brain-1.5b-q4_k_m.gguf -c 512 -t 6; gradlew ... --tests MochiVoiceEval --rerun (MOCHI_VOICE_SERVER, MOCHI_VOICE_OUT)", "result": "OK after resume", "detail": "first attempt: Gradle reported up-to-date (env vars are not inputs) -> rerun with --rerun; second attempt: Gradle daemon killed under memory pressure after 54 cases -> harness made resumable (replays cached attempts), rerun with --no-daemon -> 220/220"},
+    {"step": "voice previous", "command": "llama-server -m test_model/pet-brain-1.5b-q4_k_m.gguf ...; same harness", "result": "OK", "detail": "220/220, identical seeds per case/attempt"},
+    {"step": "voice", "command": "python -I scripts/voice_metrics.py data/voice_new.json data/voice_old.json data/voice_metrics.json", "result": "OK", "detail": "both 100% valid JSON/grammar, 99.5% first-try acceptance; see OLD_VS_NEW_MODEL.md"},
+    {"step": "animation", "command": "gradlew ... --tests MochiAnimationAudit", "result": "OK", "detail": "41,932,800 decision combinations; 583 CSV rows (483 pairwise + 100 boundary); dynamics: 21 moves x 4 fps, 1,323 interruptions, 600 3D transitions, 0 failures"},
+    {"step": "personality", "command": "gradlew ... --tests MochiPersonalitySim (and with MOCHI_VOICE_SERVER for day 30)", "result": "OK", "detail": "20 couples x 30 days; 100 V2.3 lines on day 30"},
+    {"step": "regression red", "command": "fixed files reverted to HEAD (SosCalm.mutes kept so tests compile); gradlew ... --tests MochiAuditRegressionTest --rerun", "result": "FAIL as expected", "tests": 7, "failures": 4, "skipped": 1, "failing": ["liveWordsDoNotRepeatTheLineSheJustSaid", "tamilScriptNegationAfterTheWordCounts", "tanglishNegationAfterAParticleCounts", "hedgedHungerAndSleepClaimsAreCheckedToo"]},
+    {"step": "after fixes 1-4", "command": "gradlew :app:testDebugUnitTest --rerun (with audit harnesses)", "result": "FAIL", "tests": 319, "failures": 1, "failing": ["PetSpeakerTest.sheNeverCallsItAFightOrBlamesAnyone: 'Grumpy faces? Feed me together, please!' must stay allowed (existing product decision)"], "action": "removed the 'feed me' pattern from the new hunger regex; adjusted the regression test to keep that line allowed"},
+    {"step": "after correction", "command": "gradlew :app:testDebugUnitTest --rerun (with audit harnesses)", "result": "PASS", "tests": 319, "failures": 0, "skipped": 4},
+    {"step": "after fixes (emotion re-run)", "command": "MochiAuditEval into after/ + emotion_metrics.py", "result": "OK", "detail": "8 windows changed, all improvements; false tension 37 -> 31; harmful 2.10% -> 1.76%"},
+    {"step": "fix 5 (VOICE-3) + final", "command": ".\\gradlew.bat :app:testDebugUnitTest --rerun", "result": "PASS", "tests": 321, "failures": 0, "errors": 0, "skipped": 10, "suites": 51, "duration_s": 123,
+      "skipped_tests": ["BigBrainTrial.twentyMoments (env)", "PetTrainingSet.build (env)", "MochiAuditEval.scenarios/timelines/timing (env)", "MochiAnimationAudit.decisions/dynamics (env)", "MochiPersonalitySim.thirtyDays (env)", "MochiVoiceEval.voice (env)", "MochiAuditRegressionTest.ventingTogetherAboutWorkIsNotTension (@Ignore: TONE-1 open)"]},
+    {"step": "final", "command": "python tools/check_mochi_clips.py", "result": "PASS"},
+    {"step": "build", "command": ".\\gradlew.bat :app:assembleDebug", "result": "PASS", "detail": "63,951,765 B, no GGUF, emotion-v2.bin included; final SHA edde7a20..."},
+    {"step": "build", "command": ".\\gradlew.bat :app:assembleDebug -PmochiVoiceSha256=25799e4a...", "result": "PASS", "detail": "pin-only voice build (reuses an unpacked voice); pin present in dex"},
+    {"step": "build", "command": ".\\gradlew.bat :app:assembleDebugAndroidTest -PmochiVoiceSha256=25799e4a...", "result": "PASS"},
+    {"step": "device", "command": "adb devices", "result": "1 device (10BEAN0MX8001J4); disconnected 09:25-09:38, then in use; resumed on user's go-ahead"},
+    {"step": "device", "command": "adb install -r share/Mochi-Training-v2/Mochi-Voice-v2.3-debug.apk", "result": "PASS", "detail": "app.pocketcalc.debug; V2.3 unpacked + verified on first open (stamp 25799e4a...)"},
+    {"step": "device", "command": "am start ... BunnyLabActivity --ez voice true", "result": "MEASURED", "detail": "no live words: 1/10 model, 9/10 built-in (7 s limit)"},
+    {"step": "device", "command": "adb install -r app-debug (pin-only, with fixes)", "result": "PASS"},
+    {"step": "device", "command": "am start ... BunnyLabActivity --ez voice true --ez live true", "result": "MEASURED", "detail": "9/10 model, first words avg 4.45 s, whole line 6.6-8.1 s, PSS 2.03 GB"},
+    {"step": "device", "command": "am start ... BunnyLabActivity --es run mochi3d --ez brain true --ez talk true --ei seconds 60", "result": "MEASURED", "detail": "load 2.94 s, 32.2 fps avg, thermal status 3"},
+    {"step": "device", "command": "am instrument -w -e class app.pocketcalc.pet.MochiAuditDeviceTest app.pocketcalc.debug.test/androidx.test.runner.AndroidJUnitRunner", "result": "PARTIAL", "detail": "classifier load 2.6 s, predict 16 ms, candidate stamp 10 ms; then stalled at model load (vivo freezes background instrumentation); process force-stopped"},
+    {"step": "device", "command": "cmd connectivity airplane-mode enable; lab voice --ez live true; airplane-mode disable", "result": "PASS", "detail": "no active network, ping fails; 9/10 model, first words avg 4.54 s; airplane mode and stay-awake restored"}
+  ],
+  "not_run": [
+    "Real app (app.pocketcalc) — never touched by design",
+    "Mochi's real screen inside the vault (needs unlocking the test vault in the UI); the lab draws the same 3D view and uses the same PetTalk path",
+    "connectedAndroidTest (would uninstall the debug app and its 940 MB voice)",
+    "Release build / R8 run of the fixed code",
+    "Battery mA, long soak, low-memory/low-storage, repeated open/close, process recreation on the phone",
+    "Phones with 4, 6, 12 GB RAM"
+  ]
+}

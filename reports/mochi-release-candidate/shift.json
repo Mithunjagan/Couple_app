@@ -1,0 +1,488 @@
+{
+  "quiet": 80,
+  "controlAllowed": 0,
+  "controlExplicit": 0,
+  "results": [
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-20"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-20"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-20"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-20"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-20"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-20"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-20"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-20"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-20"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-20"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-21"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-21"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-21"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-21"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-21"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-21"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-21"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-21"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-21"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-21"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-22"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-22"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-22"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-22"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-22"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-22"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-22"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-22"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-22"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-22"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-23"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-23"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-23"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-23"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-23"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-23"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-23"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-23"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-23"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-23"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-24"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-24"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-24"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-24"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-24"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-24"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-24"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-24"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-24"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-24"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-25"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-25"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-25"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-25"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-25"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-25"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-25"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-25"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-25"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-25"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-26"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-26"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-26"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-26"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-26"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-26"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-26"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-26"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-26"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-26"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-27"
+    },
+    {
+      "language": "English",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-27"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-27"
+    },
+    {
+      "language": "Hindi",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-27"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-27"
+    },
+    {
+      "language": "Hinglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-27"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-27"
+    },
+    {
+      "language": "Tamil",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-27"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "laugh-27"
+    },
+    {
+      "language": "Tanglish",
+      "control": "PAUSE",
+      "quiet": "PAUSE",
+      "family": "love-27"
+    }
+  ],
+  "pairs": 80
+}

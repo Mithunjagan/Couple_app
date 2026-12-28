@@ -1,0 +1,12 @@
+[
+  {"family":"library","language":"English","common":["I saw the sketch in my book","did it make you smile?","I absolutely love you for this"],"quiet":"I need some space, please.","warm":"I love you too, more every day"},
+  {"family":"duet","language":"English","common":["our duet got picked","no way!","I'm so happy we did this together"],"quiet":"please stop texting me","warm":"I'm so proud of us, we did it!"},
+  {"family":"diary","language":"Hindi","common":["मेरी डायरी मिली","उसमें कुछ मिला क्या","मैं तुमसे बहुत प्यार करती हूँ"],"quiet":"अभी मुझसे बात मत करो","warm":"मैं भी तुमसे बहुत प्यार करता हूँ"},
+  {"family":"quiz","language":"Hindi","common":["हम क्विज़ जीत गए","सच में","मैं बहुत खुश हूँ"],"quiet":"मुझे अकेला छोड़ दो।","warm":"मुझे भी बहुत खुशी हुई, हम जीत गए!"},
+  {"family":"postcard","language":"Hinglish","common":["postcard mila?","haan abhi padha","tumse bahut pyaar hai"],"quiet":"abhi mujhse baat mat karo","warm":"mujhe bhi tumse bahut pyaar hai"},
+  {"family":"kite","language":"Hinglish","common":["hamari patang sabse upar hai","kya baat hai","main bahut khush hoon"],"quiet":"mujhe akela chhod do","warm":"yay hum jeet gaye, so happy!"},
+  {"family":"flower","language":"Tamil","common":["பூ கிடைச்சதா","ஆமா நல்ல மணம்","உன்னை ரொம்ப நேசிக்கிறேன்"],"quiet":"என்னை தனியாக விடு","warm":"நானும் உன்னை ரொம்ப நேசிக்கிறேன்"},
+  {"family":"puzzle","language":"Tamil","common":["புதிருக்கு விடை கிடைச்சது","நாம கண்டுபிடிச்சுட்டோம்","எனக்கு ரொம்ப சந்தோஷம்"],"quiet":"இப்போ என்கிட்ட பேசாதே","warm":"ஆமா நாம ஜெயிச்சுட்டோம் ரொம்ப சந்தோஷம்"},
+  {"family":"photo","language":"Tanglish","common":["album vandhucha","ippo dhan paathen","unna romba nesikkiren"],"quiet":"ippo enkitta pesadha","warm":"naanum unna romba nesikkiren"},
+  {"family":"chess","language":"Tanglish","common":["chess final mudinjudhu","result enna","namma jeichitom semma happy"],"quiet":"ennai thaniya vidu","warm":"super namma jeichitom romba santhosham!"}
+]

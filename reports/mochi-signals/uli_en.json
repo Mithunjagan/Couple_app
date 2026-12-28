@@ -1,0 +1,85 @@
+{
+  "task": "uli_en",
+  "counts": {
+    "train": 5662,
+    "dev": 807,
+    "test": 1103
+  },
+  "removed": {
+    "repeat": 3,
+    "conflict_or_cross_split": 9
+  },
+  "dev": {
+    "macro_f1": 0.5654073206128759,
+    "micro_f1": 0.5704545454545454,
+    "labels": {
+      "gendered_abuse": {
+        "n": 801,
+        "positive": 153,
+        "flagged": 204,
+        "tp": 97,
+        "precision": 0.47549019607843135,
+        "recall": 0.6339869281045751,
+        "f1": 0.5434173669467787,
+        "average_precision": 0.4836040952101832
+      },
+      "directed_context": {
+        "n": 796,
+        "positive": 254,
+        "flagged": 414,
+        "tp": 186,
+        "precision": 0.4492753623188406,
+        "recall": 0.7322834645669292,
+        "f1": 0.5568862275449101,
+        "average_precision": 0.5424511947339891
+      },
+      "aggressive_language": {
+        "n": 797,
+        "positive": 276,
+        "flagged": 459,
+        "tp": 219,
+        "precision": 0.477124183006536,
+        "recall": 0.7934782608695652,
+        "f1": 0.5959183673469388,
+        "average_precision": 0.5693103960119268
+      }
+    }
+  },
+  "test": {
+    "macro_f1": 0.5637808147431269,
+    "micro_f1": 0.5744105141090066,
+    "labels": {
+      "gendered_abuse": {
+        "n": 1103,
+        "positive": 228,
+        "flagged": 285,
+        "tp": 132,
+        "precision": 0.4631578947368421,
+        "recall": 0.5789473684210527,
+        "f1": 0.5146198830409356,
+        "average_precision": 0.49985156970647093
+      },
+      "directed_context": {
+        "n": 1103,
+        "positive": 389,
+        "flagged": 616,
+        "tp": 282,
+        "precision": 0.4577922077922078,
+        "recall": 0.7249357326478149,
+        "f1": 0.5611940298507463,
+        "average_precision": 0.5243956695409686
+      },
+      "aggressive_language": {
+        "n": 1103,
+        "positive": 406,
+        "flagged": 663,
+        "tp": 329,
+        "precision": 0.4962292609351433,
+        "recall": 0.8103448275862069,
+        "f1": 0.6155285313376988,
+        "average_precision": 0.5832291003793661
+      }
+    }
+  },
+  "sha256": "f256ffa018c71f17977c97251d63e973cca82bc026a696ed422a4c1c28cd8a53"
+}

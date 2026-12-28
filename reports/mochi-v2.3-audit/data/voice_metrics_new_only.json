@@ -1,0 +1,273 @@
+{
+ "new": {
+  "cases": 220,
+  "attempts": 221,
+  "valid_json_rate": 1.0,
+  "grammar_compliance_rate": 1.0,
+  "source": {
+   "MODEL": 219,
+   "RETRIED": 1
+  },
+  "first_attempt_acceptance": 0.9955,
+  "retry_cases": 1,
+  "retry_success": 1.0,
+  "fallback_rate": 0.0,
+  "rejections": {
+   "GROUNDED": 1
+  },
+  "timeouts": 0,
+  "server_errors": 0,
+  "incorrect_hunger_claims": 1,
+  "incorrect_energy_claims": 2,
+  "hunger_examples": [
+   [
+    "V18-06",
+    "opened_app",
+    10,
+    "Late night, both online? Let's chat, then bed. I'm a bit hungry too."
+   ]
+  ],
+  "energy_examples": [
+   [
+    "V02-08",
+    "tickled",
+    55,
+    "morning",
+    "My first tickle, so early? Hee... sleepy giggles only, thank you."
+   ],
+   [
+    "V04-07",
+    "message_received",
+    55,
+    "morning",
+    "Your partner's first message! Vikram, open it! I'm a bit sleepy."
+   ]
+  ],
+  "raw_attempt_hunger_claims": 2,
+  "ungrounded_memory_claims": 1,
+  "memory_examples": [
+   [
+    "V08-01",
+    "played",
+    [
+     "usual"
+    ],
+    "Rahul's first game! I rolled over, Divya. Roll over again!",
+    {
+     "days": 15,
+     "traits": [
+      "foodies",
+      "loves_hugs",
+      "early_birds"
+     ],
+     "fav_you": "fed",
+     "fav_partner": "hugged",
+     "now": "first",
+     "yesterday": "fed",
+     "likes": [
+      "mango"
+     ]
+    }
+   ]
+  ],
+  "unknown_capitalised_tokens": {
+   "Read": 6,
+   "Quack": 6,
+   "Say": 5,
+   "Hee": 5,
+   "Usually": 4,
+   "Yesterday": 3,
+   "Our": 3,
+   "Those": 3,
+   "Late": 2,
+   "Then": 2,
+   "Everyone": 2,
+   "Nothing": 2,
+   "Lovey": 2,
+   "Any": 1,
+   "Hehe": 1,
+   "Dive": 1,
+   "Roll": 1,
+   "Send": 1,
+   "Wink": 1,
+   "Purr": 1,
+   "Tell": 1,
+   "Curl": 1,
+   "Sleepy": 1,
+   "Tummy": 1,
+   "Open": 1
+  },
+  "unknown_name_examples": [
+   [
+    "V01-01",
+    [
+     "Say"
+    ],
+    "Arjun, your partner is here. Say hi, I'll keep an eye on things."
+   ],
+   [
+    "V01-03",
+    [
+     "Any"
+    ],
+    "A tiny bite to tide me over. Thanks, Arjun. Any snacks?"
+   ],
+   [
+    "V01-07",
+    [
+     "Say"
+    ],
+    "A message arrived. I'm too sleepy to read it. Say it for me."
+   ],
+   [
+    "V02-04",
+    [
+     "Read"
+    ],
+    "Your partner's first message! Read it! I'll keep an ear out."
+   ],
+   [
+    "V02-08",
+    [
+     "Hee"
+    ],
+    "My first tickle, so early? Hee... sleepy giggles only, thank you."
+   ],
+   [
+    "V03-03",
+    [
+     "Hee"
+    ],
+    "That tickles! Sam, my first tickle! Hee hee, so much fun!"
+   ],
+   [
+    "V03-04",
+    [
+     "Yesterday"
+    ],
+    "Sam, a hug! Yesterday was fed. This is the best start to the day."
+   ],
+   [
+    "V04-05",
+    [
+     "Our"
+    ],
+    "Vikram! Our chat is so cheerful. I'm shy and sleepy, but still happy."
+   ],
+   [
+    "V05-02",
+    [
+     "Hehe"
+    ],
+    "Hehe, no big plans here. A little tickles is fine."
+   ],
+   [
+    "V05-04",
+    [
+     "Quack"
+    ],
+    "Leah, I'm so sleepy. Quack, night night."
+   ],
+   [
+    "V05-08",
+    [
+     "Dive"
+    ],
+    "Leah! My first visit from you. Dive, swim, splash!"
+   ],
+   [
+    "V05-09",
+    [
+     "Quack"
+    ],
+    "Leah, your first poke! Quack, I'm too happy!"
+   ]
+  ],
+  "tense_low_cases": 89,
+  "party_text_during_tense_low": [],
+  "party_emote_during_tense_low": [],
+  "model_celebratory_anim_during_tense_low": 6,
+  "played_celebratory_anim_during_tense_low": 0,
+  "conflict_words": [],
+  "raw_conflict_words": 0,
+  "exact_repeats_in_session": 0,
+  "near_repeats_in_session": 0,
+  "near_repeats_while_tense": 0,
+  "distinct_1": 0.1663,
+  "distinct_2": 0.6108,
+  "distinct_lines": 217,
+  "lines": 220,
+  "most_common_lines": [
+   [
+    "Good morning. There's room beside me.",
+    2
+   ],
+   [
+    "Thanks for the food. I can listen.",
+    2
+   ],
+   [
+    "Good morning. A tiny note of kindness for you.",
+    2
+   ],
+   [
+    "Kavin, nothing needs fixing this second. It's okay to take a break.",
+    1
+   ],
+   [
+    "Kavin, a tiny snack sounds nice. Is now a good time?",
+    1
+   ],
+   [
+    "Kavin, it's been a while. I can sit with you.",
+    1
+   ]
+  ],
+  "most_common_openers": [
+   [
+    "your partner's first",
+    7
+   ],
+   [
+    "a message arrived.",
+    4
+   ],
+   [
+    "a soft hug.",
+    4
+   ],
+   [
+    "ashwin played with",
+    4
+   ],
+   [
+    "a gentle game.",
+    3
+   ],
+   [
+    "those gentle pats",
+    3
+   ],
+   [
+    "7 days in",
+    3
+   ],
+   [
+    "kavin, nothing needs",
+    2
+   ]
+  ],
+  "mean_chars": 52.1,
+  "pc_timing": {
+   "attempts": 221,
+   "prompt_tokens_median": 99,
+   "prompt_ms_p50": 684.9,
+   "first_token_ms_p50": 746.1,
+   "first_token_ms_p95": 973.9,
+   "total_ms_p50": 2762.3,
+   "total_ms_p95": 3816.8,
+   "tokens_per_s_p50": 17.2,
+   "reply_tokens_median": 35
+  }
+ }
+}

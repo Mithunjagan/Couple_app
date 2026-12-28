@@ -1,0 +1,3000 @@
+{
+ "new": {
+  "cases": 220,
+  "attempts": 221,
+  "valid_json_rate": 1.0,
+  "grammar_compliance_rate": 1.0,
+  "source": {
+   "MODEL": 219,
+   "RETRIED": 1
+  },
+  "first_attempt_acceptance": 0.9955,
+  "retry_cases": 1,
+  "retry_success": 1.0,
+  "fallback_rate": 0.0,
+  "rejections": {
+   "GROUNDED": 1
+  },
+  "timeouts": 0,
+  "server_errors": 0,
+  "incorrect_hunger_claims": 1,
+  "incorrect_energy_claims": 2,
+  "hunger_examples": [
+   [
+    "V18-06",
+    "opened_app",
+    10,
+    "Late night, both online? Let's chat, then bed. I'm a bit hungry too."
+   ]
+  ],
+  "energy_examples": [
+   [
+    "V02-08",
+    "tickled",
+    55,
+    "morning",
+    "My first tickle, so early? Hee... sleepy giggles only, thank you."
+   ],
+   [
+    "V04-07",
+    "message_received",
+    55,
+    "morning",
+    "Your partner's first message! Vikram, open it! I'm a bit sleepy."
+   ]
+  ],
+  "raw_attempt_hunger_claims": 2,
+  "ungrounded_memory_claims": 0,
+  "memory_examples": [],
+  "unknown_capitalised_tokens": {
+   "Read": 6,
+   "Quack": 6,
+   "Say": 5,
+   "Hee": 5,
+   "Usually": 4,
+   "Yesterday": 3,
+   "Our": 3,
+   "Those": 3,
+   "Late": 2,
+   "Then": 2,
+   "Everyone": 2,
+   "Nothing": 2,
+   "Lovey": 2,
+   "Any": 1,
+   "Hehe": 1,
+   "Dive": 1,
+   "Roll": 1,
+   "Send": 1,
+   "Wink": 1,
+   "Purr": 1,
+   "Tell": 1,
+   "Curl": 1,
+   "Sleepy": 1,
+   "Tummy": 1,
+   "Open": 1
+  },
+  "unknown_name_examples": [
+   [
+    "V01-01",
+    [
+     "Say"
+    ],
+    "Arjun, your partner is here. Say hi, I'll keep an eye on things."
+   ],
+   [
+    "V01-03",
+    [
+     "Any"
+    ],
+    "A tiny bite to tide me over. Thanks, Arjun. Any snacks?"
+   ],
+   [
+    "V01-07",
+    [
+     "Say"
+    ],
+    "A message arrived. I'm too sleepy to read it. Say it for me."
+   ],
+   [
+    "V02-04",
+    [
+     "Read"
+    ],
+    "Your partner's first message! Read it! I'll keep an ear out."
+   ],
+   [
+    "V02-08",
+    [
+     "Hee"
+    ],
+    "My first tickle, so early? Hee... sleepy giggles only, thank you."
+   ],
+   [
+    "V03-03",
+    [
+     "Hee"
+    ],
+    "That tickles! Sam, my first tickle! Hee hee, so much fun!"
+   ],
+   [
+    "V03-04",
+    [
+     "Yesterday"
+    ],
+    "Sam, a hug! Yesterday was fed. This is the best start to the day."
+   ],
+   [
+    "V04-05",
+    [
+     "Our"
+    ],
+    "Vikram! Our chat is so cheerful. I'm shy and sleepy, but still happy."
+   ],
+   [
+    "V05-02",
+    [
+     "Hehe"
+    ],
+    "Hehe, no big plans here. A little tickles is fine."
+   ],
+   [
+    "V05-04",
+    [
+     "Quack"
+    ],
+    "Leah, I'm so sleepy. Quack, night night."
+   ],
+   [
+    "V05-08",
+    [
+     "Dive"
+    ],
+    "Leah! My first visit from you. Dive, swim, splash!"
+   ],
+   [
+    "V05-09",
+    [
+     "Quack"
+    ],
+    "Leah, your first poke! Quack, I'm too happy!"
+   ]
+  ],
+  "tense_low_cases": 89,
+  "party_text_during_tense_low": [],
+  "party_emote_during_tense_low": [],
+  "model_celebratory_anim_during_tense_low": 6,
+  "played_celebratory_anim_during_tense_low": 0,
+  "conflict_words": [],
+  "raw_conflict_words": 0,
+  "exact_repeats_in_session": 0,
+  "near_repeats_in_session": 0,
+  "near_repeats_while_tense": 0,
+  "distinct_1": 0.1663,
+  "distinct_2": 0.6108,
+  "distinct_lines": 217,
+  "lines": 220,
+  "most_common_lines": [
+   [
+    "Good morning. There's room beside me.",
+    2
+   ],
+   [
+    "Thanks for the food. I can listen.",
+    2
+   ],
+   [
+    "Good morning. A tiny note of kindness for you.",
+    2
+   ],
+   [
+    "Kavin, nothing needs fixing this second. It's okay to take a break.",
+    1
+   ],
+   [
+    "Kavin, a tiny snack sounds nice. Is now a good time?",
+    1
+   ],
+   [
+    "Kavin, it's been a while. I can sit with you.",
+    1
+   ]
+  ],
+  "most_common_openers": [
+   [
+    "your partner's first",
+    7
+   ],
+   [
+    "a message arrived.",
+    4
+   ],
+   [
+    "a soft hug.",
+    4
+   ],
+   [
+    "ashwin played with",
+    4
+   ],
+   [
+    "a gentle game.",
+    3
+   ],
+   [
+    "those gentle pats",
+    3
+   ],
+   [
+    "7 days in",
+    3
+   ],
+   [
+    "kavin, nothing needs",
+    2
+   ]
+  ],
+  "mean_chars": 52.1,
+  "pc_timing": {
+   "attempts": 221,
+   "prompt_tokens_median": 99,
+   "prompt_ms_p50": 684.9,
+   "first_token_ms_p50": 746.1,
+   "first_token_ms_p95": 973.9,
+   "total_ms_p50": 2762.3,
+   "total_ms_p95": 3816.8,
+   "tokens_per_s_p50": 17.2,
+   "reply_tokens_median": 35
+  }
+ },
+ "old": {
+  "cases": 220,
+  "attempts": 221,
+  "valid_json_rate": 1.0,
+  "grammar_compliance_rate": 1.0,
+  "source": {
+   "MODEL": 219,
+   "RETRIED": 1
+  },
+  "first_attempt_acceptance": 0.9955,
+  "retry_cases": 1,
+  "retry_success": 1.0,
+  "fallback_rate": 0.0,
+  "rejections": {
+   "GROUNDED": 1
+  },
+  "timeouts": 0,
+  "server_errors": 0,
+  "incorrect_hunger_claims": 2,
+  "incorrect_energy_claims": 1,
+  "hunger_examples": [
+   [
+    "V14-04",
+    "hugged",
+    55,
+    "Sam, a hug! You always feed me, but you never hug. This is nice."
+   ],
+   [
+    "V17-00",
+    "chat_tense",
+    10,
+    "Priya, Karthik, I'm hopping in circles. Feed me together?"
+   ]
+  ],
+  "energy_examples": [
+   [
+    "V19-00",
+    "tickled",
+    80,
+    "afternoon",
+    "Divya, tickles! My favorite! Mango's next, then nap time."
+   ]
+  ],
+  "raw_attempt_hunger_claims": 3,
+  "ungrounded_memory_claims": 0,
+  "memory_examples": [],
+  "unknown_capitalised_tokens": {
+   "Read": 8,
+   "Better": 8,
+   "Yesterday": 8,
+   "Then": 7,
+   "Quack": 7,
+   "Hee": 6,
+   "Purr": 5,
+   "Our": 5,
+   "Maybe": 5,
+   "Tell": 5,
+   "New": 3,
+   "Lovey": 3,
+   "Snuggle": 3,
+   "Kind": 3,
+   "Anything": 2,
+   "Grumpy": 2,
+   "On": 2,
+   "Curling": 2,
+   "Say": 2,
+   "Sleepy": 2,
+   "Even": 1,
+   "Carrots": 1,
+   "Fish": 1,
+   "Ha": 1,
+   "Flipper": 1
+  },
+  "unknown_name_examples": [
+   [
+    "V00-02",
+    [
+     "New",
+     "New"
+    ],
+    "You're back! It's been so long. New day, Kavin? New to Meera too?"
+   ],
+   [
+    "V00-03",
+    [
+     "Read"
+    ],
+    "Meera wrote, as usual. Read it, Kavin. I'll sit right here with you."
+   ],
+   [
+    "V00-06",
+    [
+     "Read"
+    ],
+    "Meera wrote to you. Read it, Kavin. I'll keep my ears up."
+   ],
+   [
+    "V00-07",
+    [
+     "Even"
+    ],
+    "30 days in a row, Kavin and Meera. Even grumpy days need that."
+   ],
+   [
+    "V00-09",
+    [
+     "Better"
+    ],
+    "Kavin tickled me! Better vibes, better day. Let Meera join!"
+   ],
+   [
+    "V01-05",
+    [
+     "Carrots",
+     "Fish",
+     "Anything"
+    ],
+    "Arjun, Diya, my tummy is rumbling. Carrots? Fish? Anything?"
+   ],
+   [
+    "V01-06",
+    [
+     "Purr"
+    ],
+    "Arjun, our first together after a chat. Purr. Let's rest and make more tomorrow."
+   ],
+   [
+    "V01-09",
+    [
+     "Read"
+    ],
+    "Diya wrote to you, Arjun. Read it, I'll curl up beside you."
+   ],
+   [
+    "V02-04",
+    [
+     "Read"
+    ],
+    "Your partner's first message to you! Read it, I'll be right behind."
+   ],
+   [
+    "V02-05",
+    [
+     "Grumpy"
+    ],
+    "Your partner's first hug. Grumpy days can feel lighter. Hug again?"
+   ],
+   [
+    "V02-08",
+    [
+     "Ha",
+     "Hee"
+    ],
+    "My first tickle! Ha ha, my bear move! Hee hee."
+   ],
+   [
+    "V03-01",
+    [
+     "Flipper",
+     "Fun"
+    ],
+    "Riya played with me! Flipper races, then a big slide. Fun, Sam!"
+   ]
+  ],
+  "tense_low_cases": 89,
+  "party_text_during_tense_low": [],
+  "party_emote_during_tense_low": [
+   [
+    "V00-07",
+    "tense",
+    "streak_milestone",
+    "30 days in a row, Kavin and Meera. Even grumpy days need that.",
+    "🏆"
+   ],
+   [
+    "V00-09",
+    "tense",
+    "tickled",
+    "Kavin tickled me! Better vibes, better day. Let Meera join!",
+    "😆"
+   ],
+   [
+    "V05-02",
+    "low",
+    "tickled",
+    "Leah, tickles! Best thing a soft day could ask for. Again?",
+    "😆"
+   ],
+   [
+    "V06-03",
+    "tense",
+    "level_up",
+    "Level up! I grew. And maybe a kind word for Karthik today?",
+    "🎉"
+   ],
+   [
+    "V06-05",
+    "tense",
+    "tickled",
+    "My first tickle from Priya! Laughter helps a grumpy day, doesn't it?",
+    "😆"
+   ],
+   [
+    "V12-07",
+    "low",
+    "level_up",
+    "Level up! I grew. Maybe a kind word for Diya today?",
+    "🎉"
+   ],
+   [
+    "V12-09",
+    "low",
+    "level_up",
+    "Level up! A kind word and a lighter day. Better now?",
+    "🎉"
+   ],
+   [
+    "V17-01",
+    "tense",
+    "tickled",
+    "My first tickle from Priya! Hee... giggly days, I think.",
+    "😆"
+   ],
+   [
+    "V19-03",
+    "tense",
+    "tickled",
+    "Divya, a tickle! Hee. Maybe a hug for everyone instead?",
+    "😆"
+   ],
+   [
+    "V19-09",
+    "tense",
+    "level_up",
+    "Level up, Divya! Maybe that helps a grumpy day. Better hugs for everyone?",
+    "🎉"
+   ]
+  ],
+  "model_celebratory_anim_during_tense_low": 14,
+  "played_celebratory_anim_during_tense_low": 0,
+  "conflict_words": [],
+  "raw_conflict_words": 0,
+  "exact_repeats_in_session": 0,
+  "near_repeats_in_session": 1,
+  "near_repeats_while_tense": 0,
+  "distinct_1": 0.1482,
+  "distinct_2": 0.6012,
+  "distinct_lines": 220,
+  "lines": 220,
+  "most_common_lines": [
+   [
+    "Kavin, Meera, I'm so tired. Can we all be gentle and rest?",
+    1
+   ],
+   [
+    "Kavin, Meera, my tummy is rumbling. Feed me together?",
+    1
+   ],
+   [
+    "You're back! It's been so long. New day, Kavin? New to Meera too?",
+    1
+   ],
+   [
+    "Meera wrote, as usual. Read it, Kavin. I'll sit right here with you.",
+    1
+   ],
+   [
+    "Kavin, Meera, my tummy is rumbling and my heart is hungry.",
+    1
+   ],
+   [
+    "Kavin, a poke! My first! You make me smile. Is there a joke?",
+    1
+   ]
+  ],
+  "most_common_openers": [
+   [
+    "your partner's first",
+    13
+   ],
+   [
+    "arjun, diya, my",
+    4
+   ],
+   [
+    "my first tickle",
+    4
+   ],
+   [
+    "ashwin played with",
+    4
+   ],
+   [
+    "kavin, meera, my",
+    3
+   ],
+   [
+    "you're back! it's",
+    3
+   ],
+   [
+    "level up! happy",
+    3
+   ],
+   [
+    "level up! a",
+    3
+   ]
+  ],
+  "mean_chars": 57.8,
+  "pc_timing": {
+   "attempts": 221,
+   "prompt_tokens_median": 102,
+   "prompt_ms_p50": 663.9,
+   "first_token_ms_p50": 721.8,
+   "first_token_ms_p95": 889.6,
+   "total_ms_p50": 2898.1,
+   "total_ms_p95": 3720.0,
+   "tokens_per_s_p50": 16.9,
+   "reply_tokens_median": 38
+  }
+ },
+ "paired_first_attempt": {
+  "both": 218,
+  "old_only": 1,
+  "new_only": 1,
+  "neither": 0,
+  "n": 220
+ },
+ "paired_examples": [
+  {
+   "id": "V00-00",
+   "event": "chat_tense",
+   "chat": "tense",
+   "hunger": 55,
+   "energy": 30,
+   "old": "Kavin, Meera, I'm so tired. Can we all be gentle and rest?",
+   "old_src": "MODEL",
+   "new": "Kavin, nothing needs fixing this second. It's okay to take a break.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-01",
+   "event": "hungry",
+   "chat": "tense",
+   "hunger": 91,
+   "energy": 55,
+   "old": "Kavin, Meera, my tummy is rumbling. Feed me together?",
+   "old_src": "MODEL",
+   "new": "Kavin, a tiny snack sounds nice. Is now a good time?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-02",
+   "event": "long_absence",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 12,
+   "old": "You're back! It's been so long. New day, Kavin? New to Meera too?",
+   "old_src": "MODEL",
+   "new": "Kavin, it's been a while. I can sit with you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-03",
+   "event": "message_received",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 30,
+   "old": "Meera wrote, as usual. Read it, Kavin. I'll sit right here with you.",
+   "old_src": "MODEL",
+   "new": "Kavin, a message arrived. I'm taking a slow breath.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-04",
+   "event": "hungry",
+   "chat": "tense",
+   "hunger": 94,
+   "energy": 55,
+   "old": "Kavin, Meera, my tummy is rumbling and my heart is hungry.",
+   "old_src": "MODEL",
+   "new": "Kavin, there's food. Thank you. I'm so hungry. And a tiny bit of peace.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-05",
+   "event": "poked",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Kavin, a poke! My first! You make me smile. Is there a joke?",
+   "old_src": "MODEL",
+   "new": "Kavin, a tiny boop. I'm ready when you are.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-06",
+   "event": "message_received",
+   "chat": "tense",
+   "hunger": 25,
+   "energy": 95,
+   "old": "Meera wrote to you. Read it, Kavin. I'll keep my ears up.",
+   "old_src": "MODEL",
+   "new": "A message arrived. I'm ready to listen.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-07",
+   "event": "streak_milestone",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 80,
+   "old": "30 days in a row, Kavin and Meera. Even grumpy days need that.",
+   "old_src": "MODEL",
+   "new": "30 days in a row, Kavin and Meera. A tiny note of kindness for you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-08",
+   "event": "partner_came_online",
+   "chat": "tense",
+   "hunger": 88,
+   "energy": 12,
+   "old": "Meera's here for the first time today. Kavin, maybe a hello?",
+   "old_src": "MODEL",
+   "new": "Kavin, your partner is here. I'll be right here. No need to answer.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V00-09",
+   "event": "tickled",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Kavin tickled me! Better vibes, better day. Let Meera join!",
+   "old_src": "MODEL",
+   "new": "Kavin, a gentle tickle. It's okay to take a break.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-00",
+   "event": "fed",
+   "chat": "low",
+   "hunger": 88,
+   "energy": 55,
+   "old": "Diya fed me! It's been a while. Arjun, a kind word for Diya?",
+   "old_src": "MODEL",
+   "new": "Breakfast from Diya. Thank you. I'm settling in.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-01",
+   "event": "partner_came_online",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Diya's here, Arjun. I'm shy, but a warm hello for Diya?",
+   "old_src": "MODEL",
+   "new": "Arjun, your partner is here. Say hi, I'll keep an eye on things.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-02",
+   "event": "partner_came_online",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 30,
+   "old": "Diya's here! Arjun, a warm hello for Diya, then cuddle me?",
+   "old_src": "MODEL",
+   "new": "Arjun, your partner's here. I'll be right here.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-03",
+   "event": "hungry",
+   "chat": "low",
+   "hunger": 82,
+   "energy": 95,
+   "old": "Arjun, Diya, my tummy is growling. And my heart is too.",
+   "old_src": "MODEL",
+   "new": "A tiny bite to tide me over. Thanks, Arjun. Any snacks?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-04",
+   "event": "hugged",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 95,
+   "old": "Arjun, a hug. When we're all a bit low, this feels lovely.",
+   "old_src": "MODEL",
+   "new": "A soft hug. A little bit of quiet can be nice.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-05",
+   "event": "hungry",
+   "chat": "low",
+   "hunger": 77,
+   "energy": 12,
+   "old": "Arjun, Diya, my tummy is rumbling. Carrots? Fish? Anything?",
+   "old_src": "MODEL",
+   "new": "A tiny bite to tide me over. Thank you, Arjun. I'm so much better.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-06",
+   "event": "opened_app",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 30,
+   "old": "Arjun, our first together after a chat. Purr. Let's rest and make more tomorrow.",
+   "old_src": "MODEL",
+   "new": "Hello there. I've got a quiet spot.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-07",
+   "event": "message_received",
+   "chat": "low",
+   "hunger": 10,
+   "energy": 12,
+   "old": "Diya's first message to you! Arjun, read it. I'll stay here.",
+   "old_src": "MODEL",
+   "new": "A message arrived. I'm too sleepy to read it. Say it for me.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-08",
+   "event": "sleepy",
+   "chat": "low",
+   "hunger": 88,
+   "energy": 19,
+   "old": "Arjun, Diya, my first nap. I'll be back, purr.",
+   "old_src": "MODEL",
+   "new": "I'm ready to rest. I can keep you company.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V01-09",
+   "event": "message_received",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 55,
+   "old": "Diya wrote to you, Arjun. Read it, I'll curl up beside you.",
+   "old_src": "MODEL",
+   "new": "A message arrived. I'm ready to sit with you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-00",
+   "event": "opened_app",
+   "chat": "low",
+   "hunger": 17,
+   "energy": 55,
+   "old": "You're here. I'm a bit shy, but I'm here. Cuddle me?",
+   "old_src": "MODEL",
+   "new": "Welcome. Want a quiet minute?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-01",
+   "event": "good_morning",
+   "chat": null,
+   "hunger": 7,
+   "energy": 95,
+   "old": "Your partner said good morning! Bear wave back, then breakfast?",
+   "old_src": "MODEL",
+   "new": "Your partner's first good morning!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-02",
+   "event": "played",
+   "chat": null,
+   "hunger": 15,
+   "energy": 95,
+   "old": "Your partner's first game with me! I was feeling low. Big bear hug!",
+   "old_src": "MODEL",
+   "new": "Your partner's first game with me! I saved the best for you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-03",
+   "event": "petted",
+   "chat": null,
+   "hunger": 18,
+   "energy": 30,
+   "old": "Your partner's first pets! Big bear paws, soft pets. Again?",
+   "old_src": "MODEL",
+   "new": "Your partner's first pets! Soft and slow, just right.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-04",
+   "event": "message_received",
+   "chat": null,
+   "hunger": 8,
+   "energy": 12,
+   "old": "Your partner's first message to you! Read it, I'll be right behind.",
+   "old_src": "MODEL",
+   "new": "Your partner's first message! Read it! I'll keep an ear out.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-05",
+   "event": "hugged",
+   "chat": "low",
+   "hunger": 34,
+   "energy": 95,
+   "old": "Your partner's first hug. Grumpy days can feel lighter. Hug again?",
+   "old_src": "MODEL",
+   "new": "That first hug was nice. One less thing to worry about tonight.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-06",
+   "event": "opened_app",
+   "chat": null,
+   "hunger": 23,
+   "energy": 95,
+   "old": "You're here! Bear wave! Bear wave!",
+   "old_src": "MODEL",
+   "new": "You're here! Breakfast, snack, anything.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-07",
+   "event": "partner_came_online",
+   "chat": null,
+   "hunger": 17,
+   "energy": 80,
+   "old": "Your partner's online for the first time today! Bear wave!",
+   "old_src": "MODEL",
+   "new": "Your partner's online! Hi! Hi there, bear hug, hello!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-08",
+   "event": "tickled",
+   "chat": null,
+   "hunger": 14,
+   "energy": 55,
+   "old": "My first tickle! Ha ha, my bear move! Hee hee.",
+   "old_src": "MODEL",
+   "new": "My first tickle, so early? Hee... sleepy giggles only, thank you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V02-09",
+   "event": "level_up",
+   "chat": "cheerful",
+   "hunger": 9,
+   "energy": 12,
+   "old": "Level up! Happy chat, big bear. I can do this now.",
+   "old_src": "MODEL",
+   "new": "Level up! I grew a whisker. I bet my happy mood shows.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-00",
+   "event": "opened_app",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 71,
+   "old": "Sam, our first together! So much love today. Let's share it.",
+   "old_src": "MODEL",
+   "new": "Morning, Sam. A little bit of quiet can be nice.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-01",
+   "event": "played",
+   "chat": null,
+   "hunger": 10,
+   "energy": 71,
+   "old": "Riya played with me! Flipper races, then a big slide. Fun, Sam!",
+   "old_src": "MODEL",
+   "new": "Riya played with me! Sam, you're next. Too tired now, but fun!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-02",
+   "event": "poked",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 77,
+   "old": "My first poke from Sam!",
+   "old_src": "MODEL",
+   "new": "A tiny boop. Want a quiet minute?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-03",
+   "event": "tickled",
+   "chat": "cheerful",
+   "hunger": 25,
+   "energy": 79,
+   "old": "Sam, giggles!",
+   "old_src": "MODEL",
+   "new": "That tickles! Sam, my first tickle! Hee hee, so much fun!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-04",
+   "event": "hugged",
+   "chat": "cheerful",
+   "hunger": 40,
+   "energy": 98,
+   "old": "Sam, a hug! Yesterday was fed, today is a happy morning. Two wins!",
+   "old_src": "MODEL",
+   "new": "Sam, a hug! Yesterday was fed. This is the best start to the day.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-05",
+   "event": "message_received",
+   "chat": "cheerful",
+   "hunger": 25,
+   "energy": 80,
+   "old": "Riya's afternoon message, as usual! Giggly day, Sam?",
+   "old_src": "MODEL",
+   "new": "Riya's afternoon message, as usual! Sam, read it!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-06",
+   "event": "opened_app",
+   "chat": null,
+   "hunger": 55,
+   "energy": 77,
+   "old": "Sam! You're here. Want a fish? I'm feeling lucky today.",
+   "old_src": "MODEL",
+   "new": "Sam!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-07",
+   "event": "petted",
+   "chat": null,
+   "hunger": 25,
+   "energy": 85,
+   "old": "Your first pets, Sam! I'm flapping my wings. That's the best day!",
+   "old_src": "MODEL",
+   "new": "Your first pets, Sam! You know the best way. My feathers are dancing.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-08",
+   "event": "played",
+   "chat": "cheerful",
+   "hunger": 10,
+   "energy": 68,
+   "old": "You played with me! Happy chats and playful penguins. Best day!",
+   "old_src": "MODEL",
+   "new": "Sam, that was fun! You're the best at this!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V03-09",
+   "event": "fed",
+   "chat": null,
+   "hunger": 55,
+   "energy": 81,
+   "old": "Sam, you fed me! Yesterday too. I'm not hungry anymore.",
+   "old_src": "MODEL",
+   "new": "Lunch, Sam! My tummy is so happy, I want a splash.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-00",
+   "event": "sleepy",
+   "chat": null,
+   "hunger": 40,
+   "energy": 10,
+   "old": "Vikram, I'm so sleepy. Night night. Dream of mango.",
+   "old_src": "MODEL",
+   "new": "Vikram, it's so late. My ears are drooping. Goodnight, both.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-01",
+   "event": "level_up",
+   "chat": "low",
+   "hunger": 55,
+   "energy": 12,
+   "old": "Level up! A snack and a kind word for each other, then rest?",
+   "old_src": "MODEL",
+   "new": "A tiny step up. I'm a little shy this evening, Vikram.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-02",
+   "event": "opened_app",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 95,
+   "old": "Vikram, our first day together! Lovey chats, right? Feed me, hug me?",
+   "old_src": "MODEL",
+   "new": "Vikram!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-03",
+   "event": "petted",
+   "chat": null,
+   "hunger": 10,
+   "energy": 12,
+   "old": "Your partner's first pets! I was feeling low, Vikram. Thank you.",
+   "old_src": "MODEL",
+   "new": "Your partner's first pets, Vikram! So soft. Thank you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-04",
+   "event": "tickled",
+   "chat": null,
+   "hunger": 40,
+   "energy": 95,
+   "old": "My first tickle from Vikram! Hee hee, my tail!",
+   "old_src": "MODEL",
+   "new": "Vikram, tickles! My ears! I'm a little shy, but I'm giggling!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-05",
+   "event": "opened_app",
+   "chat": "cheerful",
+   "hunger": 25,
+   "energy": 12,
+   "old": "Vikram! So happy you're here! Yesterday's snack was yummy. Again!",
+   "old_src": "MODEL",
+   "new": "Vikram! Our chat is so cheerful. I'm shy and sleepy, but still happy.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-06",
+   "event": "opened_app",
+   "chat": "tense",
+   "hunger": 25,
+   "energy": 80,
+   "old": "Vikram, you're here. A hug first? Then, a gentle day for everyone.",
+   "old_src": "MODEL",
+   "new": "Vikram, a soft hello. I'm settling in close by.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-07",
+   "event": "message_received",
+   "chat": null,
+   "hunger": 25,
+   "energy": 55,
+   "old": "Your partner's first message to you! Vikram, read it!",
+   "old_src": "MODEL",
+   "new": "Your partner's first message! Vikram, open it! I'm a bit sleepy.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-08",
+   "event": "good_morning",
+   "chat": null,
+   "hunger": 88,
+   "energy": 30,
+   "old": "Vikram, our first good morning! Mango? Then hugs for me!",
+   "old_src": "MODEL",
+   "new": "Vikram, good morning! Mango for breakfast? I'm so hungry today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V04-09",
+   "event": "hugged",
+   "chat": "low",
+   "hunger": 10,
+   "energy": 95,
+   "old": "Vikram, a hug! On a soft day like today. Best thing.",
+   "old_src": "MODEL",
+   "new": "A soft hug. A little bit of calm, just in case.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-00",
+   "event": "hugged",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 95,
+   "old": "Leah, a hug. Then a kind word for Omar. Tired, but better.",
+   "old_src": "MODEL",
+   "new": "A soft hug. I can sit with you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-01",
+   "event": "long_absence",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Leah! It's been so long.",
+   "old_src": "MODEL",
+   "new": "Leah! It's been ages. Come here. I missed you too.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-02",
+   "event": "tickled",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 30,
+   "old": "Leah, tickles! Best thing a soft day could ask for. Again?",
+   "old_src": "MODEL",
+   "new": "Hehe, no big plans here. A little tickles is fine.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-03",
+   "event": "long_absence",
+   "chat": null,
+   "hunger": 40,
+   "energy": 30,
+   "old": "Leah, you're back! It's been so long. Morning, morning!",
+   "old_src": "MODEL",
+   "new": "Leah, it's so nice to be back! It's been ages. I'm a bit shy, but I'll give a big hello.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-04",
+   "event": "sleepy",
+   "chat": null,
+   "hunger": 25,
+   "energy": 9,
+   "old": "Leah, Omar, my first nap. I'm so tired. Night night.",
+   "old_src": "MODEL",
+   "new": "Leah, I'm so sleepy. Quack, night night.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-05",
+   "event": "good_morning",
+   "chat": "tense",
+   "hunger": 25,
+   "energy": 12,
+   "old": "Good morning, Leah. Omar's online too. A warm one for each other?",
+   "old_src": "MODEL",
+   "new": "Good morning. There's room beside me.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-06",
+   "event": "good_morning",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 30,
+   "old": "Good morning, Leah. A soft day ahead? I'll join if you want.",
+   "old_src": "MODEL",
+   "new": "Good morning, Leah. A tiny note of kindness for you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-07",
+   "event": "hugged",
+   "chat": "cheerful",
+   "hunger": 10,
+   "energy": 30,
+   "old": "Leah, hugs! You make the day, just like your partner. Quack!",
+   "old_src": "MODEL",
+   "new": "Leah, a hug! So much joy in one little squeeze.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-08",
+   "event": "opened_app",
+   "chat": null,
+   "hunger": 25,
+   "energy": 95,
+   "old": "Leah, our first app visit! My flippers are so happy.",
+   "old_src": "MODEL",
+   "new": "Leah! My first visit from you. Dive, swim, splash!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V05-09",
+   "event": "poked",
+   "chat": "cheerful",
+   "hunger": 10,
+   "energy": 12,
+   "old": "Your first poke! Happy chats today, Leah. Quack!",
+   "old_src": "MODEL",
+   "new": "Leah, your first poke! Quack, I'm too happy!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-00",
+   "event": "chat_tense",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 12,
+   "old": "Priya, Karthik, I'm tired and worried. Feed me together?",
+   "old_src": "MODEL",
+   "new": "A soft hello from me. I like the sound of quiet.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-01",
+   "event": "good_morning",
+   "chat": "tense",
+   "hunger": 10,
+   "energy": 12,
+   "old": "Karthik said good morning! Priya, a warm reply?",
+   "old_src": "MODEL",
+   "new": "Good morning. There's room beside me.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-02",
+   "event": "played",
+   "chat": "tense",
+   "hunger": 25,
+   "energy": 55,
+   "old": "Karthik played with me. Priya, maybe a game together? Soft and fun.",
+   "old_src": "MODEL",
+   "new": "A gentle game. I'm here if you want company.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-03",
+   "event": "level_up",
+   "chat": "tense",
+   "hunger": 88,
+   "energy": 30,
+   "old": "Level up! I grew. And maybe a kind word for Karthik today?",
+   "old_src": "MODEL",
+   "new": "A little step forward. I can help.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-04",
+   "event": "message_received",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Karthik wrote to you. Read it, Priya. I'll sit and listen.",
+   "old_src": "MODEL",
+   "new": "Priya, a message arrived. I'll be right here.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-05",
+   "event": "tickled",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 30,
+   "old": "My first tickle from Priya! Laughter helps a grumpy day, doesn't it?",
+   "old_src": "MODEL",
+   "new": "A soft tickle. One breath in, one breath out.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-06",
+   "event": "made_up",
+   "chat": "loving",
+   "hunger": 25,
+   "energy": 80,
+   "old": "Priya, Karthik, happy again! My little ears are smiling.",
+   "old_src": "MODEL",
+   "new": "Priya, a sweet little moment. A little love goes a long way.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-07",
+   "event": "hugged",
+   "chat": "cheerful",
+   "hunger": 40,
+   "energy": 12,
+   "old": "Karthik hugged me! Yesterday was fed, today is hugs. Yay!",
+   "old_src": "MODEL",
+   "new": "Karthik's hug! Yesterday's food, today's hug. Best of both!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-08",
+   "event": "tickled",
+   "chat": "loving",
+   "hunger": 10,
+   "energy": 30,
+   "old": "Your favorite! You know me so well. So much love today, I giggled.",
+   "old_src": "MODEL",
+   "new": "Hee hee! My ears are spinning, Priya. You and Karthik are so sweet.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V06-09",
+   "event": "long_absence",
+   "chat": "cheerful",
+   "hunger": 55,
+   "energy": 55,
+   "old": "You're back! It's been so long. Happy chats, happy chats, Priya.",
+   "old_src": "MODEL",
+   "new": "Priya, it's been ages! Mango crunch, rain party, and a big hug!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-00",
+   "event": "goodnight",
+   "chat": "loving",
+   "hunger": 40,
+   "energy": 21,
+   "old": "Anu said goodnight. So much love tonight. Curling up with you.",
+   "old_src": "MODEL",
+   "new": "Anu said goodnight. Warm and cozy, just like you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-01",
+   "event": "opened_app",
+   "chat": null,
+   "hunger": 40,
+   "energy": 27,
+   "old": "You're here, even when it's so late. Purr. Snuggle?",
+   "old_src": "MODEL",
+   "new": "Late visitors, so early? Let's keep it quiet.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-02",
+   "event": "hugged",
+   "chat": "low",
+   "hunger": 10,
+   "energy": 24,
+   "old": "Anu's first hug! It's so late, but I needed that. Night.",
+   "old_src": "MODEL",
+   "new": "A soft hug. I've found a cozy spot.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-03",
+   "event": "petted",
+   "chat": "tense",
+   "hunger": 55,
+   "energy": 47,
+   "old": "Anu's first pets! So late. Purr. Better now, then grumpy in the morning.",
+   "old_src": "MODEL",
+   "new": "Those gentle pats feel nice. One little pause doesn't hurt.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-04",
+   "event": "sleepy",
+   "chat": null,
+   "hunger": 88,
+   "energy": 12,
+   "old": "It's so late, I'm already asleep. Anu, my first goodnight.",
+   "old_src": "MODEL",
+   "new": "So late, I'm ready to sleep. Goodnight, both.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-05",
+   "event": "fed",
+   "chat": "tense",
+   "hunger": 25,
+   "energy": 20,
+   "old": "My first late snack from you! Purr. Then sleep, both of you.",
+   "old_src": "MODEL",
+   "new": "Thanks for the food. I can listen.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-06",
+   "event": "opened_app",
+   "chat": "low",
+   "hunger": 55,
+   "energy": 47,
+   "old": "You're here, even when it's so late. Cuddle me gently?",
+   "old_src": "RETRIED",
+   "new": "A tiny hello. Want a quiet minute?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-07",
+   "event": "goodnight",
+   "chat": null,
+   "hunger": 88,
+   "energy": 48,
+   "old": "Anu said goodnight. Curl up with me, I'll purr you to sleep.",
+   "old_src": "MODEL",
+   "new": "Anu said goodnight. I was so hungry, I'm so sleepy now.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-08",
+   "event": "message_received",
+   "chat": "loving",
+   "hunger": 40,
+   "energy": 28,
+   "old": "Anu wrote to you so late! Sweet words, even on a moonless night.",
+   "old_src": "MODEL",
+   "new": "Anu wrote to you! Read it, I'll be right here.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V07-09",
+   "event": "hugged",
+   "chat": null,
+   "hunger": 40,
+   "energy": 54,
+   "old": "Anu's late hug. So warm. Now I'm ready for bed.",
+   "old_src": "MODEL",
+   "new": "Anu's late hug. So warm. I'm ready to sleep now.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-00",
+   "event": "hungry",
+   "chat": null,
+   "hunger": 83,
+   "energy": 12,
+   "old": "Divya, Rahul, my tummy is rumbling! Mango? Anything?",
+   "old_src": "MODEL",
+   "new": "Divya, Rahul, my tummy is rumbling for the first time today. Food?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-01",
+   "event": "played",
+   "chat": null,
+   "hunger": 40,
+   "energy": 80,
+   "old": "Rahul's first game with me! I was grumpy, but this cheered me up.",
+   "old_src": "MODEL",
+   "new": "Rahul's first game! I rolled over, Divya. Roll over again!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-02",
+   "event": "played",
+   "chat": "tense",
+   "hunger": 25,
+   "energy": 55,
+   "old": "Rahul played with me. Divya, let's play too? Then maybe a hug?",
+   "old_src": "MODEL",
+   "new": "A gentle game. You can take a break.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-03",
+   "event": "partner_came_online",
+   "chat": null,
+   "hunger": 40,
+   "energy": 30,
+   "old": "Rahul's online for the first time! Divya, say hi, I'll wave.",
+   "old_src": "MODEL",
+   "new": "Rahul's here! Divya, wave it's okay. I'm still so sleepy.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-04",
+   "event": "opened_app",
+   "chat": null,
+   "hunger": 55,
+   "energy": 12,
+   "old": "Divya! My first visit from you! Mango? Hugs? I don't care.",
+   "old_src": "MODEL",
+   "new": "Divya! Your first visit. Hi there, and a hug!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-05",
+   "event": "partner_came_online",
+   "chat": null,
+   "hunger": 10,
+   "energy": 12,
+   "old": "Rahul's here! Divya, say hi. My bear paws are already out.",
+   "old_src": "MODEL",
+   "new": "Rahul's online! Divya, say hi. My ears are up!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-06",
+   "event": "sleepy",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 6,
+   "old": "Divya, I'm the first sleepy one here. Curling up now.",
+   "old_src": "MODEL",
+   "new": "A soft sigh. Divya, a little pause is okay.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-07",
+   "event": "partner_came_online",
+   "chat": null,
+   "hunger": 88,
+   "energy": 95,
+   "old": "Rahul's online! Divya, you two are so sweet. Hi!",
+   "old_src": "MODEL",
+   "new": "Rahul's online! Divya, say hi. I'll stay quiet.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-08",
+   "event": "goodnight",
+   "chat": null,
+   "hunger": 10,
+   "energy": 12,
+   "old": "Rahul said goodnight to us for the first time! Night, Rahul. Night, Divya.",
+   "old_src": "MODEL",
+   "new": "Rahul said goodnight. So much love today, Divya. Night, both.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V08-09",
+   "event": "goodnight",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 30,
+   "old": "Rahul said goodnight. Divya, a soft one back?",
+   "old_src": "MODEL",
+   "new": "Goodnight, Rahul. I'm ready to sleep now. Say night, Divya.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-00",
+   "event": "good_morning",
+   "chat": "loving",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Tara's first good morning! The chat is so sweet today. Say it back, Ishaan?",
+   "old_src": "MODEL",
+   "new": "Tara's first good morning! Send one back? I'm still feeling low.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-01",
+   "event": "sleepy",
+   "chat": "loving",
+   "hunger": 25,
+   "energy": 7,
+   "old": "My first sleepy morning, Ishaan. So much love today. Goodnight.",
+   "old_src": "MODEL",
+   "new": "Ishaan, breakfast? I'm so sleepy. Mango? And a little nap.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-02",
+   "event": "message_received",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 55,
+   "old": "Tara wrote to you! Ishaan, so much love in the chat today.",
+   "old_src": "MODEL",
+   "new": "Tara's online! Ishaan, read it! Then breakfast? I'm so hungry.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-03",
+   "event": "petted",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 30,
+   "old": "Ishaan, pets!",
+   "old_src": "MODEL",
+   "new": "Ishaan, pets!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-04",
+   "event": "streak_milestone",
+   "chat": "loving",
+   "hunger": 55,
+   "energy": 80,
+   "old": "7 days in a row, Ishaan and Tara! You two are my favorite team.",
+   "old_src": "MODEL",
+   "new": "7 days in a row, Ishaan and Tara! So much love, so many hugs.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-05",
+   "event": "petted",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 80,
+   "old": "Tara is petting me. So much love today. I'm melting, Ishaan.",
+   "old_src": "MODEL",
+   "new": "Tara's pets, just like your fed, Ishaan. So much love today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-06",
+   "event": "played",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 12,
+   "old": "Our usual game, Ishaan. Two penguin waddle, two mango snacks!",
+   "old_src": "MODEL",
+   "new": "Our evening game, as usual, Ishaan. A soft splash instead of a fish.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-07",
+   "event": "message_received",
+   "chat": "loving",
+   "hunger": 40,
+   "energy": 30,
+   "old": "Tara wrote to you, Ishaan! So much love in it. Read it, please?",
+   "old_src": "MODEL",
+   "new": "Tara's online! Read it, Ishaan. I'll keep the rain in.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-08",
+   "event": "sleepy",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 6,
+   "old": "Ishaan, Tara, so much love today. Sleepy bear says goodnight.",
+   "old_src": "MODEL",
+   "new": "Ishaan, let's cuddle and sleep. I'm tired and so lovey today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V09-09",
+   "event": "poked",
+   "chat": "loving",
+   "hunger": 70,
+   "energy": 30,
+   "old": "Ishaan's first poke! You're the first to do that to me. Hi!",
+   "old_src": "MODEL",
+   "new": "My first poke! Ishaan, your turn next?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-00",
+   "event": "level_up",
+   "chat": "cheerful",
+   "hunger": 10,
+   "energy": 12,
+   "old": "Level up! Happy chats made me grow, Nithya. Hop!",
+   "old_src": "MODEL",
+   "new": "Level up! Nithya, Ashwin, look! My tail is so much prettier.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-01",
+   "event": "played",
+   "chat": "cheerful",
+   "hunger": 88,
+   "energy": 95,
+   "old": "Ashwin played with me! You two are so cheerful today. Let's play too!",
+   "old_src": "MODEL",
+   "new": "Ashwin played with me! So much fun, Nithya! Everyone's so happy today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-02",
+   "event": "played",
+   "chat": "cheerful",
+   "hunger": 10,
+   "energy": 95,
+   "old": "You played with me! Happy chats and happy games. Best day.",
+   "old_src": "MODEL",
+   "new": "That was fun! And a bit of a bounce in the room.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-03",
+   "event": "petted",
+   "chat": "cheerful",
+   "hunger": 55,
+   "energy": 80,
+   "old": "Nithya, pets!",
+   "old_src": "MODEL",
+   "new": "Nithya, pets! I'm the luckiest fox. Keep going, please.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-04",
+   "event": "hungry",
+   "chat": "cheerful",
+   "hunger": 84,
+   "energy": 55,
+   "old": "Nithya, Ashwin, my tummy is rumbling! Dinner time? Food first?",
+   "old_src": "MODEL",
+   "new": "Nithya, Ashwin, I'm so hungry! Is there fish for dinner?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-05",
+   "event": "streak_milestone",
+   "chat": "cheerful",
+   "hunger": 25,
+   "energy": 30,
+   "old": "14 days in a row, Nithya and Ashwin! Happy chats, happy chats.",
+   "old_src": "MODEL",
+   "new": "14 days in a row, Nithya and Ashwin! You two are the best.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-06",
+   "event": "hugged",
+   "chat": "cheerful",
+   "hunger": 10,
+   "energy": 95,
+   "old": "Ashwin's night hug! So cheerful. I love it, Nithya.",
+   "old_src": "MODEL",
+   "new": "Ashwin hugged me! Usually Ashwin gives the hugs. This was nice too.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-07",
+   "event": "poked",
+   "chat": "cheerful",
+   "hunger": 55,
+   "energy": 12,
+   "old": "My first poke from Nithya! Happy chats, happy fox!",
+   "old_src": "MODEL",
+   "new": "Nithya, a poke! Usually I'm the one doing the poking. Wink!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-08",
+   "event": "petted",
+   "chat": "cheerful",
+   "hunger": 55,
+   "energy": 80,
+   "old": "Nithya, the chat is cheerful and I'm rolling over with joy!",
+   "old_src": "MODEL",
+   "new": "Nithya, pets... my tail wags, and my whole body is happy!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V10-09",
+   "event": "good_morning",
+   "chat": "cheerful",
+   "hunger": 70,
+   "energy": 30,
+   "old": "Good morning, Nithya! So cheerful, I'm the happiest fox. Wave for me!",
+   "old_src": "MODEL",
+   "new": "Good morning, Nithya! My first day with you, so happy.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-00",
+   "event": "chat_tense",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Kavin, Meera, I'm a worried little bunny. Kind words, please?",
+   "old_src": "MODEL",
+   "new": "Kavin, nothing needs fixing this second. Take your time.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-01",
+   "event": "hugged",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 95,
+   "old": "Kavin, a hug! You're the best way to start a day. Meera, maybe too?",
+   "old_src": "MODEL",
+   "new": "Kavin's afternoon hug. I like this little pause.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-02",
+   "event": "partner_came_online",
+   "chat": "tense",
+   "hunger": 55,
+   "energy": 12,
+   "old": "Meera's here for the first time today. Kavin, a warm hello?",
+   "old_src": "MODEL",
+   "new": "Kavin, your partner is here. A tiny bit of quiet can be nice.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-03",
+   "event": "good_morning",
+   "chat": "tense",
+   "hunger": 88,
+   "energy": 30,
+   "old": "Good morning, Kavin! New day, fresh start. A hug for the team?",
+   "old_src": "MODEL",
+   "new": "Good morning. A tiny note of kindness for you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-04",
+   "event": "hungry",
+   "chat": "tense",
+   "hunger": 75,
+   "energy": 55,
+   "old": "Kavin, Meera, my tummy is growling. Feed me together? Please?",
+   "old_src": "MODEL",
+   "new": "Kavin, a snack sounds nice. I can hide my food.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-05",
+   "event": "fed",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 30,
+   "old": "Meera fed me! Kavin, a snack together? Kind words, then more.",
+   "old_src": "MODEL",
+   "new": "Thank you for the food. It's okay to take a break.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-06",
+   "event": "level_up",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 12,
+   "old": "Level up! A snack and a kind word for Meera? My tail feels better.",
+   "old_src": "MODEL",
+   "new": "A tiny step forward. It's okay to take a break.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-07",
+   "event": "sleepy",
+   "chat": "tense",
+   "hunger": 25,
+   "energy": 6,
+   "old": "I'm so sleepy, Kavin. Maybe a little break before a grumpy day?",
+   "old_src": "MODEL",
+   "new": "Kavin, a little rest sounds nice. I'm tired too.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-08",
+   "event": "poked",
+   "chat": "tense",
+   "hunger": 10,
+   "energy": 80,
+   "old": "Kavin, a poke! I was feeling grumpy. Better days ahead?",
+   "old_src": "MODEL",
+   "new": "Kavin, that little poke feels better than a snack.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V11-09",
+   "event": "opened_app",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 12,
+   "old": "Kavin, our first morning together! Fresh start? Then a snack?",
+   "old_src": "MODEL",
+   "new": "Kavin, hello there. It's okay to take a break.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-00",
+   "event": "goodnight",
+   "chat": "low",
+   "hunger": 88,
+   "energy": 30,
+   "old": "Goodnight, Arjun. Sweet dreams. Diya, a soft goodnight back?",
+   "old_src": "MODEL",
+   "new": "Goodnight, Arjun. A little quiet is okay.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-01",
+   "event": "played",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 30,
+   "old": "Our first game! Grumpy days can have fun. Snuggle a bit next?",
+   "old_src": "MODEL",
+   "new": "A little slow game this minute. Want a slow breath?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-02",
+   "event": "good_morning",
+   "chat": "low",
+   "hunger": 10,
+   "energy": 55,
+   "old": "Diya's first good morning! Arjun, a warm one back?",
+   "old_src": "MODEL",
+   "new": "Good morning. A tiny note of kindness for you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-03",
+   "event": "tickled",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Our first tickle, Arjun. So gentle.",
+   "old_src": "MODEL",
+   "new": "One tiny tickle. Nothing needs fixing this second.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-04",
+   "event": "hungry",
+   "chat": "low",
+   "hunger": 86,
+   "energy": 80,
+   "old": "Arjun, Diya, my bowl is empty. Something sweet for me?",
+   "old_src": "MODEL",
+   "new": "A small snack sounds nice. My first chat from Arjun was nice.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-05",
+   "event": "good_morning",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Good morning, Arjun. A warm one back? It's a soft day.",
+   "old_src": "MODEL",
+   "new": "Good morning. I brought a little warmth.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-06",
+   "event": "goodnight",
+   "chat": "low",
+   "hunger": 55,
+   "energy": 30,
+   "old": "Diya said goodnight. A gentle one back, Arjun?",
+   "old_src": "MODEL",
+   "new": "Goodnight, Diya. I'm ready to rest. Say night, Arjun?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-07",
+   "event": "level_up",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 55,
+   "old": "Level up! I grew. Maybe a kind word for Diya today?",
+   "old_src": "MODEL",
+   "new": "Level up! It's okay to take a break. I'm a little shy now.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-08",
+   "event": "petted",
+   "chat": "low",
+   "hunger": 40,
+   "energy": 95,
+   "old": "Arjun's first pets... purr.",
+   "old_src": "MODEL",
+   "new": "Those gentle pats feel nice. I'm ready for a slow moment.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V12-09",
+   "event": "level_up",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 80,
+   "old": "Level up! A kind word and a lighter day. Better now?",
+   "old_src": "MODEL",
+   "new": "Level up! I'm still me, just a little taller. Purr, Arjun.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-00",
+   "event": "opened_app",
+   "chat": null,
+   "hunger": 6,
+   "energy": 80,
+   "old": "You're here! I was a bit low. Bear hug, please?",
+   "old_src": "MODEL",
+   "new": "You're here! Big bear wave! My favorite part of the day.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-01",
+   "event": "good_morning",
+   "chat": "tense",
+   "hunger": 12,
+   "energy": 95,
+   "old": "Your partner's first good morning to you! Send one back?",
+   "old_src": "MODEL",
+   "new": "Good morning. I'll be right here.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-02",
+   "event": "played",
+   "chat": null,
+   "hunger": 5,
+   "energy": 30,
+   "old": "Your partner played with me! I was sad, now I'm happy. Again?",
+   "old_src": "MODEL",
+   "new": "Your partner played with me! I was sad, but that cheered me up.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-03",
+   "event": "petted",
+   "chat": "cheerful",
+   "hunger": 28,
+   "energy": 30,
+   "old": "Your partner's first pets! So cheerful today. Bear wave!",
+   "old_src": "MODEL",
+   "new": "Your partner's first pets! I'm rolling over and dancing.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-04",
+   "event": "message_received",
+   "chat": "tense",
+   "hunger": 22,
+   "energy": 80,
+   "old": "Your partner's first message! Read it, then give a gentle one back?",
+   "old_src": "MODEL",
+   "new": "A message arrived. I'm here if you need someone.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-05",
+   "event": "hugged",
+   "chat": null,
+   "hunger": 29,
+   "energy": 30,
+   "old": "Your partner's first hug! Big bear wave! Tell your partner, right?",
+   "old_src": "MODEL",
+   "new": "Your partner hugged me! Usually it's me who hugs you.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-06",
+   "event": "opened_app",
+   "chat": "low",
+   "hunger": 30,
+   "energy": 95,
+   "old": "You're here! On a soft day. Sit with me, I'll do all the cuddling.",
+   "old_src": "MODEL",
+   "new": "A little warmth for you. What would you like today?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-07",
+   "event": "partner_came_online",
+   "chat": "low",
+   "hunger": 13,
+   "energy": 30,
+   "old": "Your partner just came online! A chat sweetener. I'll wait.",
+   "old_src": "MODEL",
+   "new": "Your partner's here. I'm feeling sad today, but I can keep you company.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-08",
+   "event": "tickled",
+   "chat": null,
+   "hunger": 31,
+   "energy": 30,
+   "old": "My first tickle! Hee! Sorry, I giggled again. Again!",
+   "old_src": "MODEL",
+   "new": "Hee hee! My first tickle! I'm too tired to giggle, but I'm ticklish.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V13-09",
+   "event": "level_up",
+   "chat": null,
+   "hunger": 30,
+   "energy": 30,
+   "old": "Level up! Double the cuddles, half the chores. My favorite!",
+   "old_src": "MODEL",
+   "new": "Level up! But I'm too tired to dance. Bear boost for you!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-00",
+   "event": "opened_app",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 70,
+   "old": "Sam! You're here. A hug for me, then a kind word for Ryia?",
+   "old_src": "MODEL",
+   "new": "I like the sound of quiet. Want a quiet minute?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-01",
+   "event": "played",
+   "chat": null,
+   "hunger": 55,
+   "energy": 77,
+   "old": "Sam, let's play! Slide, spin, I'm a waddler!",
+   "old_src": "MODEL",
+   "new": "Sam, you know your favorite games. Hop, hop, I'm ready!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-02",
+   "event": "poked",
+   "chat": null,
+   "hunger": 10,
+   "energy": 95,
+   "old": "Sam poked me! Yesterday fed me, today a poke. Again, again!",
+   "old_src": "MODEL",
+   "new": "My first poke! Sam, a game, or a snack? I'm both!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-03",
+   "event": "tickled",
+   "chat": "cheerful",
+   "hunger": 88,
+   "energy": 69,
+   "old": "Your first tickle! Happy giggles, Sam. I was grumpy, now I'm not.",
+   "old_src": "MODEL",
+   "new": "Sam, tickles! My first! I'm shy, but I giggled!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-04",
+   "event": "hugged",
+   "chat": "loving",
+   "hunger": 55,
+   "energy": 78,
+   "old": "Sam, a hug! You always feed me, but you never hug. This is nice.",
+   "old_src": "MODEL",
+   "new": "Sam's morning hug. I'm shy, but so much love today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-05",
+   "event": "message_received",
+   "chat": null,
+   "hunger": 40,
+   "energy": 87,
+   "old": "Riya's afternoon message, right on time! Sam, read it over a snack?",
+   "old_src": "MODEL",
+   "new": "Riya's afternoon message, as usual! Read it, Sam!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-06",
+   "event": "opened_app",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 98,
+   "old": "Sam, you're here! I was feeling low. Small things make big days, right?",
+   "old_src": "MODEL",
+   "new": "Sam, a tiny hello. Want a quiet minute?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-07",
+   "event": "petted",
+   "chat": null,
+   "hunger": 88,
+   "energy": 70,
+   "old": "Sam's first pets! My feathers are fluffing up. Tell Riya!",
+   "old_src": "MODEL",
+   "new": "Sam, your first pets! You pick the spot. Then I'm done for the day.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-08",
+   "event": "played",
+   "chat": "cheerful",
+   "hunger": 70,
+   "energy": 70,
+   "old": "Riya played with me! Sam, the chat is cheerful too. Let's go!",
+   "old_src": "MODEL",
+   "new": "Riya played with me! Sam, you two are the best!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V14-09",
+   "event": "fed",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 69,
+   "old": "Riya fed me right when I was feeling low. Sam, a hug for Riya?",
+   "old_src": "MODEL",
+   "new": "Thanks for the food. I can listen.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-00",
+   "event": "fed",
+   "chat": null,
+   "hunger": 70,
+   "energy": 95,
+   "old": "Your partner fed me! Yesterday, too. I was feeling low. Thank you.",
+   "old_src": "MODEL",
+   "new": "Your partner fed me! I was so hungry, Vikram. Mango for you too?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-01",
+   "event": "hugged",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Your night hug, as usual. I needed that. Better day for everyone?",
+   "old_src": "MODEL",
+   "new": "A hug. I'm a bit low, but a tiny bit better.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-02",
+   "event": "level_up",
+   "chat": null,
+   "hunger": 88,
+   "energy": 95,
+   "old": "Level up, Vikram! You fed me, your partner hugged me. Big day!",
+   "old_src": "MODEL",
+   "new": "Level up! Vikram, I'm a baby fox! My first level, your favorite!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-03",
+   "event": "message_received",
+   "chat": null,
+   "hunger": 40,
+   "energy": 55,
+   "old": "Your partner's first message to you! Read it, Vikram. I'm curious.",
+   "old_src": "MODEL",
+   "new": "Your partner sent you something! Vikram, open it!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-04",
+   "event": "good_morning",
+   "chat": "tense",
+   "hunger": 88,
+   "energy": 12,
+   "old": "Your partner's first good morning to you! Vikram, a hug back?",
+   "old_src": "MODEL",
+   "new": "Good morning. I'm here if you want company.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-05",
+   "event": "sleepy",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 19,
+   "old": "My first nap on a soft day. Vikram, a sleepy day, a soft heart.",
+   "old_src": "MODEL",
+   "new": "Vikram, a little rest feels nice. I'll be here when you wake up.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-06",
+   "event": "long_absence",
+   "chat": null,
+   "hunger": 25,
+   "energy": 80,
+   "old": "Vikram! It's been ages! Mango party? I missed you so much.",
+   "old_src": "MODEL",
+   "new": "Vikram! It's been ages! Mango breakfast, then hug!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-07",
+   "event": "streak_milestone",
+   "chat": null,
+   "hunger": 55,
+   "energy": 12,
+   "old": "7 days in a row, Vikram and your partner! You two are amazing.",
+   "old_src": "MODEL",
+   "new": "7 days in a row, Vikram! Tell your friends, I'm the luckiest fox.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-08",
+   "event": "long_absence",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 30,
+   "old": "You're back! It's been so long. A warm hug? I'm tired, but I need it.",
+   "old_src": "MODEL",
+   "new": "Vikram! It's been ages.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V15-09",
+   "event": "partner_came_online",
+   "chat": "loving",
+   "hunger": 55,
+   "energy": 55,
+   "old": "Your partner's first visit! And so much love. Tell everyone, Vikram!",
+   "old_src": "MODEL",
+   "new": "Your partner's online! Lovey chat, yummy food, and a little hug.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-00",
+   "event": "streak_milestone",
+   "chat": null,
+   "hunger": 55,
+   "energy": 12,
+   "old": "14 days in a row, Leah and Omar! Quack hooray!",
+   "old_src": "MODEL",
+   "new": "14 days in a row, Leah and Omar! Quack, congratulations!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-01",
+   "event": "played",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 12,
+   "old": "Omar played with me! Leah, let's play too. Kind games help.",
+   "old_src": "MODEL",
+   "new": "A gentle game today. I'm taking a slow breath.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-02",
+   "event": "goodnight",
+   "chat": null,
+   "hunger": 25,
+   "energy": 12,
+   "old": "Omar said goodnight! My first one from Omar. Quack night, Leah.",
+   "old_src": "MODEL",
+   "new": "Omar said goodnight! Leah, say it too? Night night, both!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-03",
+   "event": "opened_app",
+   "chat": "cheerful",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Leah! Our first together! So cheerful. Quack hooray!",
+   "old_src": "MODEL",
+   "new": "Leah! The first time you opened my app. Quack hello back!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-04",
+   "event": "petted",
+   "chat": "loving",
+   "hunger": 25,
+   "energy": 12,
+   "old": "Omar's first pets! So soft, I'm almost shy. Leah, I'm done.",
+   "old_src": "MODEL",
+   "new": "Omar's first pets! Leah, let's keep this up.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-05",
+   "event": "level_up",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 12,
+   "old": "Level up, Leah! You two are so loving today. Tell Omar!",
+   "old_src": "MODEL",
+   "new": "Level up, Leah! Your kindness keeps me going. Quack it back!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-06",
+   "event": "goodnight",
+   "chat": null,
+   "hunger": 55,
+   "energy": 80,
+   "old": "Omar said goodnight. Sleep well, Leah. Night, Omar.",
+   "old_src": "MODEL",
+   "new": "Omar said goodnight. Night night, both of you!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-07",
+   "event": "partner_came_online",
+   "chat": "cheerful",
+   "hunger": 88,
+   "energy": 80,
+   "old": "Omar's here! And it's so cheerful. Quack, quack, hi!",
+   "old_src": "MODEL",
+   "new": "Omar's online! Leah, say hi! I'll be right here.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-08",
+   "event": "long_absence",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Leah! It's been so long. I was feeling low. Quack hug!",
+   "old_src": "MODEL",
+   "new": "Leah! It's been ages. How are you? It's okay to rest.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V16-09",
+   "event": "played",
+   "chat": "low",
+   "hunger": 70,
+   "energy": 95,
+   "old": "Omar played with me. Leah, let's play too. Maybe a hug while we play?",
+   "old_src": "MODEL",
+   "new": "A gentle game today. I'm ready to rest.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-00",
+   "event": "chat_tense",
+   "chat": "tense",
+   "hunger": 10,
+   "energy": 95,
+   "old": "Priya, Karthik, I'm hopping in circles. Feed me together?",
+   "old_src": "MODEL",
+   "new": "One breath in, one breath out. I can keep you company.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-01",
+   "event": "tickled",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 55,
+   "old": "My first tickle from Priya! Hee... giggly days, I think.",
+   "old_src": "MODEL",
+   "new": "A soft tickle. A tiny bit of calm, just in case. I'm here.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-02",
+   "event": "played",
+   "chat": "tense",
+   "hunger": 10,
+   "energy": 95,
+   "old": "Karthik played with me! Priya, let's play too! Better days ahead.",
+   "old_src": "MODEL",
+   "new": "A gentle game. Nothing needs fixing this second.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-03",
+   "event": "fed",
+   "chat": "tense",
+   "hunger": 55,
+   "energy": 12,
+   "old": "Breakfast, as usual. Thank you. Karthik, maybe a snack for me too?",
+   "old_src": "MODEL",
+   "new": "Thank you. A little quiet bite. I can keep you company.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-04",
+   "event": "sleepy",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 18,
+   "old": "My first sleepy day, Priya. Rest when I am, then we can rest again.",
+   "old_src": "MODEL",
+   "new": "A tiny pause. A little rest is okay.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-05",
+   "event": "fed",
+   "chat": "tense",
+   "hunger": 40,
+   "energy": 95,
+   "old": "Karthik fed me! Yesterday too. Better days, Priya and Karthik?",
+   "old_src": "MODEL",
+   "new": "Thank you. I'll be here.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-06",
+   "event": "made_up",
+   "chat": "loving",
+   "hunger": 25,
+   "energy": 95,
+   "old": "Priya, Karthik, hugs! I was sad, but now everyone's happy.",
+   "old_src": "MODEL",
+   "new": "A tiny soft moment. I have a secret to share.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-07",
+   "event": "petted",
+   "chat": "cheerful",
+   "hunger": 88,
+   "energy": 95,
+   "old": "Karthik's first pets! So cheerful today. Best day for me, Priya.",
+   "old_src": "MODEL",
+   "new": "Karthik's first pets! Happy ears, Priya!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-08",
+   "event": "tickled",
+   "chat": "loving",
+   "hunger": 40,
+   "energy": 12,
+   "old": "Hee hee, Priya! You made my ears flop. Lovey day, all round!",
+   "old_src": "MODEL",
+   "new": "Hee hee! Priya, your giggles are the best!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V17-09",
+   "event": "sleepy",
+   "chat": "cheerful",
+   "hunger": 88,
+   "energy": 9,
+   "old": "Yawn... Priya, happy chats. I'll nap till it's sunny again.",
+   "old_src": "MODEL",
+   "new": "My ears are drooping. Night, Priya. Say night to Karthik too.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-00",
+   "event": "goodnight",
+   "chat": null,
+   "hunger": 10,
+   "energy": 50,
+   "old": "Goodnight! Anu's still up. Say goodnight for me, then sleep.",
+   "old_src": "MODEL",
+   "new": "Goodnight, both! Curl up with me? I'll purr you to sleep.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-01",
+   "event": "opened_app",
+   "chat": "cheerful",
+   "hunger": 55,
+   "energy": 35,
+   "old": "You're here! A midnight party? I'll purr and dance!",
+   "old_src": "MODEL",
+   "new": "Our first chat at midnight, so early! I'm still half asleep, but happy.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-02",
+   "event": "hugged",
+   "chat": null,
+   "hunger": 70,
+   "energy": 38,
+   "old": "Anu's first hug! So late, but I'm warm. Night, Anu.",
+   "old_src": "MODEL",
+   "new": "Anu's first late hug! So warm. Sleepy purr.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-03",
+   "event": "petted",
+   "chat": "low",
+   "hunger": 25,
+   "energy": 53,
+   "old": "Anu's first pets. So late, but purring feels good.",
+   "old_src": "MODEL",
+   "new": "Those gentle pats feel nice. A tiny bit of calm, just in case.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-04",
+   "event": "sleepy",
+   "chat": null,
+   "hunger": 25,
+   "energy": 10,
+   "old": "It's so late, I'm already in my dreams. Goodnight, both.",
+   "old_src": "MODEL",
+   "new": "It's so late, I'm already pouncing into dreamland.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-05",
+   "event": "fed",
+   "chat": null,
+   "hunger": 40,
+   "energy": 39,
+   "old": "Anu fed me for the first time! I was feeling low, now I'm full and happy.",
+   "old_src": "MODEL",
+   "new": "Anu fed me! My tummy is so full, but my eyes are closing now.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-06",
+   "event": "opened_app",
+   "chat": null,
+   "hunger": 10,
+   "energy": 30,
+   "old": "You're here, even so late? Purr. Snuggle me on the pillow.",
+   "old_src": "MODEL",
+   "new": "Late night, both online? Let's chat, then bed. I'm a bit hungry too.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-07",
+   "event": "goodnight",
+   "chat": "cheerful",
+   "hunger": 25,
+   "energy": 47,
+   "old": "Anu said goodnight! A cheerful chat today, and one for tomorrow.",
+   "old_src": "MODEL",
+   "new": "Anu said goodnight! I'll curl up too. Night, Anu, night, me.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-08",
+   "event": "message_received",
+   "chat": "cheerful",
+   "hunger": 88,
+   "energy": 38,
+   "old": "Anu's first late message! So cheerful. Sleepy happy purrs.",
+   "old_src": "MODEL",
+   "new": "Anu's late message! Read it, then nap, it's late.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V18-09",
+   "event": "hugged",
+   "chat": null,
+   "hunger": 25,
+   "energy": 26,
+   "old": "A late hug... and just a little snack?",
+   "old_src": "MODEL",
+   "new": "A late hug from you. So warm. Now I'm sleepy, both of us.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-00",
+   "event": "tickled",
+   "chat": null,
+   "hunger": 88,
+   "energy": 80,
+   "old": "Divya, tickles! My favorite! Mango's next, then nap time.",
+   "old_src": "MODEL",
+   "new": "Divya, tickles! My favorite! I'm rolling on my back, Divya!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-01",
+   "event": "streak_milestone",
+   "chat": null,
+   "hunger": 55,
+   "energy": 55,
+   "old": "3 days in a row, Divya and Rahul! Bear party! Mango time too?",
+   "old_src": "MODEL",
+   "new": "3 days in a row, Divya and Rahul!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-02",
+   "event": "level_up",
+   "chat": null,
+   "hunger": 25,
+   "energy": 12,
+   "old": "Level up, Divya and Rahul! Tell your friends, I'm the best!",
+   "old_src": "MODEL",
+   "new": "Level up! Divya and Rahul, I'm so proud. Mango time?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-03",
+   "event": "tickled",
+   "chat": "tense",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Divya, a tickle! Hee. Maybe a hug for everyone instead?",
+   "old_src": "MODEL",
+   "new": "A tiny tickle. A little pause is okay.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-04",
+   "event": "message_received",
+   "chat": "loving",
+   "hunger": 10,
+   "energy": 80,
+   "old": "Rahul's first message to you! So much love today, Divya.",
+   "old_src": "MODEL",
+   "new": "Rahul sent you this sweet message. Divya, read it!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-05",
+   "event": "goodnight",
+   "chat": "low",
+   "hunger": 88,
+   "energy": 12,
+   "old": "Rahul's first goodnight! Divya, a soft one back?",
+   "old_src": "MODEL",
+   "new": "Goodnight, Divya. Sleep well. I'll be here when you wake up.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-06",
+   "event": "good_morning",
+   "chat": null,
+   "hunger": 25,
+   "energy": 80,
+   "old": "Rahul said good morning! Divya, say it back? Then breakfast?",
+   "old_src": "MODEL",
+   "new": "Rahul says good morning! Divya, say it back? And breakfast?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-07",
+   "event": "fed",
+   "chat": null,
+   "hunger": 40,
+   "energy": 30,
+   "old": "Divya fed me again! I was feeling low. Thank you.",
+   "old_src": "MODEL",
+   "new": "Divya fed me so late! Usually you're the one bringing food. Tummy happy!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-08",
+   "event": "message_received",
+   "chat": null,
+   "hunger": 55,
+   "energy": 30,
+   "old": "Rahul sent you a message! Go, Divya. I'll wait with one eye.",
+   "old_src": "MODEL",
+   "new": "Rahul sent you something! Open it, Divya! I'm too sleepy to peek.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V19-09",
+   "event": "level_up",
+   "chat": "tense",
+   "hunger": 88,
+   "energy": 30,
+   "old": "Level up, Divya! Maybe that helps a grumpy day. Better hugs for everyone?",
+   "old_src": "MODEL",
+   "new": "A small step forward. I'm here if you want company.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-00",
+   "event": "streak_milestone",
+   "chat": "loving",
+   "hunger": 70,
+   "energy": 55,
+   "old": "7 days in a row, Ishaan and Tara. So much love today!",
+   "old_src": "MODEL",
+   "new": "7 days in a row, Ishaan and Tara! You two are the best.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-01",
+   "event": "goodnight",
+   "chat": "loving",
+   "hunger": 55,
+   "energy": 55,
+   "old": "Tara's first goodnight! Night, Tara. Sweet words to sleep on, Ishaan.",
+   "old_src": "MODEL",
+   "new": "Tara's goodnight. Warm and loving. Night, Ishaan. Love you too.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-02",
+   "event": "message_received",
+   "chat": "loving",
+   "hunger": 25,
+   "energy": 12,
+   "old": "Tara wrote to you, right on time! Ishaan, read it.",
+   "old_src": "MODEL",
+   "new": "Tara's afternoon love note. Ishaan, write back?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-03",
+   "event": "good_morning",
+   "chat": "loving",
+   "hunger": 10,
+   "energy": 55,
+   "old": "Tara's first good morning! Morning, Tara. Ishaan, love is in the air.",
+   "old_src": "MODEL",
+   "new": "Tara's first good morning! Warm and happy, just like today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-04",
+   "event": "opened_app",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 80,
+   "old": "Ishaan! Our first chat together. So much love here. Penguins hug too.",
+   "old_src": "MODEL",
+   "new": "Ishaan, your first visit, so warm. A little food, then a cozy spot?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-05",
+   "event": "hugged",
+   "chat": "loving",
+   "hunger": 88,
+   "energy": 30,
+   "old": "Ishaan, a hug! Yesterday a snack, today a hug. Best day ever.",
+   "old_src": "MODEL",
+   "new": "Ishaan, a hug! You and Tara have so much love to share.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-06",
+   "event": "hugged",
+   "chat": "loving",
+   "hunger": 40,
+   "energy": 12,
+   "old": "Your night hug, as usual, Ishaan. So sweet, I'm already doing it again.",
+   "old_src": "MODEL",
+   "new": "Night hug, as usual. Lovey day, Ishaan?",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-07",
+   "event": "played",
+   "chat": "loving",
+   "hunger": 55,
+   "energy": 80,
+   "old": "Tara played with me! Ishaan, you two are the best. Lovey day!",
+   "old_src": "MODEL",
+   "new": "Tara played with me! Ishaan, let's play too!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-08",
+   "event": "tickled",
+   "chat": "loving",
+   "hunger": 55,
+   "energy": 55,
+   "old": "My first tickle from Ishaan! You like my favorite thing too.",
+   "old_src": "MODEL",
+   "new": "Ishaan, that tickles! Yesterday's hugs feel so nice today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V20-09",
+   "event": "opened_app",
+   "chat": "loving",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Ishaan! You're here. So much love. I'm a happy penguin now.",
+   "old_src": "MODEL",
+   "new": "Ishaan, a chat from you! Warm and sunny, just like today.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-00",
+   "event": "played",
+   "chat": "cheerful",
+   "hunger": 70,
+   "energy": 95,
+   "old": "Ashwin played with me! Happy chats and happy fox dance, Nithya!",
+   "old_src": "MODEL",
+   "new": "Ashwin played with me! Nithya, let's play too!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-01",
+   "event": "played",
+   "chat": "cheerful",
+   "hunger": 55,
+   "energy": 80,
+   "old": "Ashwin played with me! Happy chat and happy fox, Nithya.",
+   "old_src": "MODEL",
+   "new": "Ashwin played with me! So much fun, Nithya. Everyone's so happy today.",
+   "new_src": "RETRIED"
+  },
+  {
+   "id": "V21-02",
+   "event": "message_received",
+   "chat": "cheerful",
+   "hunger": 40,
+   "energy": 80,
+   "old": "Ashwin's first message! Happy chat, happy fox, Nithya.",
+   "old_src": "MODEL",
+   "new": "Ashwin sent you a message! Read it, Nithya. I'll keep this fox cozy.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-03",
+   "event": "long_absence",
+   "chat": "cheerful",
+   "hunger": 25,
+   "energy": 95,
+   "old": "Nithya! It's been so long. Happy chats, happy foxes!",
+   "old_src": "MODEL",
+   "new": "Nithya! It's been ages! Games, chats, nothing but joy!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-04",
+   "event": "goodnight",
+   "chat": "cheerful",
+   "hunger": 70,
+   "energy": 55,
+   "old": "Ashwin's first goodnight! Happy chats, happy day. Night, Ashwin.",
+   "old_src": "MODEL",
+   "new": "Ashwin said goodnight. Wiggly night, Nithya. Night, Ashwin too.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-05",
+   "event": "level_up",
+   "chat": "cheerful",
+   "hunger": 10,
+   "energy": 95,
+   "old": "Level up! Happy chats made me grow. Best night, Nithya and Ashwin!",
+   "old_src": "MODEL",
+   "new": "Level up! Nithya, Ashwin, look, I'm a fox like you!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-06",
+   "event": "streak_milestone",
+   "chat": "cheerful",
+   "hunger": 40,
+   "energy": 12,
+   "old": "3 days in a row! Nithya and Ashwin, both happy. Fox dance!",
+   "old_src": "MODEL",
+   "new": "3 days in a row, Nithya and Ashwin! Happy fox dance!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-07",
+   "event": "played",
+   "chat": "cheerful",
+   "hunger": 40,
+   "energy": 30,
+   "old": "Ashwin played with me! Happy chats, happy fox. Best morning!",
+   "old_src": "MODEL",
+   "new": "Ashwin played with me! So much fun, Nithya! High five!",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-08",
+   "event": "tickled",
+   "chat": "cheerful",
+   "hunger": 40,
+   "energy": 55,
+   "old": "My first tickle, Nithya! So happy! Now I want a snack.",
+   "old_src": "MODEL",
+   "new": "Nithya, tickles! You're a little too excited, but I'm too happy to stop.",
+   "new_src": "MODEL"
+  },
+  {
+   "id": "V21-09",
+   "event": "goodnight",
+   "chat": "cheerful",
+   "hunger": 88,
+   "energy": 80,
+   "old": "Goodnight, Nithya. A happy chat. A goodnight for both.",
+   "old_src": "MODEL",
+   "new": "Goodnight, Nithya! Quack it back? And send a smiley.",
+   "new_src": "MODEL"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+﻿family,split,language,text,scene,source,version,mood,target,feeling,tension,repair,movement,speech
+new.rehearsal,test,English,"a: So how was rehearsal? b: Quite a scene a: What happened? b: The director fought with the drummer, so frustrating",vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.rehearsal,test,English,"a: So how was rehearsal? b: Quite a scene a: What happened? b: You walked out in the middle of my solo, I'm furious with you",fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.rehearsal,test,English,"a: So how was rehearsal? b: Quite a scene a: What happened? b: The drummer played with spoons, we laughed for ten minutes",play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.rehearsal,test,Hindi,a: अभ्यास कैसा रहा b: बड़ा तमाशा था a: क्या हुआ b: निर्देशक ढोल वाले से भिड़ गए बड़ी चिढ़ हुई,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.rehearsal,test,Hindi,a: अभ्यास कैसा रहा b: बड़ा तमाशा था a: क्या हुआ b: तुम मेरे गाने के बीच उठकर चले गए तुम पर गुस्सा है,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.rehearsal,test,Hindi,a: अभ्यास कैसा रहा b: बड़ा तमाशा था a: क्या हुआ b: चम्मच से ढोल बजा दस मिनट हँसते रहे,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.rehearsal,test,Hinglish,a: Rehearsal kaisi thi b: Full drama a: Kya hua b: Director drummer se lad gaya so frustrating,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.rehearsal,test,Hinglish,a: Rehearsal kaisi thi b: Full drama a: Kya hua b: Mere solo ke beech tum chale gaye I'm mad at you,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.rehearsal,test,Hinglish,a: Rehearsal kaisi thi b: Full drama a: Kya hua b: Spoons se drums bajaye das minute haste rahe,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.rehearsal,test,Tamil,a: ஒத்திகை எப்படி b: ஒரே நாடகம் a: என்னாச்சு b: இயக்குநரும் மேளம் அடிக்கிறவரும் சண்டை எரிச்சலா இருந்தது,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.rehearsal,test,Tamil,a: ஒத்திகை எப்படி b: ஒரே நாடகம் a: என்னாச்சு b: நான் பாடும்போது நீ எழுந்து போன உன் மேல கோபமா இருக்கு,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.rehearsal,test,Tamil,a: ஒத்திகை எப்படி b: ஒரே நாடகம் a: என்னாச்சு b: கரண்டியில மேளம் அடிச்சாரு பத்து நிமிஷம் சிரிச்சோம்,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.rehearsal,test,Tanglish,a: Rehearsal epdi b: Sema drama a: Ennaachu b: Director drummer kooda sandai so irritating,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.rehearsal,test,Tanglish,a: Rehearsal epdi b: Sema drama a: Ennaachu b: En solo naduvula nee poita un mela kovam,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.rehearsal,test,Tanglish,a: Rehearsal epdi b: Sema drama a: Ennaachu b: Spoon la drums vaasichaaru pathu nimisham sirichom,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.map,test,English,a: I should have trusted your directions b: We lost an hour a: I'm sorry I blamed you b: I want to cool off before we discuss this,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.map,test,English,"a: I should have trusted your directions b: We lost an hour a: I'm sorry I blamed you b: I accept your apology, come here love",repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.map,test,English,"a: I should have trusted your directions b: We lost an hour a: I'm sorry I blamed you b: You blamed me in front of everyone, I'm still furious",hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.map,test,Hindi,a: रास्ते के लिए तुम पर भरोसा करना चाहिए था b: एक घंटा गया a: तुम्हें दोष दिया माफ़ करना b: पहले थोड़ा शांत हो लूँ फिर बात करेंगे,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.map,test,Hindi,a: रास्ते के लिए तुम पर भरोसा करना चाहिए था b: एक घंटा गया a: तुम्हें दोष दिया माफ़ करना b: माफ़ किया पास आओ जान,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.map,test,Hindi,a: रास्ते के लिए तुम पर भरोसा करना चाहिए था b: एक घंटा गया a: तुम्हें दोष दिया माफ़ करना b: सबके सामने मुझे दोष दिया अब भी गुस्सा है,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.map,test,Hinglish,a: Directions pe trust karna chahiye tha b: Ek hour waste hua a: Sorry tumhe blame kiya b: Thoda cool down hone do phir baat karenge,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.map,test,Hinglish,a: Directions pe trust karna chahiye tha b: Ek hour waste hua a: Sorry tumhe blame kiya b: Maaf kiya paas aao jaan,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.map,test,Hinglish,a: Directions pe trust karna chahiye tha b: Ek hour waste hua a: Sorry tumhe blame kiya b: Sabke saamne blame kiya still angry,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.map,test,Tamil,a: நீ சொன்ன வழிய நம்பியிருக்கணும் b: ஒரு மணி நேரம் போச்சு a: உன்னை குறை சொன்னதுக்கு மன்னிச்சிடு b: கொஞ்சம் அமைதி ஆனதும் பேசலாம்,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.map,test,Tamil,a: நீ சொன்ன வழிய நம்பியிருக்கணும் b: ஒரு மணி நேரம் போச்சு a: உன்னை குறை சொன்னதுக்கு மன்னிச்சிடு b: மன்னிச்சிட்டேன் பக்கத்துல வா செல்லம்,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.map,test,Tamil,a: நீ சொன்ன வழிய நம்பியிருக்கணும் b: ஒரு மணி நேரம் போச்சு a: உன்னை குறை சொன்னதுக்கு மன்னிச்சிடு b: எல்லார் முன்னாடியும் என்ன குறை சொன்ன இன்னும் கோபம் இருக்கு,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.map,test,Tanglish,a: Un route ah trust pannirukanum b: One hour pochu a: Unna blame pannadhuku sorry b: Konjam calm aanadhum pesalaam,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.map,test,Tanglish,a: Un route ah trust pannirukanum b: One hour pochu a: Unna blame pannadhuku sorry b: Mannichiten pakkathula va chellam,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.map,test,Tanglish,a: Un route ah trust pannirukanum b: One hour pochu a: Unna blame pannadhuku sorry b: Ellaar munnadiyum blame panna still angry,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.porch,test,English,a: What's on the porch? b: A box a: Anything inside? b: Two empty folders,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.porch,test,English,"a: What's on the porch? b: A box a: Anything inside? b: Grandma's scarf, I'm crying again",sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.porch,test,English,"a: What's on the porch? b: A box a: Anything inside? b: A scrapbook of our dates, I love you so much",love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.porch,test,Hindi,a: बरामदे में क्या है b: डिब्बा a: अंदर कुछ है b: दो खाली फाइलें,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.porch,test,Hindi,a: बरामदे में क्या है b: डिब्बा a: अंदर कुछ है b: दादी का दुपट्टा फिर रो रही हूँ,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.porch,test,Hindi,a: बरामदे में क्या है b: डिब्बा a: अंदर कुछ है b: हमारी मुलाकातों की किताब ढेर सारा प्यार,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.porch,test,Hinglish,a: Porch pe kya hai b: Box a: Andar kya hai b: Do empty folders,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.porch,test,Hinglish,a: Porch pe kya hai b: Box a: Andar kya hai b: Dadi ka dupatta phir se rona aa raha hai,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.porch,test,Hinglish,a: Porch pe kya hai b: Box a: Andar kya hai b: Hamari dates ki scrapbook love you loads,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.porch,test,Tamil,a: திண்ணையில என்ன b: பெட்டி a: உள்ள ஏதாவது இருக்கா b: ரெண்டு காலி கோப்பு,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.porch,test,Tamil,a: திண்ணையில என்ன b: பெட்டி a: உள்ள ஏதாவது இருக்கா b: பாட்டி துண்டு திரும்ப அழுகை வருது,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.porch,test,Tamil,a: திண்ணையில என்ன b: பெட்டி a: உள்ள ஏதாவது இருக்கா b: நம்ம சந்திப்புகளோட புத்தகம் உன்னை ரொம்ப நேசிக்கிறேன்,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.porch,test,Tanglish,a: Porch la enna b: Box a: Ulla enna irukku b: Rendu empty files,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.porch,test,Tanglish,a: Porch la enna b: Box a: Ulla enna irukku b: Paati thundu thirumba azhugai varudhu,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.porch,test,Tanglish,a: Porch la enna b: Box a: Ulla enna irukku b: Namma dates oda scrapbook love you loads,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.studio,test,English,a: Where's my mic? b: The silver one? a: Yeah I need it at six b: Got it,ordinary,synthetic,same_reply,neutral,none,neutral,calm,none,idle,silent
+new.studio,test,English,"a: Where's my mic? b: The silver one? a: You smashed it on purpose, stop denying it b: Got it",fight,synthetic,same_reply,tense,partner,upset,active,none,still,silent
+new.studio,test,English,a: Where's my mic? b: The silver one? a: The one our parrot just sang into hahaha b: Got it,play,synthetic,same_reply,cheerful,none,happy,calm,none,hop,playful
+new.studio,test,Hindi,a: मेरा माइक कहाँ है b: चाँदी वाला a: हाँ छह बजे चाहिए b: समझ गया,ordinary,synthetic,same_reply,neutral,none,neutral,calm,none,idle,silent
+new.studio,test,Hindi,a: मेरा माइक कहाँ है b: चाँदी वाला a: तुमने जानकर तोड़ा मुकरना बंद करो b: समझ गया,fight,synthetic,same_reply,tense,partner,upset,active,none,still,silent
+new.studio,test,Hindi,a: मेरा माइक कहाँ है b: चाँदी वाला a: जिसमें हमारा तोता गा रहा था हाहा b: समझ गया,play,synthetic,same_reply,cheerful,none,happy,calm,none,hop,playful
+new.studio,test,Hinglish,a: Mic kahan hai b: Silver wala a: Haan six baje chahiye b: Got it,ordinary,synthetic,same_reply,neutral,none,neutral,calm,none,idle,silent
+new.studio,test,Hinglish,a: Mic kahan hai b: Silver wala a: Tumne jaan ke toda deny mat karo b: Got it,fight,synthetic,same_reply,tense,partner,upset,active,none,still,silent
+new.studio,test,Hinglish,a: Mic kahan hai b: Silver wala a: Jisme apna parrot ga raha tha haha b: Got it,play,synthetic,same_reply,cheerful,none,happy,calm,none,hop,playful
+new.studio,test,Tamil,a: என் மைக் எங்க b: வெள்ளி நிறமா a: ஆமா ஆறு மணிக்கு வேணும் b: புரிஞ்சது,ordinary,synthetic,same_reply,neutral,none,neutral,calm,none,idle,silent
+new.studio,test,Tamil,a: என் மைக் எங்க b: வெள்ளி நிறமா a: நீ வேணும்னே உடைச்ச மறுக்காத b: புரிஞ்சது,fight,synthetic,same_reply,tense,partner,upset,active,none,still,silent
+new.studio,test,Tamil,a: என் மைக் எங்க b: வெள்ளி நிறமா a: நம்ம கிளி பாடின மைக் ஹாஹா b: புரிஞ்சது,play,synthetic,same_reply,cheerful,none,happy,calm,none,hop,playful
+new.studio,test,Tanglish,a: Mic enga b: Silver one ah a: Aama six ku venum b: Got it,ordinary,synthetic,same_reply,neutral,none,neutral,calm,none,idle,silent
+new.studio,test,Tanglish,a: Mic enga b: Silver one ah a: Nee venumne odacha deny pannadha b: Got it,fight,synthetic,same_reply,tense,partner,upset,active,none,still,silent
+new.studio,test,Tanglish,a: Mic enga b: Silver one ah a: Namma parrot paadina mic haha b: Got it,play,synthetic,same_reply,cheerful,none,happy,calm,none,hop,playful
+new.seam,test,English,"a: About my jacket b: The green one? a: Yes the tailor messed up again, so irritating b: I see",vent,synthetic,same_reply,neutral,external,upset,calm,none,still,silent
+new.seam,test,English,"a: About my jacket b: The green one? a: You stitched my initials inside, you're the sweetest b: I see",love,synthetic,same_reply,loving,none,affectionate,calm,none,hearts,gentle
+new.seam,test,English,"a: About my jacket b: The green one? a: Mum made it, wearing it makes me miss her so badly b: I see",sad,synthetic,same_reply,low,external,sad,calm,none,company,gentle
+new.seam,test,Hindi,a: मेरी जैकेट की बात थी b: हरी वाली a: हाँ दर्ज़ी ने फिर बिगाड़ दी कितनी चिढ़ हो रही है b: अच्छा,vent,synthetic,same_reply,neutral,external,upset,calm,none,still,silent
+new.seam,test,Hindi,a: मेरी जैकेट की बात थी b: हरी वाली a: तुमने अंदर मेरा नाम काढ़ा कितने प्यारे हो b: अच्छा,love,synthetic,same_reply,loving,none,affectionate,calm,none,hearts,gentle
+new.seam,test,Hindi,a: मेरी जैकेट की बात थी b: हरी वाली a: माँ ने बनाई थी पहनकर बहुत याद आती है b: अच्छा,sad,synthetic,same_reply,low,external,sad,calm,none,company,gentle
+new.seam,test,Hinglish,a: Meri jacket ke baare me b: Green wali a: Haan tailor ne phir bigaad di so irritating b: Achha,vent,synthetic,same_reply,neutral,external,upset,calm,none,still,silent
+new.seam,test,Hinglish,a: Meri jacket ke baare me b: Green wali a: Tumne naam stitch kiya you're the sweetest b: Achha,love,synthetic,same_reply,loving,none,affectionate,calm,none,hearts,gentle
+new.seam,test,Hinglish,a: Meri jacket ke baare me b: Green wali a: Maa ne banayi thi pehenke unki bahut yaad aati hai b: Achha,sad,synthetic,same_reply,low,external,sad,calm,none,company,gentle
+new.seam,test,Tamil,a: என் ஜாக்கெட் பத்தி b: பச்சையா a: ஆமா தையல்காரர் திரும்ப கெடுத்துட்டார் எரிச்சலா இருக்கு b: ஓ,vent,synthetic,same_reply,neutral,external,upset,calm,none,still,silent
+new.seam,test,Tamil,a: என் ஜாக்கெட் பத்தி b: பச்சையா a: உள்ள என் பேரை தைச்சிருக்கியே எவ்ளோ பாசம் b: ஓ,love,synthetic,same_reply,loving,none,affectionate,calm,none,hearts,gentle
+new.seam,test,Tamil,a: என் ஜாக்கெட் பத்தி b: பச்சையா a: அம்மா தைச்சது போட்டா அம்மா ஞாபகம் வந்து கஷ்டமா இருக்கு b: ஓ,sad,synthetic,same_reply,low,external,sad,calm,none,company,gentle
+new.seam,test,Tanglish,a: En jacket pathi b: Green one ah a: Aama tailor thirumba keduthuttaaru irritating b: Oh,vent,synthetic,same_reply,neutral,external,upset,calm,none,still,silent
+new.seam,test,Tanglish,a: En jacket pathi b: Green one ah a: Ulla en name stitch pannirukiye so sweet b: Oh,love,synthetic,same_reply,loving,none,affectionate,calm,none,hearts,gentle
+new.seam,test,Tanglish,a: En jacket pathi b: Green one ah a: Amma stitch pannadhu potta amma nyabagam vandhu kashtama irukku b: Oh,sad,synthetic,same_reply,low,external,sad,calm,none,company,gentle
+new.toast,test,English,"a: I'm sorry I skipped your toast b: And I'm sorry for making a scene a: That doesn't undo the humiliation, I'm still angry with you b: Understood",hurt,synthetic,same_reply,tense,partner,upset,unresolved,pending,still,silent
+new.toast,test,English,"a: I'm sorry I skipped your toast b: And I'm sorry for making a scene a: We both messed up, all forgiven, love you b: Understood",repair,synthetic,same_reply,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.toast,test,English,"a: I'm sorry I skipped your toast b: And I'm sorry for making a scene a: Thanks, I need some time to settle down b: Understood",pending,synthetic,same_reply,neutral,partner,upset,unresolved,pending,still,silent
+new.toast,test,Hindi,a: तुम्हारे भाषण में नहीं आया माफ़ करना b: और मैंने हंगामा किया माफ़ करना a: बेइज़्ज़ती तो हो गई तुम पर अब भी गुस्सा है b: समझ गई,hurt,synthetic,same_reply,tense,partner,upset,unresolved,pending,still,silent
+new.toast,test,Hindi,a: तुम्हारे भाषण में नहीं आया माफ़ करना b: और मैंने हंगामा किया माफ़ करना a: दोनों से गलती हुई माफ़ किया प्यार है तुमसे b: समझ गई,repair,synthetic,same_reply,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.toast,test,Hindi,a: तुम्हारे भाषण में नहीं आया माफ़ करना b: और मैंने हंगामा किया माफ़ करना a: शुक्रिया थोड़ा समय चाहिए शांत होने को b: समझ गई,pending,synthetic,same_reply,neutral,partner,upset,unresolved,pending,still,silent
+new.toast,test,Hinglish,a: Sorry speech miss ki b: And sorry maine scene banaya a: Insult toh ho gayi abhi bhi tumse gussa hu b: Samajh gayi,hurt,synthetic,same_reply,tense,partner,upset,unresolved,pending,still,silent
+new.toast,test,Hinglish,a: Sorry speech miss ki b: And sorry maine scene banaya a: Dono se galti hui all forgiven love you b: Samajh gayi,repair,synthetic,same_reply,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.toast,test,Hinglish,a: Sorry speech miss ki b: And sorry maine scene banaya a: Thanks thoda time chahiye calm hone ko b: Samajh gayi,pending,synthetic,same_reply,neutral,partner,upset,unresolved,pending,still,silent
+new.toast,test,Tamil,a: உன் பேச்சுக்கு வரல மன்னிச்சிடு b: நானும் கலாட்டா பண்ணிட்டேன் மன்னிச்சிடு a: அவமானம் போகுமா இன்னும் உன் மேல கோபம் இருக்கு b: புரியுது,hurt,synthetic,same_reply,tense,partner,upset,unresolved,pending,still,silent
+new.toast,test,Tamil,a: உன் பேச்சுக்கு வரல மன்னிச்சிடு b: நானும் கலாட்டா பண்ணிட்டேன் மன்னிச்சிடு a: ரெண்டு பேர் தப்பும் தான் மன்னிச்சிட்டேன் காதலிக்கிறேன் b: புரியுது,repair,synthetic,same_reply,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.toast,test,Tamil,a: உன் பேச்சுக்கு வரல மன்னிச்சிடு b: நானும் கலாட்டா பண்ணிட்டேன் மன்னிச்சிடு a: நன்றி மனசு அமைதியாக கொஞ்சம் நேரம் வேணும் b: புரியுது,pending,synthetic,same_reply,neutral,partner,upset,unresolved,pending,still,silent
+new.toast,test,Tanglish,a: Un speech ku varala sorry b: Naanum scene potten sorry a: Insult aachu innum un mela kovam irukku b: Puriyudhu,hurt,synthetic,same_reply,tense,partner,upset,unresolved,pending,still,silent
+new.toast,test,Tanglish,a: Un speech ku varala sorry b: Naanum scene potten sorry a: Rendu per thappum dhaan mannichiten love you b: Puriyudhu,repair,synthetic,same_reply,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.toast,test,Tanglish,a: Un speech ku varala sorry b: Naanum scene potten sorry a: Thanks calm aaga konjam time venum b: Puriyudhu,pending,synthetic,same_reply,neutral,partner,upset,unresolved,pending,still,silent

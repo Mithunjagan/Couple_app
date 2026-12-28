@@ -1,0 +1,128 @@
+{
+  "paused": 874,
+  "warm": 751,
+  "beforeWarmPositive": 217,
+  "warmPaused": 81,
+  "beforeTenseNonQuiet": 369,
+  "knownRidiculeHeld": 1,
+  "tensePositive": 0,
+  "rows": 2086,
+  "tense": 427,
+  "byLanguage": {
+    "English": {
+      "paused": 19,
+      "warm": 15,
+      "warmPaused": 2,
+      "beforeTenseNonQuiet": 15,
+      "knownRidiculeHeld": 1,
+      "tensePositive": 0,
+      "rows": 50,
+      "tense": 19,
+      "tenseNonQuiet": 6
+    },
+    "tx": {
+      "warm": 217,
+      "beforeWarmPositive": 69,
+      "paused": 305,
+      "warmPaused": 36,
+      "beforeTenseNonQuiet": 99,
+      "tensePositive": 0,
+      "rows": 620,
+      "tense": 105,
+      "warmPositive": 65,
+      "tenseNonQuiet": 7
+    },
+    "emoji": {
+      "warm": 21,
+      "beforeWarmPositive": 15,
+      "paused": 1,
+      "beforeTenseNonQuiet": 2,
+      "tensePositive": 0,
+      "rows": 30,
+      "tense": 7,
+      "warmPositive": 15,
+      "tenseNonQuiet": 1
+    },
+    "en": {
+      "warm": 234,
+      "beforeWarmPositive": 82,
+      "paused": 254,
+      "warmPaused": 22,
+      "beforeTenseNonQuiet": 87,
+      "tensePositive": 0,
+      "rows": 647,
+      "tense": 106,
+      "warmPositive": 81,
+      "tenseNonQuiet": 19
+    },
+    "Hindi": {
+      "paused": 42,
+      "warm": 33,
+      "beforeWarmPositive": 5,
+      "warmPaused": 1,
+      "beforeTenseNonQuiet": 35,
+      "tensePositive": 0,
+      "rows": 98,
+      "tense": 36,
+      "tenseNonQuiet": 10,
+      "warmPositive": 5
+    },
+    "Hinglish": {
+      "warm": 33,
+      "paused": 44,
+      "beforeWarmPositive": 4,
+      "warmPaused": 4,
+      "beforeTenseNonQuiet": 34,
+      "tensePositive": 0,
+      "rows": 98,
+      "tense": 36,
+      "tenseNonQuiet": 12,
+      "warmPositive": 4
+    },
+    "Tanglish": {
+      "paused": 18,
+      "warm": 11,
+      "warmPaused": 1,
+      "beforeTenseNonQuiet": 10,
+      "tensePositive": 0,
+      "rows": 38,
+      "tense": 14,
+      "tenseNonQuiet": 1
+    },
+    "mixed": {
+      "warm": 62,
+      "beforeWarmPositive": 31,
+      "paused": 85,
+      "warmPaused": 9,
+      "beforeTenseNonQuiet": 28,
+      "tensePositive": 0,
+      "rows": 176,
+      "tense": 36,
+      "warmPositive": 30,
+      "tenseNonQuiet": 3
+    },
+    "ta": {
+      "warm": 114,
+      "beforeWarmPositive": 11,
+      "paused": 91,
+      "warmPaused": 6,
+      "beforeTenseNonQuiet": 49,
+      "tensePositive": 0,
+      "rows": 291,
+      "tense": 54,
+      "warmPositive": 11,
+      "tenseNonQuiet": 8
+    },
+    "Tamil": {
+      "paused": 15,
+      "warm": 11,
+      "beforeTenseNonQuiet": 10,
+      "tensePositive": 0,
+      "rows": 38,
+      "tense": 14,
+      "tenseNonQuiet": 3
+    }
+  },
+  "tenseNonQuiet": 70,
+  "warmPositive": 211
+}

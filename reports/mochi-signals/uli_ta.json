@@ -1,0 +1,85 @@
+{
+  "task": "uli_ta",
+  "counts": {
+    "train": 5889,
+    "dev": 887,
+    "test": 1134
+  },
+  "removed": {
+    "repeat": 1,
+    "conflict_or_cross_split": 1
+  },
+  "dev": {
+    "macro_f1": 0.8238586034663516,
+    "micro_f1": 0.8311951384199865,
+    "labels": {
+      "gendered_abuse": {
+        "n": 879,
+        "positive": 372,
+        "flagged": 428,
+        "tp": 311,
+        "precision": 0.7266355140186916,
+        "recall": 0.8360215053763441,
+        "f1": 0.7775,
+        "average_precision": 0.8015306683970082
+      },
+      "directed_context": {
+        "n": 882,
+        "positive": 465,
+        "flagged": 528,
+        "tp": 396,
+        "precision": 0.75,
+        "recall": 0.8516129032258064,
+        "f1": 0.797583081570997,
+        "average_precision": 0.8087979865432068
+      },
+      "aggressive_language": {
+        "n": 883,
+        "positive": 560,
+        "flagged": 609,
+        "tp": 524,
+        "precision": 0.8604269293924466,
+        "recall": 0.9357142857142857,
+        "f1": 0.8964927288280582,
+        "average_precision": 0.9512535940065103
+      }
+    }
+  },
+  "test": {
+    "macro_f1": 0.8339148774672718,
+    "micro_f1": 0.8413376917274328,
+    "labels": {
+      "gendered_abuse": {
+        "n": 1134,
+        "positive": 538,
+        "flagged": 566,
+        "tp": 430,
+        "precision": 0.7597173144876325,
+        "recall": 0.7992565055762082,
+        "f1": 0.7789855072463768,
+        "average_precision": 0.8580680628763657
+      },
+      "directed_context": {
+        "n": 1134,
+        "positive": 647,
+        "flagged": 676,
+        "tp": 537,
+        "precision": 0.7943786982248521,
+        "recall": 0.8299845440494591,
+        "f1": 0.8117913832199547,
+        "average_precision": 0.889085309310464
+      },
+      "aggressive_language": {
+        "n": 1134,
+        "positive": 764,
+        "flagged": 786,
+        "tp": 706,
+        "precision": 0.8982188295165394,
+        "recall": 0.9240837696335078,
+        "f1": 0.9109677419354839,
+        "average_precision": 0.9783138712204009
+      }
+    }
+  },
+  "sha256": "c8f900c0584d8ff9dee96fa91666d76f1836e22f3aaef12f5b6f2306004b98ac"
+}

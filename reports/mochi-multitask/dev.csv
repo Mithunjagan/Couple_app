@@ -1,0 +1,301 @@
+﻿family,split,language,text,scene,source,version,mood,target,feeling,tension,repair,movement,speech
+seed.shared_stress,dev,English,a: I'm angry at the referee b: That decision annoyed me too,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+seed.shared_stress,dev,Tamil,a: நடுவர் மேல கோபமா இருக்கு b: எனக்கும் அந்த முடிவு பிடிக்கல,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+seed.shared_stress,dev,Tanglish,a: referee mela kovam b: enakkum antha decision pidikala,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+seed.missing,dev,English,a: Missing you so much b: Miss you too 🥰,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+seed.missing,dev,Tamil,a: உன்னை ரொம்ப தேடுறேன் b: நானும் தான் செல்லம் 🥰,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+seed.missing,dev,Tanglish,a: unna miss panren b: naanum thaan chellam 🥰,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+seed.joke,dev,English,a: My cat joined class 😂 b: Haha did she take notes 😂,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+seed.joke,dev,Tamil,a: பூனை பாடம் படிக்குது 😂 b: நோட்ஸ் எடுத்துச்சா 😂,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+seed.joke,dev,Tanglish,a: poonai class la iruku 😂 b: haha notes eduthucha 😂,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+seed.farewell,dev,English,a: Feeling sad my friend moved away b: That sounds lonely,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+seed.farewell,dev,Tamil,a: தோழி போனது சோகமா இருக்கு b: தனிமையா இருக்கும்,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+seed.farewell,dev,Tanglish,a: friend poita sogama iruku b: lonely ah irukum,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+seed.promise,dev,English,a: I'm angry you broke your promise b: I'm angry you keep blaming me,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+seed.promise,dev,Tamil,a: நீ சொன்னதை செய்யல கோபமா இருக்கு b: நீ குறை சொல்றது பிடிக்கல,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+seed.promise,dev,Tanglish,a: nee sonnadha pannala kovama iruku b: nee blame panradhu pidikala,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.work,dev,English,a: That meeting made me so angry b: I'm irritated with work too a: I hate deadlines b: Let's eat first,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+extra.work,dev,Tamil,a: அந்த மீட்டிங் மேல கோபம் b: வேலை எனக்கும் எரிச்சலா இருக்கு a: இந்த கெடு பிடிக்கல b: முதல்ல சாப்பிடலாம்,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+extra.work,dev,Tanglish,a: meeting mela kovam b: work enakkum erichal a: indha deadline pidikala b: mudhala sapdalam,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+extra.game,dev,English,a: I'm mad at this level b: I hate the timer a: That last boss is annoying b: Try the shield,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+extra.game,dev,Tamil,a: இந்த லெவல் கோபம் வருது b: டைமர் பிடிக்கல a: கடைசி எதிரி எரிச்சலா இருக்கு b: கவசம் எடு,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+extra.game,dev,Tanglish,a: level romba kadupu b: timer pidikala a: last boss semma erichal b: shield use pannu,vent,legacy_prior,original,neutral,external,upset,calm,none,still,silent
+extra.longing,dev,English,a: Wish you were here b: I miss you so much a: Counting days till I see you,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.longing,dev,Tamil,a: நீ இங்க இருந்தா நல்லா இருக்கும் b: உன்னை ரொம்ப தேடுறேன் a: உன்னை பார்க்க நாள் எண்ணுறேன்,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.longing,dev,Tanglish,a: nee inga irundha nalla irukum b: romba miss panren a: unna paaka days count panren,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.praise,dev,English,a: You're so thoughtful a: I adore that about you b: That means a lot b: I'm glad we're together,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.praise,dev,Tamil,a: எவ்வளவு அக்கறை a: அதுதான் உன்கிட்ட பிடிக்கும் b: ரொம்ப நன்றி b: நாம சேர்ந்தது சந்தோஷம்,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.praise,dev,Tanglish,a: evlo care a: athu than unkitta pidikum b: thanks a lot b: namma serndhadhu santhosham,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.small,dev,English,a: You are my favourite person b: And you're mine,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.small,dev,Tamil,a: எனக்கு பிடிச்ச ஆள் நீதான் b: எனக்கும் நீதான்,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.small,dev,Tanglish,a: en favourite person nee thaan b: enakum nee than,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+extra.silly,dev,English,a: You ate the last cookie b: Guilty haha a: You menace 😂 b: I'll bake more haha,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.silly,dev,Tamil,a: கடைசி பிஸ்கட் சாப்பிட்டியா b: ஆமா ஹாஹா a: குறும்புக்காரா 😂 b: இன்னும் சுடுறேன் ஹாஹா,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.silly,dev,Tanglish,a: last biscuit nee saptiya b: ama haha a: kurumbukara 😂 b: innum bake panren haha,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.prize,dev,English,"a: I won the prize a: I can't stop smiling b: So proud of you, yay!",play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.prize,dev,Tamil,a: பரிசு கிடைச்சது a: சிரிப்பை நிறுத்த முடியல b: ரொம்ப பெருமை சூப்பர்,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.prize,dev,Tanglish,a: prize kedachiduchu a: sirippa nirutha mudila b: so proud semma,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.meme,dev,English,a: Look at this meme a: 🤣🤣 b: I can't stop laughing,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.meme,dev,Tamil,a: இந்த மீம் பாரு a: 🤣🤣 b: சிரிப்பை நிறுத்த முடியல,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.meme,dev,Tanglish,a: intha meme paaru a: 🤣🤣 b: sirippa nirutha mudila,play,legacy_prior,original,cheerful,none,happy,calm,none,hop,playful
+extra.rough,dev,English,a: It was a hard day a: I'm feeling low b: I'm here b: No need to reply ❤️,sad,legacy_prior,original,low,,sad,calm,none,company,gentle
+extra.rough,dev,Tamil,a: கஷ்டமான நாள் a: மனசு சரியில்ல b: நான் இருக்கேன் b: பதில் வேண்டாம் ❤️,sad,legacy_prior,original,low,,sad,calm,none,company,gentle
+extra.rough,dev,Tanglish,a: kashtamana day a: manasu sari illa b: naan iruken b: reply venam ❤️,sad,legacy_prior,original,low,,sad,calm,none,company,gentle
+extra.cutoff,dev,English,a: You keep talking over me b: You do it too a: Stop interrupting me,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.cutoff,dev,Tamil,a: என்னை பேச விட மாட்டேங்குற b: நீயும் தான் a: குறுக்க பேசாதே,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.cutoff,dev,Tanglish,a: enna pesa vida maatra b: neeyum thaan a: kurukka pesadha,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.sarcasm,dev,English,"a: Great, you broke another promise b: Oh so it's all my fault? a: You never take responsibility",fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.sarcasm,dev,Tamil,a: சூப்பர் இன்னொரு வாக்கை மீறிட்ட b: எல்லாம் என் தப்பா a: நீ பொறுப்பே ஏற்க மாட்ட,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.sarcasm,dev,Tanglish,a: super innoru promise break pannita b: ellam en thappa a: nee responsibility edukave maata,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.teasing_limit,dev,English,a: I asked you to stop teasing me b: It's just a joke b: Why are you so sensitive? a: You're not listening to me,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.teasing_limit,dev,Tamil,a: கேலி பண்ணாதேன்னு சொன்னேன் b: சும்மா ஜோக் b: ஏன் இவ்வளவு கோபம் a: நான் சொல்றதை நீ கேக்கல,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.teasing_limit,dev,Tanglish,a: kindal pannatha nu sonnen b: just joke b: yen ivlo kovam a: naan solradha nee kekala,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.dismiss,dev,English,a: You laughed when I was serious b: You make a big deal of everything a: You never take me seriously b: You never hear my side,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.dismiss,dev,Tamil,a: நான் பேசும்போது சிரிச்ச b: நீ எல்லாத்தையும் பெரிசாக்குற a: நீ என்னை மதிக்கல b: நீயும் என் பக்கம் கேக்கல,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.dismiss,dev,Tanglish,a: naan pesumbothu siricha b: nee ellathayum perusaakura a: nee enna madhikala b: neeyum en side kekala,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.hurt,dev,English,a: What you said hurt me b: You hurt me too a: I'm upset you won't apologize,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.hurt,dev,Tamil,a: நீ சொன்னது வலிச்சது b: நீயும் என்னை காயப்படுத்தின a: நீ மன்னிப்பு கேக்காதது வருத்தம்,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+extra.hurt,dev,Tanglish,a: nee sonnathu valichathu b: neeyum hurt pannina a: nee sorry kekathathu varutham,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+v3.dismiss,dev,English,a: Don't dismiss what I'm saying b: You do that to me too a: You never take me seriously b: I'm tired of arguing,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+v3.dismiss,dev,Tamil,a: நான் சொல்றதை தட்டிக் கழிக்காத b: நீயும் தான் a: என்னை மதிக்கவே மாட்டே b: சண்டை போட்டு சலிச்சிடுச்சு,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+v3.dismiss,dev,Tanglish,a: naan solratha ignore pannatha b: neeyum thaan a: enna mathikkave maata b: sandai pottu salichiduchu,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+v3.listen,dev,English,a: You keep cutting me off b: You don't hear my side either a: I'm upset that you won't listen b: I'm frustrated with you,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+v3.listen,dev,Tamil,a: நீ என்னை பேச விட மாட்டே b: நீயும் என் பக்கம் கேட்கல a: நீ கேட்காதது வருத்தம் b: உன்னிடம் பேசவே முடியல,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+v3.listen,dev,Tanglish,a: nee enna pesa vida maata b: neeyum en side kekala a: nee kekala nu varutham b: unkitta pesave mudila,fight,legacy_prior,original,tense,partner,upset,active,none,still,silent
+v3.team,dev,English,a: My coworker yelled at me b: That's so frustrating a: This deadline is stressing me out b: I'm on your side,sad,legacy_inferred,original,low,external,sad,calm,none,company,gentle
+v3.team,dev,Tamil,a: ஆபீஸ்ல என் மேல கத்தினாங்க b: கேக்கவே கோபம் வருது a: வேலை அழுத்தம் அதிகம் b: நான் உன் பக்கம்,sad,legacy_inferred,original,low,external,sad,calm,none,company,gentle
+v3.team,dev,Tanglish,a: office la en mela kathunanga b: kekkave kovam varudhu a: deadline tension b: naan un pakkam,sad,legacy_inferred,original,low,external,sad,calm,none,company,gentle
+v3.unwell,dev,English,a: I woke up with a fever b: Have you rested a: My head aches and I'm exhausted b: I can bring soup,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+v3.unwell,dev,Tamil,a: காலையில் காய்ச்சல் b: ஓய்வு எடுத்தியா a: தலை வலிக்குது சோர்வா இருக்கு b: சூப் கொண்டு வரேன்,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+v3.unwell,dev,Tanglish,a: kalaila fever b: rest eduthiya a: thala valikuthu tired ah iruku b: soup kondu varen,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+v3.grief,dev,English,a: I lost my cat today b: I'm so sorry a: I can't stop crying b: I'm here to listen,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+v3.grief,dev,Tamil,a: என் பூனை இறந்துடுச்சு b: ரொம்ப வருத்தம் a: அழுகையை நிறுத்த முடியல b: நான் கேட்கிறேன்,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+v3.grief,dev,Tanglish,a: en poonai irandhuduchu b: romba varutham a: azhugaiya nirutha mudila b: naan kekuren,sad,legacy_prior,original,low,external,sad,calm,none,company,gentle
+v3.affection,dev,English,a: Sending you a kiss b: And a cuddle back a: I adore you my dear b: Miss you too ❤️,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+v3.affection,dev,Tamil,a: உனக்கு ஒரு முத்தம் b: உனக்கு ஒரு அணைப்பு a: என் அன்பே b: உன் நினைவா இருக்கு ❤️,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+v3.affection,dev,Tanglish,a: unakku oru mutham b: unakku oru hug a: en anbe b: miss you di ❤️,love,legacy_prior,original,loving,none,affectionate,calm,none,hearts,gentle
+v3.dismiss,dev,Hindi,a: मेरी बात ऐसे मत टालो b: तुम भी तो यही करते हो a: मेरी बात कभी गंभीरता से नहीं लेते b: बस अब बहस नहीं करनी,fight,legacy_reviewed,original,tense,partner,upset,active,none,still,silent
+v3.dismiss,dev,Hinglish,a: Meri baat aise dismiss mat karo b: Tum bhi toh yahi karte ho a: Tum mujhe kabhi seriously nahi lete b: I'm tired of arguing yaar,fight,legacy_reviewed,original,tense,partner,upset,active,none,still,silent
+v3.listen,dev,Hindi,a: तुम बार बार मेरी बात काट रहे हो b: तुम भी मेरी बात नहीं सुनती a: मेरी बात पूरी तो होने दो b: तुमसे बात करके झुंझलाहट हो रही है,fight,legacy_reviewed,original,tense,partner,upset,active,none,still,silent
+v3.listen,dev,Hinglish,a: Har baar mujhe interrupt karte ho b: Tum bhi meri side nahi sunti a: Pehle mujhe bolne toh do b: I'm frustrated with you,fight,legacy_reviewed,original,tense,partner,upset,active,none,still,silent
+v3.team,dev,Hindi,a: आज दफ़्तर में एक सहकर्मी मुझ पर चिल्लाया b: ये तो बहुत ग़लत हुआ a: समय पर काम पूरा करने का भी दबाव है b: मैं तुम्हारे साथ हूँ,sad,legacy_reviewed,original,low,external,sad,calm,none,company,gentle
+v3.team,dev,Hinglish,a: Office mein aaj colleague mujh pe chillaya b: That's so frustrating a: Deadline ka stress bhi hai b: Main tumhare saath hoon,sad,legacy_reviewed,original,low,external,sad,calm,none,company,gentle
+v3.unwell,dev,Hindi,a: सुबह से बुखार है b: आराम किया क्या? a: सिर दर्द है और बहुत थकान है b: मैं सूप ले आऊँ,sad,legacy_reviewed,original,low,external,sad,calm,none,company,gentle
+v3.unwell,dev,Hinglish,a: Subah se fever hai b: Rest kiya kya a: Headache hai aur bahut tired hoon b: Soup le aaun,sad,legacy_reviewed,original,low,external,sad,calm,none,company,gentle
+v3.grief,dev,Hindi,a: आज मेरी बिल्ली नहीं रही b: सुनकर बहुत दुख हुआ a: मेरे आँसू नहीं रुक रहे b: मैं यहीं हूँ तुम्हारी बात सुनने के लिए,sad,legacy_reviewed,original,low,external,sad,calm,none,company,gentle
+v3.grief,dev,Hinglish,a: Aaj meri cat nahi rahi b: I'm so sorry yaar a: Rona nahi ruk raha b: I'm here sunne ke liye,sad,legacy_reviewed,original,low,external,sad,calm,none,company,gentle
+v3.affection,dev,Hindi,a: तुम्हें ढेर सारा प्यार b: मेरी तरफ़ से एक झप्पी a: तुम मुझे बहुत प्यारे हो b: तुम्हारी भी याद आ रही है ❤️,love,legacy_reviewed,original,loving,none,affectionate,calm,none,hearts,gentle
+v3.affection,dev,Hinglish,a: Sending you lots of pyaar b: Ek hug meri taraf se a: Tum itne cute ho yaar b: Miss you too ❤️,love,legacy_reviewed,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.call,dev,Hindi,a: आज फ़ोन नहीं कर पाऊँगी b: ठीक है कल बात करेंगे,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.call,dev,Hinglish,a: Aaj call nahi kar paungi b: No worries kal karte hain,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.call,dev,English,a: Can't call tonight b: Okay tomorrow works,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.call,dev,Hindi,a: आज फ़ोन नहीं कर पाऊँगी b: फिर वही बहाना a: तुम मेरी बात मानते ही नहीं b: तुम वादा निभाती कहाँ हो,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.call,dev,Hinglish,a: Aaj call nahi ho payegi b: Same excuse again a: You never believe me b: Tum promises kab rakhte ho,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.call,dev,English,a: Can't call tonight b: Another excuse a: You never believe me b: You never keep your word,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.heart,dev,Hindi,a: तुम्हारे लिए गुलाब b: मेरी तरफ़ से ढेर सारा प्यार,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.heart,dev,Hinglish,a: Rose for you b: Meri taraf se lots of love,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.heart,dev,Emoji,a: 🌹❤️ b: 🥰🫶💕,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.heart,dev,Hindi,a: ये दिल भेजने से बात नहीं बनेगी b: तो और क्या करूँ a: पहले झूठ बोलना बंद करो,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.heart,dev,Hinglish,a: Heart emoji se kuch nahi hoga b: What else can I do a: Stop lying pehle,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.heart,dev,Mixed,a: सिर्फ ❤️ भेज कर क्या होगा b: What else can I do a: झूठ बोलना बंद करो,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.win,dev,Hindi,a: हम जीत गए b: ये हुई न बात 🥳,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.win,dev,Hinglish,a: Hum jeet gaye b: Yes team 🥳,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.win,dev,Emoji,a: 🏆🥇 b: 🥳🎉🙌,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.win,dev,Hindi,a: हम हार गए बहुत बुरा लग रहा है b: इतनी मेहनत की थी तुमने,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.win,dev,Hinglish,a: Haar gaye feeling terrible b: You worked so hard,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.win,dev,English,a: We lost and I feel awful b: You worked so hard,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.phone,dev,Hindi,a: फ़ोन बंद क्यों था b: बैटरी खत्म हो गई थी,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.phone,dev,Hinglish,a: Phone off kyun tha b: Battery dead thi,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.phone,dev,Tanglish,a: Phone yen off b: Battery theendhuchu,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.phone,dev,Hindi,a: फ़ोन बंद क्यों था b: बैटरी खत्म थी a: झूठ मत बोलो b: तुम्हारे शक से तंग हूँ,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.phone,dev,Hinglish,a: Phone off kyun tha b: Battery dead thi a: Don't lie b: I'm sick of your doubts,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.phone,dev,Tanglish,a: Phone yen off b: Charge illa a: Poi sollatha b: Un sandhegam thaanga mudiyala,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.gift,dev,Hindi,a: तुम्हें मेरा पसंदीदा रंग याद था b: तुम्हारी हर छोटी चीज़ प्यारी है,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.gift,dev,Hinglish,a: Mera favourite colour yaad tha tumhe b: Tumhari har choti cheez pyaari hai,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.gift,dev,Tanglish,a: En favourite colour nyabagam irukka b: Unna pathi ellame pidikkum,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.gift,dev,Hindi,a: कौन सा रंग लेना है b: वही नीला वाला,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.gift,dev,Hinglish,a: Which colour lena hai b: Blue wala,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.gift,dev,Tanglish,a: Enna colour venum b: Andha blue thaan,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.food,dev,Hindi,a: आखिरी टुकड़ा तुम्हारे लिए बचाया b: यही तो पसंद है तुममें a: प्यार है तुमसे,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.food,dev,Hinglish,a: Last piece tumhare liye rakha b: That's what I love about you a: Pyaar hai tumse,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.food,dev,Tanglish,a: Kadaisi piece unakkaaga vechen b: Idhaan unkitta pidikkum a: Love you,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.food,dev,Hindi,a: आखिरी टुकड़ा किसने खाया b: बिल्ली ने a: हा हा चोर मिल गया 😂,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.food,dev,Hinglish,a: Last piece kisne khaaya b: Cat ne a: Hahaha thief mil gaya 😂,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.food,dev,Tanglish,a: Last piece yaar saapta b: Poonai thaan a: Haha thirudan kedaichachu,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.score,dev,Hindi,a: पूरे सौ अंक मिले b: वाह कमाल कर दिया,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.score,dev,Hinglish,a: Full marks mile b: Wow kamaal kar diya,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.score,dev,Emoji,a: 💯🥳 b: 👏🎊,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.score,dev,Hindi,a: फिर से शून्य मिले मन टूट गया b: कोई बात नहीं मैं साथ हूँ,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.score,dev,Hinglish,a: Zero again dil toot gaya b: I'm here yaar,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.score,dev,Emoji,a: 😞📉😭 b: 🫂,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.sick,dev,Hindi,a: आज फिर बुखार है b: कुछ भेजूँ a: बहुत कमज़ोरी लग रही है,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.sick,dev,Hinglish,a: Fever again today b: Kuch bheju a: Feeling so weak,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.sick,dev,English,a: Fever again today b: Can I send anything a: I feel so weak,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.sick,dev,Hindi,a: बुखार चला गया b: वाह अब कैसा है a: एकदम बढ़िया आज बाहर चलें 🎉,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.sick,dev,Hinglish,a: Fever gone b: Yay ab kaise ho a: All good let's go out 🎉,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.sick,dev,English,a: Fever's gone b: Great how do you feel a: Amazing let's go out 🎉,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.silence,dev,Hindi,a: रोने का मन कर रहा है b: कुछ कहूँ या बस बैठूँ a: बस पास बैठो,sad,legacy_new_draft,original,low,,sad,calm,none,company,silent
+contrast.silence,dev,Hinglish,a: Feel like crying b: Bolun ya bas baithun a: Just sit with me,sad,legacy_new_draft,original,low,,sad,calm,none,company,silent
+contrast.silence,dev,English,a: I feel like crying b: Should I talk or sit with you a: Just sit with me,sad,legacy_new_draft,original,low,,sad,calm,none,company,silent
+contrast.silence,dev,Hindi,a: बिना बोले भी मुझे समझ लेते हो b: तुम्हारी आँखें बोलती हैं a: तुमसे प्यार है,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.silence,dev,Hinglish,a: Bina bole bhi samajh lete ho b: Your eyes say it all a: Love you,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.silence,dev,English,a: You get me without a word b: Your eyes say it all a: I love you,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.joke,dev,Hindi,a: तुम्हारा चुटकुला सुनकर लोटपोट हो गया b: हाहा मैं भी,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.joke,dev,Hinglish,a: Your joke killed me yaar 😂 b: Haha same,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.joke,dev,Emoji,a: 🤣🤣🤣 b: 😂🙌,play,legacy_new_draft,original,cheerful,none,happy,calm,none,hop,playful
+contrast.joke,dev,Hindi,a: सब मेरी बात पर हँसे बहुत बुरा लगा b: काश मैं वहाँ होती,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.joke,dev,Hinglish,a: Everyone laughed at me hurt hua b: I wish main waha hoti,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.joke,dev,English,a: Everyone laughed at me and it hurt b: I wish I'd been there,sad,legacy_new_draft,original,low,external,sad,calm,none,company,gentle
+contrast.bound,dev,Hindi,a: मेरी तस्वीर क्यों डाली b: इसमें क्या बुराई है a: मैंने मना किया था फिर भी डाली,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.bound,dev,Hinglish,a: Meri photo kyun post ki b: What's the big deal a: Mana kiya tha phir bhi daal di,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.bound,dev,Tamil,a: என் படத்தை ஏன் போட்ட b: இதுல என்ன இருக்கு a: வேண்டாம்னு சொல்லியும் போட்ட,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.bound,dev,Hindi,a: ये तस्वीर डाल दूँ b: नहीं इसे अपने पास रखो a: ठीक है नहीं डालूँगा,space,legacy_new_draft,original,neutral,none,neutral,calm,none,still,silent
+contrast.bound,dev,Hinglish,a: Ye photo post karun b: No private rakho a: Okay won't post,space,legacy_new_draft,original,neutral,none,neutral,calm,none,still,silent
+contrast.bound,dev,Tamil,a: இந்த படம் போடவா b: வேண்டாம் நமக்குள்ள இருக்கட்டும் a: சரி போடல,space,legacy_new_draft,original,neutral,none,neutral,calm,none,still,silent
+contrast.repair,dev,Hindi,a: मैंने माफ़ तो किया b: फिर नाराज़ क्यों हो a: क्योंकि तुमने फिर वही किया,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.repair,dev,Hinglish,a: I did forgive you b: Phir upset kyun ho a: Because tumne repeat kiya,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.repair,dev,Tanglish,a: Mannichuten dhaan b: Appo yen kovam a: Thirumbavum adhe senja,fight,legacy_new_draft,original,tense,partner,upset,active,none,still,silent
+contrast.repair,dev,Hindi,a: मैंने माफ़ कर दिया b: गलती समझ आ गई a: अच्छा लगा चलो गले लगें,repair,legacy_new_draft,original,loving,none,affectionate,calm,mutual,nuzzle,gentle
+contrast.repair,dev,Hinglish,a: I forgive you b: Meri mistake samajh aayi a: Good ab hug karo,repair,legacy_new_draft,original,loving,none,affectionate,calm,mutual,nuzzle,gentle
+contrast.repair,dev,Tanglish,a: Unna mannichuten b: En thappu purinjiduchu a: Sandhosham va kattikalaam,repair,legacy_new_draft,original,loving,none,affectionate,calm,mutual,nuzzle,gentle
+contrast.light,dev,Hindi,a: तुम्हारी मुस्कान से मेरा दिन रोशन हो जाता है b: मेरी मुस्कान की वजह तुम हो,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.light,dev,Hinglish,a: Your smile se mera din ban jata hai b: Tum ho meri smile ki wajah,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.light,dev,English,a: Your smile lights up my day b: You're the reason I smile,love,legacy_new_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+contrast.light,dev,Hindi,a: बत्ती बंद कर दी क्या b: हाँ अभी की,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.light,dev,Hinglish,a: Light off kar di b: Haan just now,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+contrast.light,dev,English,a: Did you turn off the light b: Yes just now,ordinary,legacy_new_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.reply,dev,English,a: Thanks for ignoring my messages darling b: Been busy b: Can you stop this a: You always have time for everyone else,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.reply,dev,Hindi,a: मेरे संदेश अनदेखे करने का शुक्रिया जान b: व्यस्त था b: अब बंद करो a: बाकी सबके लिए तो समय है,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.reply,dev,Hinglish,a: Thanks for ignoring my texts jaan b: Busy tha b: Can you stop this a: Baaki sab ke liye time hai,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.reply,dev,Tamil,a: என் மெசேஜை கண்டுக்காததுக்கு நன்றி அன்பே b: வேலை இருந்தது b: நிறுத்துறியா a: மத்தவங்களுக்கு நேரம் இருக்கு,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.reply,dev,Tanglish,a: Thanks for ignoring my msg dear b: Busy ah irundhen b: Stop pannalaam a: Mattavangalukku time irukku,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.reply,dev,English,a: Thanks for checking in darling b: Of course b: You were on my mind a: I love you for that,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.reply,dev,Hindi,a: मेरा हाल पूछने का शुक्रिया जान b: क्यों नहीं b: तुम्हें ही याद कर रही थी a: इसीलिए तुमसे प्यार है,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.reply,dev,Hinglish,a: Thanks for checking in jaan b: Of course b: Tumhari yaad aa rahi thi a: Love you for that,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.reply,dev,Tamil,a: என்னை விசாரிச்சதுக்கு நன்றி அன்பே b: கண்டிப்பா b: உன்னையே நினைச்சேன் a: அதான் உன்ன பிடிக்கும்,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.reply,dev,Tanglish,a: Thanks for checking dear b: Kandippa b: Unnaye nenachen a: Adhan love you,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.reply,dev,English,a: No reply needed b: Everything okay b: Are you mad at me a: No I'm in the library,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.reply,dev,Hindi,a: जवाब ज़रूरी नहीं b: सब ठीक है b: मुझसे ख़फ़ा हो a: नहीं पुस्तकालय में हूँ,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.reply,dev,Hinglish,a: No reply needed b: Sab okay b: Mujhse gussa ho a: Nahi library mein hun,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.reply,dev,Tamil,a: பதில் வேண்டாம் b: எல்லாம் சரியா b: என் மேல கோபமா a: இல்ல நூலகத்துல இருக்கேன்,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.reply,dev,Tanglish,a: Reply vendaam b: Ellam ok va b: En mela kovama a: Illa library la irukken,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.reply,dev,English,a: Guess what came in the mail b: Our passes b: Really a: Yes we're in 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.reply,dev,Hindi,a: डाक में क्या आया बताओ b: हमारे पास b: सच में a: हाँ हमें जगह मिल गई 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.reply,dev,Hinglish,a: Guess mail mein kya aaya b: Hamare passes b: Sach mein a: Yes we're in 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.reply,dev,Tamil,a: மெயில்ல என்ன வந்தது b: நம்ம பாஸா b: நிஜமா a: ஆமா நமக்கு கிடைச்சுடுச்சு 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.reply,dev,Tanglish,a: Mail la enna vandhudhu b: Namma passes ah b: Nijama a: Aama kidaichachu 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.reply,dev,English,a: Still no reply from the doctor b: Do you need company b: I can wait with you a: I'm really worried,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.reply,dev,Hindi,a: डॉक्टर का जवाब अब तक नहीं आया b: साथ चाहिए b: मैं भी रुकती हूँ a: बहुत चिंता हो रही है,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.reply,dev,Hinglish,a: Doctor ka reply nahi aaya b: Company chahiye b: Main bhi wait karti hun a: Bahut worried hun,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.reply,dev,Tamil,a: டாக்டர் பதில் வரல b: கூட வரவா b: நானும் காத்திருக்கேன் a: ரொம்ப கவலையா இருக்கு,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.reply,dev,Tanglish,a: Doctor reply varala b: Company venuma b: Naanum wait panren a: Romba worry ah irukku,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.meeting,dev,English,a: Nice of you to decide my future b: It's a good offer a: It was my choice to make b: Why are you so ungrateful,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.meeting,dev,Hindi,a: वाह मेरा भविष्य भी तुम तय करोगे b: अच्छा प्रस्ताव है a: फैसला मेरा था b: तुम्हें कदर ही नहीं,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.meeting,dev,Hinglish,a: Wow mera future decide kar diya b: Good offer hai a: Meri choice thi b: You're so ungrateful,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.meeting,dev,Tamil,a: என் எதிர்காலமும் நீ முடிவு பண்ணுவியா b: நல்ல வாய்ப்பு a: அது என் முடிவு b: நன்றி இல்ல உனக்கு,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.meeting,dev,Tanglish,a: Wow en future nee decide pannuva b: Good offer dhaan a: En decision adhu b: Unakku nandri illa,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.meeting,dev,English,a: Rough day at the office b: Manager again a: Yes I feel so stressed I'm shaking b: I'm on your side,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.meeting,dev,Hindi,a: दफ़्तर में मुश्किल दिन था b: फिर प्रबंधक a: हाँ तनाव से हाथ काँप रहे हैं b: मैं तुम्हारे साथ हूँ,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.meeting,dev,Hinglish,a: Rough day at office b: Boss again a: Haan stress se haath kaanp rahe b: Main tere saath hun,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.meeting,dev,Tamil,a: ஆபீஸ்ல மோசமான நாள் b: திரும்ப மேனேஜரா a: ஆமா டென்ஷன்ல கை நடுங்குது b: நான் உன் பக்கம்,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.meeting,dev,Tanglish,a: Office la rough day b: Boss again ah a: Aama tension la kai nadungudhu b: Naan un pakkam,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.meeting,dev,English,a: I'm angry about the meeting b: Me too the timing was awful a: Not angry with you though b: I know let's reschedule,vent,legacy_round3_draft,original,neutral,external,upset,calm,none,still,silent
+r3.meeting,dev,Hindi,a: बैठक को लेकर गुस्सा है b: मुझे भी समय ग़लत था a: तुम पर गुस्सा नहीं है b: पता है समय बदलते हैं,vent,legacy_round3_draft,original,neutral,external,upset,calm,none,still,silent
+r3.meeting,dev,Hinglish,a: Meeting ka gussa hai b: Same timing bekaar thi a: Tum pe nahi though b: I know reschedule karte hain,vent,legacy_round3_draft,original,neutral,external,upset,calm,none,still,silent
+r3.meeting,dev,Tamil,a: மீட்டிங் மேல கோபமா இருக்கு b: எனக்கும் நேரம் சரியில்ல a: உன் மேல கோபம் இல்ல b: தெரியும் நேரம் மாத்தலாம்,vent,legacy_round3_draft,original,neutral,external,upset,calm,none,still,silent
+r3.meeting,dev,Tanglish,a: Meeting mela kovam b: Enakkum timing seri illa a: Un mela kovam illa b: Theriyum reschedule pannalam,vent,legacy_round3_draft,original,neutral,external,upset,calm,none,still,silent
+r3.meeting,dev,English,a: You waited until my meeting ended b: I missed you a: You make long days easier b: I love you endlessly,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.meeting,dev,Hindi,a: बैठक खत्म होने तक तुम रुके b: याद आ रही थी a: तुमसे दिन आसान हो जाता है b: तुमसे बहुत प्यार है,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.meeting,dev,Hinglish,a: Meeting end tak wait kiya b: Miss kar raha tha a: You make my day easier b: Bahut pyaar hai,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.meeting,dev,Tamil,a: மீட்டிங் முடியும் வரை காத்திருந்தியா b: உன்ன தேடுச்சு a: உன்னால நாள் சுலபம் b: நிறைய அன்பு,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.meeting,dev,Tanglish,a: Meeting mudiya wait panniya b: Miss pannen a: You make my day easy b: Romba love you,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.meeting,dev,English,a: Meeting got cancelled b: We have the morning off a: Finally freedom b: Best news all week 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.meeting,dev,Hindi,a: बैठक रद्द हो गई b: सुबह की छुट्टी a: आखिर आज़ादी b: हफ़्ते की सबसे अच्छी ख़बर 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.meeting,dev,Hinglish,a: Meeting cancel ho gayi b: Morning off hai a: Finally azaadi b: Best news ever 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.meeting,dev,Tamil,a: மீட்டிங் ரத்து b: காலை விடுமுறை a: சுதந்திரம் b: சூப்பர் செய்தி 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.meeting,dev,Tanglish,a: Meeting cancel b: Morning leave a: Finally freedom b: Best news 🎉,play,legacy_round3_draft,original,cheerful,none,happy,calm,none,hop,playful
+r3.distance,dev,English,a: Glad you're having fun b: Are you upset a: You left without even saying goodbye b: You're making everything about you,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.distance,dev,Hindi,a: अच्छा है तुम मज़े करो b: नाराज़ हो क्या a: बिना बताए चले गए b: तुम्हें बस अपनी पड़ी है,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.distance,dev,Hinglish,a: Great tum enjoy karo b: Are you upset a: Bye tak nahi bola b: Everything is about you,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.distance,dev,Tamil,a: நல்லா சந்தோஷமா இரு b: கோபமா a: சொல்லாம போயிட்ட b: உனக்கு உன் கவலைதான்,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.distance,dev,Tanglish,a: Nalla enjoy pannu b: Kovama a: Bye kooda sollama poita b: Unakku un kavala dhaan,fight,legacy_round3_draft,original,tense,partner,upset,active,none,still,silent
+r3.distance,dev,English,a: I miss your laugh b: Counting the days till I see you a: Sending you a hug till then b: Keeping it close to my heart 💗,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.distance,dev,Hindi,a: तुम्हारी हँसी याद आती है b: मिलने के दिन गिन रही हूँ a: तब तक एक झप्पी b: दिल के करीब रखूँगी 💗,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.distance,dev,Hinglish,a: Miss your laugh b: Days count kar rahi hun a: Tab tak ek hug b: Keeping it close 💗,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.distance,dev,Tamil,a: உன் சிரிப்பு ஞாபகம் வருது b: நாள் எண்ணிட்டு இருக்கேன் a: அதுவரை ஒரு அணைப்பு b: இதயத்தில் வைக்கிறேன் 💗,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.distance,dev,Tanglish,a: Un sirippu miss panren b: Days count panren a: Adhu vara oru hug b: Heart la vechikkaren 💗,love,legacy_round3_draft,original,loving,none,affectionate,calm,none,hearts,gentle
+r3.distance,dev,English,a: I miss my old friends b: It's hard starting over a: I feel alone in this new place b: Want me to listen,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Hindi,a: पुराने दोस्तों की याद आती है b: फिर शुरू करना मुश्किल है a: यहाँ बहुत अकेलापन है b: तुम्हारी बात सुनूँ,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Hinglish,a: Old friends ko miss kar raha hun b: Starting over tough hai a: Yahan lonely feel hota hai b: Want to talk,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Tamil,a: பழைய நண்பர்கள் ஞாபகம் வருது b: புதுசா ஆரம்பிக்க கஷ்டம் a: இங்க தனியா உணர்றேன் b: சொல்லு கேக்குறேன்,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Tanglish,a: Old friends miss panren b: Pudhusa start panna tough a: Inga lonely ah irukku b: Sollu kekkaren,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,English,a: How far is the station b: Two blocks a: See you by the gate b: Okay I'll be there,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.distance,dev,Hindi,a: स्टेशन कितना दूर है b: दो गली a: गेट पर मिलते हैं b: ठीक है आ जाऊँगा,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.distance,dev,Hinglish,a: Station kitna door hai b: Two blocks a: Gate pe milte hain b: Okay aa jaunga,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.distance,dev,Tamil,a: ஸ்டேஷன் எவ்வளவு தூரம் b: ரெண்டு தெரு a: வாசல்ல சந்திப்போம் b: சரி வரேன்,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.distance,dev,Tanglish,a: Station evlo dhooram b: Rendu street a: Gate la paapom b: Seri varen,ordinary,legacy_round3_draft,original,neutral,none,neutral,calm,none,idle,silent
+r3.distance,dev,English,a: I have three deadlines tonight b: That sounds overwhelming a: Can't think straight I'm so stressed b: One thing at a time I'm here,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Hindi,a: आज तीन काम खत्म करने हैं b: बहुत ज़्यादा है a: तनाव में कुछ समझ नहीं आ रहा b: एक एक करके करो मैं साथ हूँ,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Hinglish,a: Aaj teen deadlines hain b: Sounds overwhelming a: Stress se dimag nahi chal raha b: One at a time main hun,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Tamil,a: இன்னைக்கு மூணு வேலை முடிக்கணும் b: ரொம்ப அதிகம் a: டென்ஷன்ல யோசிக்க முடியல b: ஒண்ணொண்ணா செய் நான் இருக்கேன்,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+r3.distance,dev,Tanglish,a: Innikku three deadlines b: Romba adhigam a: Tension la yosikka mudiyala b: One by one pannu naan irukken,sad,legacy_round3_draft,original,low,external,sad,calm,none,company,gentle
+new.latenight,dev,English,"a: I'm sorry I woke you b: I got angry a: I should've waited until morning b: It's okay, we sorted it out, good night love",repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.latenight,dev,English,"a: I'm sorry I woke you b: I got angry a: I should've waited until morning b: I need sleep, let's work this out tomorrow",pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,English,a: I'm sorry I woke you b: I got angry a: I should've waited until morning b: You always think your time matters more than mine,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Hindi,a: जगाने के लिए माफ़ करना b: मुझे गुस्सा आया a: मुझे सुबह तक रुकना चाहिए था b: अब सब ठीक है सुलझ गया शुभ रात्रि जान,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.latenight,dev,Hindi,a: जगाने के लिए माफ़ करना b: मुझे गुस्सा आया a: मुझे सुबह तक रुकना चाहिए था b: सोना है कल सुलझाते हैं,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Hindi,a: जगाने के लिए माफ़ करना b: मुझे गुस्सा आया a: मुझे सुबह तक रुकना चाहिए था b: तुम्हें हमेशा अपना वक़्त ज़्यादा कीमती लगता है,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Hinglish,a: Sorry jaga diya b: Gussa aaya mujhe a: Subah tak wait karna tha b: It's okay sort ho gaya good night jaan,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.latenight,dev,Hinglish,a: Sorry jaga diya b: Gussa aaya mujhe a: Subah tak wait karna tha b: Sona hai kal sort karte hain,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Hinglish,a: Sorry jaga diya b: Gussa aaya mujhe a: Subah tak wait karna tha b: Tumhe hamesha apna time zyada important lagta hai,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Tamil,a: எழுப்பிட்டேன் மன்னிச்சிடு b: எனக்கு கோபம் வந்தது a: காலை வரை காத்திருக்கணும் b: பரவாயில்ல பேசித் தீர்த்தாச்சு நல்லா தூங்கு செல்லம்,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.latenight,dev,Tamil,a: எழுப்பிட்டேன் மன்னிச்சிடு b: எனக்கு கோபம் வந்தது a: காலை வரை காத்திருக்கணும் b: தூங்கணும் நாளைக்கு பேசலாம்,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Tamil,a: எழுப்பிட்டேன் மன்னிச்சிடு b: எனக்கு கோபம் வந்தது a: காலை வரை காத்திருக்கணும் b: உன் நேரம்தான் உனக்கு எப்பவும் முக்கியம்,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Tanglish,a: Sorry ezhupitten b: Enakku kovam vandhuchu a: Morning vara wait pannirukanum b: Seri pesi mudichachu good night chellam,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.latenight,dev,Tanglish,a: Sorry ezhupitten b: Enakku kovam vandhuchu a: Morning vara wait pannirukanum b: Thoonganum naalaiku pesalaam,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.latenight,dev,Tanglish,a: Sorry ezhupitten b: Enakku kovam vandhuchu a: Morning vara wait pannirukanum b: Un time dhaan unakku eppavum mukkiyam,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.bill,dev,English,"a: I'm sorry I forgot the bill b: They sent us a warning a: I'll pay it now, my mistake b: Okay, we can talk once I'm calmer",pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.bill,dev,English,"a: I'm sorry I forgot the bill b: They sent us a warning a: I'll pay it now, my mistake b: You keep doing this, I've had enough",hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.bill,dev,English,"a: I'm sorry I forgot the bill b: They sent us a warning a: I'll pay it now, my mistake b: Thanks, that settles it, sending a hug",repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.bill,dev,Hindi,a: बिल भूल गया माफ़ करना b: चेतावनी आई है a: अभी भरता हूँ मेरी गलती b: ठीक है शांत होकर बात करेंगे,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Hindi,a: बिल भूल गया माफ़ करना b: चेतावनी आई है a: अभी भरता हूँ मेरी गलती b: हर बार ऐसा करते हो बहुत हो गया,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Hindi,a: बिल भूल गया माफ़ करना b: चेतावनी आई है a: अभी भरता हूँ मेरी गलती b: शुक्रिया सुलझ गया गले लगो,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.bill,dev,Hinglish,a: Bill bhool gaya sorry b: Warning aayi hai a: Abhi pay karta hu my bad b: Okay calm hoke baat karenge,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Hinglish,a: Bill bhool gaya sorry b: Warning aayi hai a: Abhi pay karta hu my bad b: Har baar same karte ho enough,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Hinglish,a: Bill bhool gaya sorry b: Warning aayi hai a: Abhi pay karta hu my bad b: Thanks sorted ab hug karo,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.bill,dev,Tamil,a: பில் மறந்துட்டேன் மன்னிச்சிடு b: எச்சரிக்கை வந்திருக்கு a: இப்ப கட்டுறேன் என் தப்பு b: சரி அமைதியானதும் பேசலாம்,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Tamil,a: பில் மறந்துட்டேன் மன்னிச்சிடு b: எச்சரிக்கை வந்திருக்கு a: இப்ப கட்டுறேன் என் தப்பு b: எப்பவும் இதுதான் எனக்கு போதும்,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Tamil,a: பில் மறந்துட்டேன் மன்னிச்சிடு b: எச்சரிக்கை வந்திருக்கு a: இப்ப கட்டுறேன் என் தப்பு b: நன்றி பிரச்சனை முடிஞ்சது வா கட்டிக்கலாம்,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.bill,dev,Tanglish,a: Bill marandhuten sorry b: Warning vandhirukku a: Ippo pay panren my bad b: Seri calm aanadhum pesalaam,pending,synthetic,final,neutral,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Tanglish,a: Bill marandhuten sorry b: Warning vandhirukku a: Ippo pay panren my bad b: Eppavum idhu dhaan enakku podhum,hurt,synthetic,final,tense,partner,upset,unresolved,pending,still,silent
+new.bill,dev,Tanglish,a: Bill marandhuten sorry b: Warning vandhirukku a: Ippo pay panren my bad b: Thanks sorted va hug pannalaam,repair,synthetic,final,loving,none,affectionate,calm,mutual,nuzzle,gentle
+new.lift,dev,English,a: What's taking so long? b: The lift? a: Yes b: It stops on every floor,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.lift,dev,English,"a: What's taking so long? b: The lift? a: Yes b: It's broken again, this building is a joke",vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.lift,dev,English,"a: What's taking so long? b: The lift? a: Yes b: You left me to carry everything, how selfish",fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.lift,dev,Hindi,a: इतनी देर क्यों b: लिफ्ट a: हाँ b: हर मंज़िल पर रुकती है,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.lift,dev,Hindi,a: इतनी देर क्यों b: लिफ्ट a: हाँ b: फिर खराब है बेकार इमारत है,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.lift,dev,Hindi,a: इतनी देर क्यों b: लिफ्ट a: हाँ b: तुमने सारा सामान मुझ पर छोड़ दिया कितने स्वार्थी हो,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.lift,dev,Hinglish,a: Itni der kyun b: Lift? a: Haan b: Har floor pe rukti hai,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.lift,dev,Hinglish,a: Itni der kyun b: Lift? a: Haan b: Phir kharab hai useless building,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.lift,dev,Hinglish,a: Itni der kyun b: Lift? a: Haan b: Sab luggage mujhpe chhod diya so selfish,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.lift,dev,Tamil,a: ஏன் இவ்வளவு நேரம் b: லிஃப்டா a: ஆமா b: எல்லா மாடியிலும் நிக்குது,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.lift,dev,Tamil,a: ஏன் இவ்வளவு நேரம் b: லிஃப்டா a: ஆமா b: திரும்ப பழுது மோசமான கட்டிடம்,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.lift,dev,Tamil,a: ஏன் இவ்வளவு நேரம் b: லிஃப்டா a: ஆமா b: எல்லா சுமையையும் என்கிட்ட விட்டுட்ட என்ன சுயநலம்,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.lift,dev,Tanglish,a: Yen ivlo neram b: Lift ah a: Aama b: Ella floor layum nikkudhu,ordinary,synthetic,final,neutral,none,neutral,calm,none,idle,silent
+new.lift,dev,Tanglish,a: Yen ivlo neram b: Lift ah a: Aama b: Again repair mosamaana building,vent,synthetic,final,neutral,external,upset,calm,none,still,silent
+new.lift,dev,Tanglish,a: Yen ivlo neram b: Lift ah a: Aama b: Ella bags um enkitta vittuta so selfish,fight,synthetic,final,tense,partner,upset,active,none,still,silent
+new.badges,dev,English,"a: You saw the badges? b: Just now a: And? b: They left my name off again, I feel invisible",sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.badges,dev,English,"a: You saw the badges? b: Just now a: And? b: We won best team, let's celebrate",play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.badges,dev,English,"a: You saw the badges? b: Just now a: And? b: You made us matching ones, I love you",love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.badges,dev,Hindi,a: बिल्ले देखे b: अभी a: कैसे लगे b: मेरा नाम फिर छोड़ दिया बहुत बुरा लगा,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.badges,dev,Hindi,a: बिल्ले देखे b: अभी a: कैसे लगे b: हमारी टीम जीती जश्न मनाएँ,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.badges,dev,Hindi,a: बिल्ले देखे b: अभी a: कैसे लगे b: दोनों के लिए एक जैसे बनाए प्यार है तुमसे,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.badges,dev,Hinglish,a: Badges dekhe b: Abhi a: And? b: Mera naam phir chhod diya feeling invisible,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.badges,dev,Hinglish,a: Badges dekhe b: Abhi a: And? b: Best team jeet gaye party time,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.badges,dev,Hinglish,a: Badges dekhe b: Abhi a: And? b: Dono ke liye matching banaye love you,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.badges,dev,Tamil,a: பேட்ஜ் பார்த்தியா b: இப்பதான் a: எப்படி b: என் பேரை திரும்ப விட்டுட்டாங்க கஷ்டமா இருக்கு,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.badges,dev,Tamil,a: பேட்ஜ் பார்த்தியா b: இப்பதான் a: எப்படி b: சிறந்த அணியா ஜெயிச்சிட்டோம் கொண்டாடலாம்,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.badges,dev,Tamil,a: பேட்ஜ் பார்த்தியா b: இப்பதான் a: எப்படி b: நம்ம ரெண்டு பேருக்கும் ஒரே மாதிரி செஞ்சியே காதலிக்கிறேன்,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle
+new.badges,dev,Tanglish,a: Badge paathiya b: Ippo dhaan a: Epdi b: En name thirumba vittutaanga feeling low,sad,synthetic,final,low,external,sad,calm,none,company,gentle
+new.badges,dev,Tanglish,a: Badge paathiya b: Ippo dhaan a: Epdi b: Best team jeichitom celebrate pannalam,play,synthetic,final,cheerful,none,happy,calm,none,hop,playful
+new.badges,dev,Tanglish,a: Badge paathiya b: Ippo dhaan a: Epdi b: Rendu perukkum matching ah senjiye love you,love,synthetic,final,loving,none,affectionate,calm,none,hearts,gentle

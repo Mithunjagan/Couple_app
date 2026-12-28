@@ -1,0 +1,391 @@
+[
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "tense",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 70
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "none",
+        "type": "chat_tense"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "nuzzle",
+    "reaction": "TENSE",
+    "scenario": "chat_tense tense 14 70",
+    "accepted": true,
+    "reply": {
+      "mood": "calm",
+      "say": "Kai, nothing needs fixing this second. I can keep you company.",
+      "emote": "",
+      "anim": "nuzzle"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "tense",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 79
+      },
+      "time": "evening",
+      "streak": 8,
+      "event": {
+        "by": "partner",
+        "type": "message_received"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "look_around",
+    "reaction": "TENSE",
+    "scenario": "message_received tense 17 79",
+    "accepted": true,
+    "reply": {
+      "mood": "loving",
+      "say": "A message arrived. I'm here if you want company.",
+      "emote": "",
+      "anim": "look_around"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "low",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 82
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "you",
+        "type": "hugged"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "nuzzle",
+    "reaction": "LOW",
+    "scenario": "hugged low 12 82",
+    "accepted": true,
+    "reply": {
+      "mood": "loving",
+      "say": "A soft hug. I can keep you company.",
+      "emote": "",
+      "anim": "nuzzle"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "low",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 84
+      },
+      "time": "evening",
+      "streak": 8,
+      "event": {
+        "by": "partner",
+        "type": "message_received"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "look_around",
+    "reaction": "LOW",
+    "scenario": "message_received low 19 84",
+    "accepted": true,
+    "reply": {
+      "mood": "loving",
+      "say": "A message arrived. I'm tucked in now. Read it, Kai.",
+      "emote": "",
+      "anim": "look_around"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "loving",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 68
+      },
+      "time": "evening",
+      "streak": 8,
+      "event": {
+        "by": "partner",
+        "type": "message_received"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "look_around",
+    "reaction": "LOVING",
+    "scenario": "message_received loving 19 68",
+    "accepted": true,
+    "reply": {
+      "mood": "loving",
+      "say": "Rin wrote to you! Read it, Kai. I'll keep an eye out.",
+      "emote": "💌",
+      "anim": "look_around"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "loving",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 86
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "none",
+        "type": "made_up"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "heart_eyes",
+    "reaction": "LOVING",
+    "scenario": "made_up loving 15 86",
+    "accepted": true,
+    "reply": {
+      "mood": "loving",
+      "say": "Kai, a little love just for you!",
+      "emote": "💕",
+      "anim": "heart_eyes"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "cheerful",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 82
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "none",
+        "type": "both_online"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "jump",
+    "reaction": "JOY",
+    "scenario": "both_online cheerful 14 82",
+    "accepted": true,
+    "reply": {
+      "mood": "excited",
+      "say": "Kai and Rin are here! Hop, hop, I'm here too!",
+      "emote": "🐰",
+      "anim": "jump"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 68
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "you",
+        "type": "opened_app"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "jump",
+    "reaction": "NORMAL",
+    "scenario": "opened_app neutral 15 68",
+    "accepted": false,
+    "reply": {
+      "mood": "happy",
+      "say": "Kai! You're here! Is there cake? I'm so hungry.",
+      "emote": "🐰",
+      "anim": "jump"
+    },
+    "rejection": "STATE"
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "loving",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 80
+      },
+      "time": "late_night",
+      "streak": 8,
+      "event": {
+        "by": "partner",
+        "type": "message_received"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "nuzzle",
+    "reaction": "REST",
+    "scenario": "message_received loving 2 80",
+    "accepted": true,
+    "reply": {
+      "mood": "loving",
+      "say": "Rin wrote to you so late, Kai. Read it, please.",
+      "emote": "💌",
+      "anim": "nuzzle"
+    },
+    "rejection": ""
+  },
+  {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "chat": "cheerful",
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 10
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "you",
+        "type": "hugged"
+      },
+      "recent": ["message_sent"],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "nuzzle",
+    "reaction": "REST",
+    "scenario": "hugged cheerful 16 10",
+    "accepted": true,
+    "reply": {
+      "mood": "loving",
+      "say": "Kai, a big afternoon hug! You and Rin are both so nice today.",
+      "emote": "🐰",
+      "anim": "nuzzle"
+    },
+    "rejection": ""
+  }
+]

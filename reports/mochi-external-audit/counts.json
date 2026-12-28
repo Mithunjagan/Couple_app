@@ -1,0 +1,94 @@
+{
+  "goemotions_sha256": {
+    "train": "1c254a142be5c00e80d819b9ae1bbd36d94b2eeb8f4b1271846508d57e57d9c5",
+    "dev": "575489c079c9de1097062a01738f998590d6b7ead66dd1c9fd1d2ba01fd8bc62",
+    "test": "0587b2dd8b27b97352adbfc3fb083d46005c8946657fdc2b1ca8b1cc7f1f8be4"
+  },
+  "social": {
+    "sha256": "88e7c46655c5c070c5c74d4efd12ea1c19defd3d8813da9a7f356b2f0ff7d958",
+    "rows": 160000,
+    "labels": {
+      "love": 39553,
+      "happiness": 27175,
+      "sadness": 17481,
+      "hate": 15267,
+      "anger": 12336,
+      "fun": 10075,
+      "surprise": 6954,
+      "worry": 4475,
+      "Normal": 16351,
+      "Depression": 10333
+    },
+    "exact_unique": 87983,
+    "unique_nonempty": 87963,
+    "unique_indices": 160000,
+    "repeated_rows": 72029,
+    "conflicts": 1,
+    "conflict_rows": 12,
+    "unambiguous_unique": 87962,
+    "largest_repeat": 22,
+    "token_count_median": 20,
+    "token_count_p95": 75,
+    "script_hits": {
+      "ASCII_Latin": 159988
+    },
+    "flags": {
+      "literal_label": 37936,
+      "email_like": 6,
+      "empty_text_or_label": 8,
+      "handle": 656,
+      "link": 92
+    },
+    "unique_matches": {
+      "goemotions_train": 23,
+      "goemotions_dev": 4,
+      "goemotions_test": 7,
+      "goemotions_union": 29,
+      "mochi_train_turns": 14,
+      "mochi_train_windows": 0,
+      "mochi_dev_turns": 3,
+      "mochi_dev_windows": 0,
+      "mochi_test_turns": 1,
+      "mochi_test_windows": 0
+    }
+  },
+  "chat": {
+    "sha256": "1a79a18fbbd3bfa196d19b8529330cb82e4470391874ebc36e3065239255ad61",
+    "rows": 584,
+    "labels": {
+      "positive": 178,
+      "negative": 147,
+      "neutral": 259
+    },
+    "exact_unique": 546,
+    "unique_nonempty": 546,
+    "unique_indices": null,
+    "repeated_rows": 38,
+    "conflicts": 0,
+    "conflict_rows": 0,
+    "unambiguous_unique": 546,
+    "largest_repeat": 5,
+    "token_count_median": 7,
+    "token_count_p95": 13,
+    "script_hits": {
+      "ASCII_Latin": 584
+    },
+    "flags": {
+      "literal_label": 7,
+      "link": 2
+    },
+    "unique_matches": {
+      "goemotions_train": 0,
+      "goemotions_dev": 0,
+      "goemotions_test": 0,
+      "goemotions_union": 0,
+      "mochi_train_turns": 0,
+      "mochi_train_windows": 0,
+      "mochi_dev_turns": 0,
+      "mochi_dev_windows": 0,
+      "mochi_test_turns": 0,
+      "mochi_test_windows": 0
+    }
+  },
+  "matches_between_archives": 0
+}

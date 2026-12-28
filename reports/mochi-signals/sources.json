@@ -1,0 +1,134 @@
+{
+  "xed.tsv": {
+    "url": "https://raw.githubusercontent.com/Helsinki-NLP/XED/76666d251f147cf518071bef4f8415dab6b96115/AnnotatedData/en-annotated.tsv",
+    "sha256": "26ac0254fbdb8b09cf2b00d44041d9084ece31bd200ae7c0e0662fbd8b037d98"
+  },
+  "dravidian.zip": {
+    "url": "https://raw.githubusercontent.com/DravidianNLP/DravidianCodeMix/3a5d0894e1fd0bd758e99f61581bc62d29f72d20/DravidianCodeMix-2020.zip",
+    "sha256": "ec5c63e0a0f3122656680e46df6ed418849231a759758303efe0849441f1bd9c"
+  },
+  "train_en_l1.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_en_l1.csv",
+    "sha256": "bc9812fb7f248c56cd558f3a0ed684f3d51077547d20794c16ab9578bc401479"
+  },
+  "train_en_l2.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_en_l2.csv",
+    "sha256": "3972fb842d5e7e3f44feaa5ede8b5b567652f21e9105e5ddfc2b465b4698deed"
+  },
+  "train_en_l3.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_en_l3.csv",
+    "sha256": "8b7b0cf44dd83b8a89c76e7ea75f7be28dc59e52823af0600e49c72ce5bbbcae"
+  },
+  "test_en_l1.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_en_l1.csv",
+    "sha256": "884a10ea12ce9cd91cc7630f36ebc7273eadd5177852fa98d6f54fda72921524"
+  },
+  "test_en_l2.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_en_l2.csv",
+    "sha256": "dd0a94983a9125d5aed4d6522467e0a98982410e8d479b0c3e81915a44468c92"
+  },
+  "test_en_l3.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_en_l3.csv",
+    "sha256": "0b3288df78b840c4b0c385a05ee1f710b4d698e8718f17d1db4a8d1ac5668098"
+  },
+  "train_hi_l1.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_hi_l1.csv",
+    "sha256": "b2494309d512cd888e60d0e5fa537c197bc2971e83b70ed6cbd9146180272747"
+  },
+  "train_hi_l2.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_hi_l2.csv",
+    "sha256": "b850c2dfb2aaef77de6633dc7ee74b88b2c9a1377c2f3e73c2b115bba4eaabb5"
+  },
+  "train_hi_l3.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_hi_l3.csv",
+    "sha256": "cc2e2adfcf25f8e5f77245cc2ccac6b6cc0473e3e390ef2bf135b6664375a5af"
+  },
+  "test_hi_l1.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_hi_l1.csv",
+    "sha256": "abdc157050d6b7d8750931a6b6c3ac50188ac254803dde9184d827944f3b8174"
+  },
+  "test_hi_l2.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_hi_l2.csv",
+    "sha256": "dbe68e70c1dd071dd85292d32bf925234cce92a687e027f9f535f4c3d6cea107"
+  },
+  "test_hi_l3.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_hi_l3.csv",
+    "sha256": "4c604d4f4bf03dcaa60ea918038622ad479f4b0f3e83d844396802fa3995e9bc"
+  },
+  "train_ta_l1.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_ta_l1.csv",
+    "sha256": "75bfa9c5bc3bba69dfe3843857e9d2ac70147c76d075efea2cb7a6730ef95e6e"
+  },
+  "train_ta_l2.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_ta_l2.csv",
+    "sha256": "dcc1aae611367d1a8da679bfb3448602415cd9ce62b555dba74fa05b1b10a92d"
+  },
+  "train_ta_l3.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/training/train_ta_l3.csv",
+    "sha256": "7aec054d485f87da9e4122d6bc653419133afc4705467930734e392085a5bb5e"
+  },
+  "test_ta_l1.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_ta_l1.csv",
+    "sha256": "651d287fd53ac7aba9b83685bd7b0b887954bf9bae91149b1c8b87407c52c4b4"
+  },
+  "test_ta_l2.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_ta_l2.csv",
+    "sha256": "9be701d38c1864b1ed48684f16b62fca015d91ac11fc1ebeb414baec7bc25cd7"
+  },
+  "test_ta_l3.csv": {
+    "url": "https://raw.githubusercontent.com/tattle-made/uli_dataset/4031ff80e4a0852ba6c982b4833b28909be01f52/testing/test_ta_l3.csv",
+    "sha256": "5e40fc312cbd543244b072bc5ddfd28f3d3bb2bfd6014b9454a208437874561b"
+  },
+  "eng_train.parquet": {
+    "url": "https://huggingface.co/datasets/brighter-dataset/BRIGHTER-emotion-categories/resolve/419566ac8f46f951b51584be36c13e5363008144/eng/train-00000-of-00001.parquet",
+    "sha256": "b6d668f4bc0081c22e5b4be0679498709676acbf6288a2d81037ab01ac1e28f8"
+  },
+  "hin_train.parquet": {
+    "url": "https://huggingface.co/datasets/brighter-dataset/BRIGHTER-emotion-categories/resolve/419566ac8f46f951b51584be36c13e5363008144/hin/train-00000-of-00001.parquet",
+    "sha256": "07c627191206781e799926f7cc38ba4590cfcec629f7e375efdbc4e04796645a"
+  },
+  "hinemo_train.csv": {
+    "url": "https://huggingface.co/datasets/sosang11/hinemo/resolve/6620108e65e11ed6357de9642d99a4104a4f89bc/hinemo_train.csv",
+    "sha256": "2732f56dcb549dc8b130e519b48793563f6171b6c53b1ef9fbc68d16ce3f3d5a"
+  },
+  "eng_dev.parquet": {
+    "url": "https://huggingface.co/datasets/brighter-dataset/BRIGHTER-emotion-categories/resolve/419566ac8f46f951b51584be36c13e5363008144/eng/dev-00000-of-00001.parquet",
+    "sha256": "82e6a08eebef0c1cf2b6fc30497b746b38566686e1468e1ff03c052c52c037ca"
+  },
+  "hin_dev.parquet": {
+    "url": "https://huggingface.co/datasets/brighter-dataset/BRIGHTER-emotion-categories/resolve/419566ac8f46f951b51584be36c13e5363008144/hin/dev-00000-of-00001.parquet",
+    "sha256": "598d9ca26f20b20ab4226de4296099f6c65487aad9cda893fcb1b599fbd2ba2e"
+  },
+  "hinemo_val.csv": {
+    "url": "https://huggingface.co/datasets/sosang11/hinemo/resolve/6620108e65e11ed6357de9642d99a4104a4f89bc/hinemo_val.csv",
+    "sha256": "ea8175e6613a36e7e6066c2ffc8958df64d7d1bad8cfd43f52051e4679a324b2"
+  },
+  "eng_test.parquet": {
+    "url": "https://huggingface.co/datasets/brighter-dataset/BRIGHTER-emotion-categories/resolve/419566ac8f46f951b51584be36c13e5363008144/eng/test-00000-of-00001.parquet",
+    "sha256": "d2ffa29d9f55227c4630a6287f1ac76325047abf2c21d7431e04190cc22c3548"
+  },
+  "hin_test.parquet": {
+    "url": "https://huggingface.co/datasets/brighter-dataset/BRIGHTER-emotion-categories/resolve/419566ac8f46f951b51584be36c13e5363008144/hin/test-00000-of-00001.parquet",
+    "sha256": "88140ab209f0e1b0b13fab2cdbecdcb1e363d6caaebe106357ac15c8953ae0b4"
+  },
+  "hinemo_test.csv": {
+    "url": "https://huggingface.co/datasets/sosang11/hinemo/resolve/6620108e65e11ed6357de9642d99a4104a4f89bc/hinemo_test.csv",
+    "sha256": "0636200d24f3754444acd827febd852eb975cbc7aac6204d1f7f63e895a9e546"
+  },
+  "train-00000-of-00002.parquet": {
+    "url": "https://huggingface.co/datasets/google/civil_comments/resolve/f2970eb3a55777454c94069077cc8d9b5866312d/data/train-00000-of-00002.parquet",
+    "sha256": "c20f01c3aecbdd942886cacb0ee67e995df33bc712a622fde75927ed3d6ccefe"
+  },
+  "train-00001-of-00002.parquet": {
+    "url": "https://huggingface.co/datasets/google/civil_comments/resolve/f2970eb3a55777454c94069077cc8d9b5866312d/data/train-00001-of-00002.parquet",
+    "sha256": "a76af69d7b24758bc38b196bc422d4767935c1dd7d3c1465554649c546d99ccb"
+  },
+  "validation-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/google/civil_comments/resolve/f2970eb3a55777454c94069077cc8d9b5866312d/data/validation-00000-of-00001.parquet",
+    "sha256": "2e0eb65474e7e1290df8689fc93eea783160c898c09ae15382c0a9662367bd03"
+  },
+  "test-00000-of-00001.parquet": {
+    "url": "https://huggingface.co/datasets/google/civil_comments/resolve/f2970eb3a55777454c94069077cc8d9b5866312d/data/test-00000-of-00001.parquet",
+    "sha256": "410f803ff161e7c4ba005db7de5b444cac413f4861bf056b0fd69d670d75aa08"
+  }
+}

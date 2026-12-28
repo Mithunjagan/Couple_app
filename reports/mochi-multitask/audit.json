@@ -1,0 +1,203 @@
+{
+  "train": {
+    "rows": 1270,
+    "families": 154,
+    "sha256": "d92166c782d3a564fcc3b82df4dec8c4824a9cd2839244f6f1abe3069bcfe127",
+    "source": {
+      "legacy_prior": 240,
+      "legacy_inferred": 3,
+      "legacy_reviewed": 40,
+      "legacy_new_draft": 252,
+      "legacy_round3_draft": 225,
+      "synthetic": 510
+    },
+    "version": {
+      "original": 760,
+      "same_reply": 180,
+      "prefix": 180,
+      "final": 150
+    },
+    "language": {
+      "English": 246,
+      "Tamil": 252,
+      "Tanglish": 244,
+      "Hindi": 251,
+      "Hinglish": 251,
+      "Mixed": 19,
+      "Emoji": 7
+    },
+    "mood": {
+      "neutral": 345,
+      "loving": 219,
+      "cheerful": 197,
+      "low": 218,
+      "tense": 291
+    },
+    "target": {
+      "none": 595,
+      "external": 311,
+      "": 35,
+      "partner": 329
+    },
+    "feeling": {
+      "neutral": 179,
+      "affectionate": 219,
+      "happy": 197,
+      "sad": 218,
+      "upset": 457
+    },
+    "tension": {
+      "calm": 941,
+      "active": 238,
+      "unresolved": 91
+    },
+    "repair": {
+      "none": 1118,
+      "pending": 91,
+      "mutual": 61
+    },
+    "movement": {
+      "idle": 150,
+      "still": 486,
+      "hearts": 158,
+      "hop": 197,
+      "company": 216,
+      "nuzzle": 63
+    },
+    "speech": {
+      "silent": 639,
+      "gentle": 434,
+      "playful": 197
+    }
+  },
+  "dev": {
+    "rows": 300,
+    "families": 45,
+    "sha256": "d8764a1b9ebd4148e97b866b9e50d923740354f27107704d71f2baf163463081",
+    "source": {
+      "legacy_prior": 72,
+      "legacy_inferred": 3,
+      "legacy_reviewed": 12,
+      "legacy_new_draft": 78,
+      "legacy_round3_draft": 75,
+      "synthetic": 60
+    },
+    "version": {
+      "original": 240,
+      "final": 60
+    },
+    "language": {
+      "English": 62,
+      "Tamil": 54,
+      "Tanglish": 60,
+      "Hindi": 59,
+      "Hinglish": 59,
+      "Emoji": 5,
+      "Mixed": 1
+    },
+    "mood": {
+      "neutral": 59,
+      "loving": 65,
+      "cheerful": 42,
+      "low": 61,
+      "tense": 73
+    },
+    "target": {
+      "external": 74,
+      "none": 137,
+      "partner": 83,
+      "": 6
+    },
+    "feeling": {
+      "upset": 102,
+      "affectionate": 65,
+      "happy": 42,
+      "sad": 61,
+      "neutral": 30
+    },
+    "tension": {
+      "calm": 217,
+      "active": 63,
+      "unresolved": 20
+    },
+    "repair": {
+      "none": 267,
+      "mutual": 13,
+      "pending": 20
+    },
+    "movement": {
+      "still": 105,
+      "hearts": 52,
+      "hop": 42,
+      "company": 61,
+      "idle": 27,
+      "nuzzle": 13
+    },
+    "speech": {
+      "silent": 135,
+      "gentle": 123,
+      "playful": 42
+    }
+  },
+  "test": {
+    "rows": 90,
+    "families": 6,
+    "sha256": "8e20b78368850e9f65ff8a6105d8154ee08a47a1e089098557715f9474165367",
+    "source": {
+      "synthetic": 90
+    },
+    "version": {
+      "final": 45,
+      "same_reply": 45
+    },
+    "language": {
+      "English": 18,
+      "Hindi": 18,
+      "Hinglish": 18,
+      "Tamil": 18,
+      "Tanglish": 18
+    },
+    "mood": {
+      "neutral": 30,
+      "tense": 20,
+      "cheerful": 10,
+      "loving": 20,
+      "low": 10
+    },
+    "target": {
+      "external": 20,
+      "partner": 30,
+      "none": 40
+    },
+    "feeling": {
+      "upset": 40,
+      "happy": 10,
+      "affectionate": 20,
+      "neutral": 10,
+      "sad": 10
+    },
+    "tension": {
+      "calm": 60,
+      "active": 10,
+      "unresolved": 20
+    },
+    "repair": {
+      "none": 60,
+      "pending": 20,
+      "mutual": 10
+    },
+    "movement": {
+      "still": 40,
+      "hop": 10,
+      "nuzzle": 10,
+      "idle": 10,
+      "company": 10,
+      "hearts": 10
+    },
+    "speech": {
+      "silent": 50,
+      "playful": 10,
+      "gentle": 30
+    }
+  }
+}

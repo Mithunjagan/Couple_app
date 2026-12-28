@@ -1,0 +1,14 @@
+﻿family,language,review_id,expected,model,local,colab
+seed.joke,English,,cheerful,minilm,cheerful,low
+extra.negation,English,,neutral,average,low,neutral
+extra.negation,Tanglish,,neutral,minilm,loving,tense
+extra.dessert,Tamil,,cheerful,minilm,tense,loving
+extra.lonely,Tanglish,,low,minilm,loving,low
+v3.study,English,,low,minilm,neutral,low
+v3.missing,Tamil,,low,minilm,neutral,tense
+contrast.delay,Hinglish,,tense,minilm,loving,neutral
+contrast.delay,English,,tense,minilm,tense,low
+contrast.late,Tamil,,loving,minilm,tense,loving
+contrast.goodnight,Tanglish,,neutral,minilm,low,loving
+contrast.bound,Tamil,,tense,minilm,tense,low
+contrast.tickets,Hindi,,tense,average,neutral,tense

@@ -1,0 +1,68 @@
+[
+  {
+    "event": "hungry",
+    "chat": "tense",
+    "passed": true,
+    "reply": {
+      "say": "Pumpkin, a tiny snack. I can sit with you.",
+      "mood": "calm",
+      "anim": "eat",
+      "emote": ""
+    }
+  },
+  {
+    "event": "chat_tense",
+    "chat": "tense",
+    "passed": true,
+    "reply": {
+      "say": "I can listen. No need to answer me.",
+      "mood": "calm",
+      "anim": "nuzzle",
+      "emote": ""
+    }
+  },
+  {
+    "event": "hugged",
+    "chat": "cheerful",
+    "passed": true,
+    "reply": {
+      "say": "Your morning hug, as usual! I'm a bit shy this early. Hi there.",
+      "mood": "happy",
+      "anim": "nuzzle",
+      "emote": "\ud83d\ude38"
+    }
+  },
+  {
+    "event": "chat_tense",
+    "chat": "tense",
+    "passed": true,
+    "reply": {
+      "say": "I can listen. No need to answer me.",
+      "mood": "calm",
+      "anim": "nuzzle",
+      "emote": ""
+    }
+  },
+  {
+    "event": "long_absence",
+    "chat": null,
+    "passed": true,
+    "reply": {
+      "say": "Lali! It's been so long. Play with me? I missed you.",
+      "mood": "excited",
+      "anim": "jump",
+      "emote": "\ud83d\ude38"
+    }
+  },
+  {
+    "event": "good_morning",
+    "chat": "cheerful",
+    "passed": true,
+    "reply": {
+      "say": "Priya says good morning! Emma, let's make this day bright.",
+      "mood": "happy",
+      "anim": "yawn",
+      "emote": "\ud83c\udf1e"
+    }
+  }
+]

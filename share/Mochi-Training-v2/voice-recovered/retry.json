@@ -1,0 +1,84 @@
+{
+  "original_seed": 7,
+  "retry_seed": 8,
+  "first": {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 68
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "you",
+        "type": "opened_app"
+      },
+      "recent": [
+        "message_sent"
+      ],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "jump",
+    "reaction": "NORMAL",
+    "scenario": "opened_app neutral 15 68",
+    "accepted": false,
+    "reply": {
+      "mood": "happy",
+      "say": "Kai! You're here! Is there cake? I'm so hungry.",
+      "emote": "\ud83d\udc30",
+      "anim": "jump"
+    },
+    "rejection": "STATE"
+  },
+  "retry": {
+    "input": {
+      "names": {
+        "partner": "Rin",
+        "you": "Kai"
+      },
+      "online": "both",
+      "state": {
+        "happiness": 75,
+        "bond": 62,
+        "hunger": 32,
+        "energy": 68
+      },
+      "time": "afternoon",
+      "streak": 8,
+      "event": {
+        "by": "you",
+        "type": "opened_app"
+      },
+      "recent": [
+        "message_sent"
+      ],
+      "pet": {
+        "stage": "kid",
+        "species": "bunny",
+        "name": "Mochi"
+      }
+    },
+    "resolvedAnim": "wave",
+    "reaction": "NORMAL",
+    "scenario": "opened_app neutral 15 68",
+    "accepted": true,
+    "reply": {
+      "mood": "happy",
+      "say": "Kai! Afternoon visit. Hop right in!",
+      "emote": "\ud83d\udc30",
+      "anim": "wave"
+    },
+    "rejection": ""
+  }
+}

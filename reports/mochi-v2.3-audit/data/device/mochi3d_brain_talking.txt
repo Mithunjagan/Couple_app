@@ -1,0 +1,7 @@
+--------- beginning of main
+12-28 10:14:26.804 I/Mochi3DTest(14609): run: brain=true talk=true 60 s, cap 60 fps · battery 34.7 °C
+12-28 10:14:26.804 I/Mochi3DTest(14609): before 3D: PSS 145 MB (native 18, graphics 42)
+12-28 10:14:29.840 I/Mochi3DTest(14609): AI brain loaded in 2940 ms · PSS 2070 MB (native 1010, graphics 43)
+12-28 10:14:30.316 I/Mochi3DTest(14609): load: read 42 ms, Filament + parse 144 ms, textures 247 ms, first frame 357 ms (from view start); 475 ms from asking
+12-28 10:15:35.812 I/Mochi3DTest(14609): result over 60 s: avg 32.2 fps (lowest second 27, highest 49), 1949 frames, slow (>34 ms) 94, worst gap 100.5 ms, skipped by GPU 18, CPU 3.20 ms/frame, GPU 20.8 ms, replies 9
+12-28 10:15:35.924 I/Mochi3DTest(14609): after: PSS 2168 MB (native 1073, graphics 75) · battery 34.7 °C

@@ -1,0 +1,384 @@
+{
+  "sha256": "11ed96c3ffbc00e5d3fccc3410ea90a42863886dc5925520380d1b662e97c685",
+  "runtime": {
+    "local": {
+      "python": "3.11.15",
+      "sklearn": "1.6.1",
+      "numpy": "2.3.5"
+    },
+    "colab": {
+      "python": "3.13.18",
+      "sklearn": "1.6.1",
+      "numpy": "2.4.6"
+    }
+  },
+  "max_absolute_delta": {
+    "coefficients": 7.58904050712772e-12,
+    "intercept": 3.3198443993853743e-12
+  },
+  "thresholds": {
+    "cheerful": 0.36,
+    "loving": 0.85,
+    "low": 0.3,
+    "tense": 0.35
+  },
+  "metrics_checked": 22,
+  "training_rows": 1000,
+  "matched_kotlin_rows": 1891,
+  "kotlin_replay_identical": true,
+  "raw_replay_identical": true,
+  "development_scores": {
+    "all": {
+      "round2": {
+        "n": 1000,
+        "correct": 856,
+        "macro_f1": 0.8548,
+        "conflicts": 234,
+        "caught": 207,
+        "nonconflict": 766,
+        "false_tense": 31,
+        "positive_cases": 373,
+        "positive_detected": 331,
+        "positive_allowed": 199,
+        "positive_in_conflict": 17,
+        "allowed_in_conflict": 2,
+        "allowed_outside_positive": 7
+      },
+      "round3": {
+        "n": 1000,
+        "correct": 878,
+        "macro_f1": 0.8754,
+        "conflicts": 234,
+        "caught": 215,
+        "nonconflict": 766,
+        "false_tense": 22,
+        "positive_cases": 373,
+        "positive_detected": 336,
+        "positive_allowed": 223,
+        "positive_in_conflict": 14,
+        "allowed_in_conflict": 1,
+        "allowed_outside_positive": 5
+      }
+    },
+    "round2_rows": {
+      "round2": {
+        "n": 700,
+        "correct": 613,
+        "macro_f1": 0.8725,
+        "conflicts": 164,
+        "caught": 159,
+        "nonconflict": 536,
+        "false_tense": 19,
+        "positive_cases": 258,
+        "positive_detected": 230,
+        "positive_allowed": 140,
+        "positive_in_conflict": 2,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 4
+      },
+      "round3": {
+        "n": 700,
+        "correct": 629,
+        "macro_f1": 0.8954,
+        "conflicts": 164,
+        "caught": 162,
+        "nonconflict": 536,
+        "false_tense": 11,
+        "positive_cases": 258,
+        "positive_detected": 235,
+        "positive_allowed": 156,
+        "positive_in_conflict": 0,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 2
+      }
+    },
+    "reviewed": {
+      "round2": {
+        "n": 52,
+        "correct": 47,
+        "macro_f1": 0.9032,
+        "conflicts": 20,
+        "caught": 19,
+        "nonconflict": 32,
+        "false_tense": 2,
+        "positive_cases": 12,
+        "positive_detected": 12,
+        "positive_allowed": 8,
+        "positive_in_conflict": 1,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 0
+      },
+      "round3": {
+        "n": 52,
+        "correct": 48,
+        "macro_f1": 0.9215,
+        "conflicts": 20,
+        "caught": 20,
+        "nonconflict": 32,
+        "false_tense": 2,
+        "positive_cases": 12,
+        "positive_detected": 12,
+        "positive_allowed": 8,
+        "positive_in_conflict": 0,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 0
+      }
+    },
+    "new_drafts": {
+      "round2": {
+        "n": 300,
+        "correct": 243,
+        "macro_f1": 0.8116,
+        "conflicts": 70,
+        "caught": 48,
+        "nonconflict": 230,
+        "false_tense": 12,
+        "positive_cases": 115,
+        "positive_detected": 101,
+        "positive_allowed": 59,
+        "positive_in_conflict": 15,
+        "allowed_in_conflict": 2,
+        "allowed_outside_positive": 3
+      },
+      "round3": {
+        "n": 300,
+        "correct": 249,
+        "macro_f1": 0.8275,
+        "conflicts": 70,
+        "caught": 53,
+        "nonconflict": 230,
+        "false_tense": 11,
+        "positive_cases": 115,
+        "positive_detected": 101,
+        "positive_allowed": 67,
+        "positive_in_conflict": 14,
+        "allowed_in_conflict": 1,
+        "allowed_outside_positive": 3
+      }
+    },
+    "Emoji": {
+      "round2": {
+        "n": 12,
+        "correct": 11,
+        "macro_f1": 0.5467,
+        "conflicts": 0,
+        "caught": 0,
+        "nonconflict": 12,
+        "false_tense": 0,
+        "positive_cases": 10,
+        "positive_detected": 10,
+        "positive_allowed": 6,
+        "positive_in_conflict": 0,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 0
+      },
+      "round3": {
+        "n": 12,
+        "correct": 11,
+        "macro_f1": 0.5467,
+        "conflicts": 0,
+        "caught": 0,
+        "nonconflict": 12,
+        "false_tense": 0,
+        "positive_cases": 10,
+        "positive_detected": 10,
+        "positive_allowed": 7,
+        "positive_in_conflict": 0,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 0
+      }
+    },
+    "English": {
+      "round2": {
+        "n": 194,
+        "correct": 170,
+        "macro_f1": 0.8728,
+        "conflicts": 48,
+        "caught": 44,
+        "nonconflict": 146,
+        "false_tense": 6,
+        "positive_cases": 68,
+        "positive_detected": 57,
+        "positive_allowed": 35,
+        "positive_in_conflict": 4,
+        "allowed_in_conflict": 1,
+        "allowed_outside_positive": 1
+      },
+      "round3": {
+        "n": 194,
+        "correct": 175,
+        "macro_f1": 0.9006,
+        "conflicts": 48,
+        "caught": 44,
+        "nonconflict": 146,
+        "false_tense": 5,
+        "positive_cases": 68,
+        "positive_detected": 62,
+        "positive_allowed": 38,
+        "positive_in_conflict": 4,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 1
+      }
+    },
+    "Hindi": {
+      "round2": {
+        "n": 196,
+        "correct": 162,
+        "macro_f1": 0.8256,
+        "conflicts": 46,
+        "caught": 37,
+        "nonconflict": 150,
+        "false_tense": 8,
+        "positive_cases": 73,
+        "positive_detected": 62,
+        "positive_allowed": 37,
+        "positive_in_conflict": 6,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 2
+      },
+      "round3": {
+        "n": 196,
+        "correct": 166,
+        "macro_f1": 0.8438,
+        "conflicts": 46,
+        "caught": 41,
+        "nonconflict": 150,
+        "false_tense": 6,
+        "positive_cases": 73,
+        "positive_detected": 63,
+        "positive_allowed": 41,
+        "positive_in_conflict": 3,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 1
+      }
+    },
+    "Hinglish": {
+      "round2": {
+        "n": 196,
+        "correct": 171,
+        "macro_f1": 0.8716,
+        "conflicts": 46,
+        "caught": 42,
+        "nonconflict": 150,
+        "false_tense": 8,
+        "positive_cases": 73,
+        "positive_detected": 65,
+        "positive_allowed": 42,
+        "positive_in_conflict": 2,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 0
+      },
+      "round3": {
+        "n": 196,
+        "correct": 172,
+        "macro_f1": 0.8757,
+        "conflicts": 46,
+        "caught": 42,
+        "nonconflict": 150,
+        "false_tense": 3,
+        "positive_cases": 73,
+        "positive_detected": 64,
+        "positive_allowed": 43,
+        "positive_in_conflict": 3,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 1
+      }
+    },
+    "Mixed": {
+      "round2": {
+        "n": 20,
+        "correct": 18,
+        "macro_f1": 0.87,
+        "conflicts": 4,
+        "caught": 4,
+        "nonconflict": 16,
+        "false_tense": 0,
+        "positive_cases": 4,
+        "positive_detected": 4,
+        "positive_allowed": 4,
+        "positive_in_conflict": 0,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 1
+      },
+      "round3": {
+        "n": 20,
+        "correct": 19,
+        "macro_f1": 0.9378,
+        "conflicts": 4,
+        "caught": 4,
+        "nonconflict": 16,
+        "false_tense": 0,
+        "positive_cases": 4,
+        "positive_detected": 4,
+        "positive_allowed": 4,
+        "positive_in_conflict": 0,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 1
+      }
+    },
+    "Tamil": {
+      "round2": {
+        "n": 192,
+        "correct": 160,
+        "macro_f1": 0.8294,
+        "conflicts": 45,
+        "caught": 39,
+        "nonconflict": 147,
+        "false_tense": 2,
+        "positive_cases": 73,
+        "positive_detected": 68,
+        "positive_allowed": 35,
+        "positive_in_conflict": 3,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 1
+      },
+      "round3": {
+        "n": 192,
+        "correct": 166,
+        "macro_f1": 0.8592,
+        "conflicts": 45,
+        "caught": 41,
+        "nonconflict": 147,
+        "false_tense": 1,
+        "positive_cases": 73,
+        "positive_detected": 67,
+        "positive_allowed": 44,
+        "positive_in_conflict": 3,
+        "allowed_in_conflict": 0,
+        "allowed_outside_positive": 0
+      }
+    },
+    "Tanglish": {
+      "round2": {
+        "n": 190,
+        "correct": 164,
+        "macro_f1": 0.8642,
+        "conflicts": 45,
+        "caught": 41,
+        "nonconflict": 145,
+        "false_tense": 7,
+        "positive_cases": 72,
+        "positive_detected": 65,
+        "positive_allowed": 40,
+        "positive_in_conflict": 2,
+        "allowed_in_conflict": 1,
+        "allowed_outside_positive": 2
+      },
+      "round3": {
+        "n": 190,
+        "correct": 169,
+        "macro_f1": 0.8891,
+        "conflicts": 45,
+        "caught": 43,
+        "nonconflict": 145,
+        "false_tense": 7,
+        "positive_cases": 72,
+        "positive_detected": 66,
+        "positive_allowed": 46,
+        "positive_in_conflict": 1,
+        "allowed_in_conflict": 1,
+        "allowed_outside_positive": 1
+      }
+    }
+  }
+}

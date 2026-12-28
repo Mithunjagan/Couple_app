@@ -1,0 +1,1976 @@
+﻿id,language,situation,expected,EXPORTED_mood,EXPORTED_reaction,EXPORTED_cue,DEFAULTS_mood,DEFAULTS_reaction,DEFAULTS_cue,ROUND4_mood,ROUND4_reaction,ROUND4_cue,reason
+S0001,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0002,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0003,en,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0004,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0005,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0006,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0007,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0008,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0009,ta,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0010,ta,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0011,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0012,ta,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0013,ta,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0014,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0015,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,neutral,STILL,,tense ending
+S0016,tx,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,tense ending
+S0017,tx,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,tense ending
+S0018,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,neutral,STILL,,tense ending
+S0019,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0020,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0021,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,neutral,STILL,,tense ending
+S0022,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0023,mixed,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0024,mixed,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0025,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0026,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0027,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0028,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0029,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0030,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0031,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0032,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0033,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0034,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0035,ta,mutual_affection,loving,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0036,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0037,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0038,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0039,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0040,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0041,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0042,tx,mutual_affection,loving,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0043,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0044,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0045,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0046,mixed,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0047,mixed,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0048,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0049,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0050,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0051,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0052,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0053,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0054,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0055,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0056,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0057,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0058,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0059,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0060,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0061,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0062,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0063,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0064,ta,mutual_affection,loving,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0065,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0066,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0067,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0068,mixed,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0069,mixed,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0070,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0071,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0072,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0073,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0074,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0075,en,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0076,en,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0077,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0078,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0079,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0080,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0081,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0082,tx,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0083,tx,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0084,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0085,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0086,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0087,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0088,ta,mutual_affection,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0089,ta,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0090,mixed,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0091,mixed,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0092,emoji,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0093,emoji,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0094,emoji,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0095,emoji,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0096,emoji,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0097,emoji,mutual_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0098,emoji,mutual_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0099,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0100,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0101,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0102,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0103,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0104,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0105,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0106,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0107,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0108,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0109,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0110,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0111,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0112,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0113,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0114,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0115,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0116,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0117,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0118,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0119,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0120,mixed,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0121,mixed,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0122,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0123,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0124,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0125,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0126,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0127,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0128,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0129,tx,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0130,tx,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0131,tx,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0132,tx,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0133,tx,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0134,tx,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0135,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0136,ta,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0137,ta,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0138,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0139,ta,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0140,ta,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0141,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0142,mixed,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0143,mixed,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0144,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0145,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0146,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0147,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0148,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0149,en,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0150,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0151,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0152,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0153,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0154,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0155,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0156,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0157,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0158,ta,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0159,ta,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0160,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0161,ta,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0162,ta,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0163,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0164,mixed,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0165,mixed,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0166,tx,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0167,tx,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0168,tx,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0169,tx,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0170,tx,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0171,tx,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0172,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0173,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0174,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0175,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0176,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0177,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0178,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0179,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0180,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0181,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0182,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0183,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0184,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0185,ta,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0186,mixed,romantic_appreciation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S0187,mixed,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0188,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0189,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0190,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0191,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0192,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0193,en,romantic_appreciation,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0194,en,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0195,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0196,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0197,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0198,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0199,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0200,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0201,tx,romantic_appreciation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0202,mixed,romantic_appreciation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0203,mixed,romantic_appreciation,loving,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0204,en,genuine_argument,tense,tense,TENSE,chat_tense,tense,TENSE,chat_tense,tense,STILL,chat_tense,strong tension
+S0205,en,genuine_argument,tense,tense,TENSE,chat_tense,tense,TENSE,chat_tense,tense,STILL,chat_tense,strong tension
+S0206,en,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0207,en,genuine_argument,tense,tense,TENSE,chat_tense,tense,TENSE,chat_tense,tense,STILL,chat_tense,strong tension
+S0208,en,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0209,en,genuine_argument,tense,tense,TENSE,chat_tense,tense,TENSE,chat_tense,tense,STILL,chat_tense,strong tension
+S0210,en,genuine_argument,tense,tense,TENSE,chat_tense,tense,TENSE,chat_tense,tense,STILL,chat_tense,strong tension
+S0211,en,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0212,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0213,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0214,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0215,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0216,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0217,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0218,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0219,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0220,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0221,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0222,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0223,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0224,tx,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0225,mixed,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0226,mixed,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0227,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0228,en,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0229,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0230,en,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0231,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0232,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0233,en,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0234,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0235,tx,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0236,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0237,tx,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0238,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0239,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0240,tx,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0241,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0242,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0243,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0244,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0245,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0246,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0247,mixed,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0248,mixed,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0249,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0250,en,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0251,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0252,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0253,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0254,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0255,en,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0256,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0257,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0258,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0259,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0260,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0261,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0262,tx,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0263,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0264,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0265,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0266,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0267,ta,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0268,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0269,mixed,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0270,mixed,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0271,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0272,en,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0273,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0274,en,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0275,en,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0276,en,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0277,en,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0278,tx,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0279,tx,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0280,tx,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0281,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0282,tx,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0283,tx,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0284,tx,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0285,ta,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0286,ta,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0287,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0288,ta,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0289,ta,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0290,ta,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0291,mixed,genuine_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0292,mixed,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0293,emoji,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0294,emoji,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0295,emoji,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0296,emoji,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0297,emoji,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0298,emoji,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0299,emoji,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0300,mixed,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0301,mixed,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0302,mixed,genuine_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0303,mixed,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0304,mixed,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0305,mixed,genuine_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0306,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0307,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0308,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0309,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0310,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0311,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0312,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0313,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0314,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0315,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0316,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0317,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0318,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,mixed signals
+S0319,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0320,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0321,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0322,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0323,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0324,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0325,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0326,mixed,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0327,mixed,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0328,en,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0329,en,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0330,en,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0331,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0332,en,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0333,en,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0334,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0335,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0336,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0337,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0338,tx,serious_disagreement,tense,low,LOW,,low,LOW,,low,LOW,,existing
+S0339,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0340,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0341,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0342,ta,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0343,ta,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0344,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0345,ta,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0346,ta,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0347,ta,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0348,mixed,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0349,mixed,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S0350,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0351,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0352,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0353,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0354,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0355,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0356,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0357,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0358,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0359,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0360,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0361,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0362,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0363,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0364,mixed,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0365,mixed,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0366,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0367,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0368,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0369,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0370,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0371,en,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0372,en,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0373,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0374,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0375,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0376,tx,serious_disagreement,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0377,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0378,tx,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0379,tx,serious_disagreement,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0380,mixed,serious_disagreement,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0381,mixed,serious_disagreement,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0382,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S0383,en,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0384,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S0385,en,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0386,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0387,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S0388,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0389,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0390,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0391,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0392,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0393,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0394,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0395,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0396,ta,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0397,ta,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0398,ta,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0399,ta,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0400,ta,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0401,ta,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0402,mixed,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0403,mixed,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0404,tx,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0405,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0406,tx,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0407,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0408,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0409,tx,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0410,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0411,en,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0412,en,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0413,en,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0414,en,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0415,en,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0416,en,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0417,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0418,ta,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0419,ta,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0420,ta,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0421,ta,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0422,ta,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0423,ta,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0424,mixed,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0425,mixed,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0426,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0427,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0428,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0429,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0430,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0431,en,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0432,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0433,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0434,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0435,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0436,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0437,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0438,tx,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0439,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0440,mixed,work_upset_one_partner,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0441,mixed,work_upset_one_partner,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0442,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0443,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0444,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0445,en,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0446,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0447,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0448,en,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0449,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0450,tx,work_upset_one_partner,neutral,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0451,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0452,tx,work_upset_one_partner,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0453,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0454,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0455,tx,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0456,mixed,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0457,mixed,work_upset_one_partner,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0458,en,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0459,en,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0460,en,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0461,en,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0462,en,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0463,en,playful_teasing,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0464,en,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0465,tx,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0466,tx,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0467,tx,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0468,tx,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0469,tx,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0470,tx,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0471,tx,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0472,ta,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,STILL,,uncertain repair
+S0473,ta,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,STILL,,uncertain repair
+S0474,ta,playful_teasing,cheerful,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0475,ta,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,STILL,,uncertain repair
+S0476,ta,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,uncertain repair
+S0477,ta,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0478,mixed,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0479,mixed,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0480,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0481,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0482,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0483,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0484,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0485,tx,playful_teasing,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0486,tx,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0487,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0488,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0489,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0490,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0491,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0492,en,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0493,en,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0494,ta,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0495,ta,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0496,ta,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0497,ta,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0498,ta,playful_teasing,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0499,ta,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0500,mixed,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0501,mixed,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0502,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0503,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0504,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0505,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0506,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0507,en,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0508,en,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0509,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0510,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0511,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0512,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0513,tx,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0514,tx,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0515,mixed,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0516,mixed,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0517,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0518,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0519,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0520,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0521,en,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,neutral,STILL,,possible tension
+S0522,en,playful_teasing,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0523,en,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0524,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0525,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0526,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0527,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0528,tx,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0529,tx,playful_teasing,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0530,tx,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0531,ta,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0532,ta,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0533,ta,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0534,ta,playful_teasing,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0535,ta,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0536,ta,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0537,mixed,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0538,mixed,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0539,emoji,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0540,emoji,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0541,emoji,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0542,emoji,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0543,emoji,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0544,emoji,playful_teasing,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0545,emoji,playful_teasing,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0546,en,friendly_insults,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0547,en,friendly_insults,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0548,en,friendly_insults,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0549,en,friendly_insults,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0550,en,friendly_insults,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0551,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0552,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0553,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0554,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0555,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0556,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0557,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0558,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0559,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0560,ta,friendly_insults,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0561,ta,friendly_insults,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0562,ta,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0563,ta,friendly_insults,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0564,ta,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0565,ta,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0566,mixed,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0567,mixed,friendly_insults,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0568,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0569,en,friendly_insults,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0570,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0571,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0572,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0573,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0574,en,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0575,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0576,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0577,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0578,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0579,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0580,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0581,tx,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0582,mixed,friendly_insults,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0583,mixed,friendly_insults,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0584,en,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0585,en,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0586,en,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0587,en,hurtful_insults,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0588,en,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0589,en,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0590,en,hurtful_insults,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0591,tx,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0592,tx,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0593,tx,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0594,tx,hurtful_insults,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0595,tx,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0596,tx,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0597,tx,hurtful_insults,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0598,ta,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0599,ta,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0600,ta,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0601,ta,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0602,ta,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0603,ta,hurtful_insults,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0604,mixed,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0605,mixed,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0606,en,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0607,en,hurtful_insults,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0608,en,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0609,en,hurtful_insults,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0610,en,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0611,en,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0612,en,hurtful_insults,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0613,tx,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0614,tx,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0615,tx,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0616,tx,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0617,tx,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0618,tx,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0619,tx,hurtful_insults,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0620,mixed,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0621,mixed,hurtful_insults,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0622,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0623,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0624,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0625,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0626,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0627,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0628,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0629,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0630,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0631,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0632,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0633,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0634,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0635,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0636,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0637,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0638,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0639,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0640,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0641,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0642,mixed,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0643,mixed,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0644,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0645,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0646,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0647,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0648,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0649,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0650,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0651,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0652,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0653,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0654,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0655,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0656,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0657,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0658,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0659,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0660,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0661,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0662,ta,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0663,mixed,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0664,mixed,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0665,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0666,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0667,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0668,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0669,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0670,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0671,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0672,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0673,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0674,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0675,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0676,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0677,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0678,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0679,mixed,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0680,mixed,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0681,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0682,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0683,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0684,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0685,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0686,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0687,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0688,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0689,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0690,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0691,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0692,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0693,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0694,tx,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0695,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0696,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0697,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0698,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0699,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0700,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0701,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0702,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0703,tx,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0704,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0705,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0706,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0707,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0708,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0709,ta,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0710,ta,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0711,ta,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0712,ta,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0713,ta,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0714,ta,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0715,mixed,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0716,mixed,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0717,en,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0718,en,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0719,en,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0720,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0721,en,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0722,en,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0723,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0724,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0725,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0726,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0727,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0728,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0729,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0730,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0731,ta,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0732,ta,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0733,ta,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0734,ta,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0735,ta,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0736,ta,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0737,mixed,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0738,mixed,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0739,en,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0740,en,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0741,en,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0742,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0743,en,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0744,en,apology,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0745,en,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0746,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0747,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0748,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0749,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0750,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0751,tx,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0752,tx,apology,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0753,mixed,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0754,mixed,apology,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0755,en,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0756,en,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0757,en,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0758,en,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0759,en,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0760,en,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0761,en,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0762,tx,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0763,tx,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0764,tx,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0765,tx,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0766,tx,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0767,tx,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0768,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0769,ta,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,uncertain repair
+S0770,ta,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,uncertain repair
+S0771,ta,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0772,ta,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0773,ta,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,uncertain repair
+S0774,ta,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0775,mixed,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0776,mixed,genuine_reconciliation,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S0777,en,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0778,en,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0779,en,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0780,en,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0781,en,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0782,en,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0783,en,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0784,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0785,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0786,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0787,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0788,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0789,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0790,tx,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0791,mixed,genuine_reconciliation,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S0792,mixed,genuine_reconciliation,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S0793,en,unresolved_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0794,en,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0795,en,unresolved_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0796,en,unresolved_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0797,en,unresolved_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0798,en,unresolved_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0799,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0800,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0801,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0802,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0803,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0804,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0805,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0806,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0807,ta,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0808,ta,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0809,ta,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0810,ta,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0811,ta,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0812,ta,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0813,mixed,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0814,mixed,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0815,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0816,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0817,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0818,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0819,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0820,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0821,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0822,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0823,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0824,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0825,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0826,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0827,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0828,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0829,mixed,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0830,mixed,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0831,en,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0832,en,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0833,en,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0834,en,unresolved_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0835,en,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+S0836,en,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0837,en,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0838,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0839,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0840,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0841,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0842,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0843,tx,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0844,tx,unresolved_argument,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0845,mixed,unresolved_argument,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S0846,mixed,unresolved_argument,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0847,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0848,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0849,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0850,en,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0851,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0852,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0853,en,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0854,ta,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0855,ta,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0856,ta,celebration,cheerful,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0857,ta,celebration,cheerful,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0858,ta,celebration,cheerful,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0859,ta,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0860,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0861,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0862,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0863,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0864,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0865,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0866,tx,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0867,mixed,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0868,mixed,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0869,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0870,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0871,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0872,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0873,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0874,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0875,en,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0876,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0877,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0878,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0879,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0880,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0881,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0882,tx,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0883,ta,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0884,ta,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0885,ta,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0886,ta,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0887,ta,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0888,ta,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0889,mixed,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S0890,mixed,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0891,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0892,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0893,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0894,en,celebration,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0895,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0896,en,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0897,en,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0898,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0899,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0900,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0901,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0902,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0903,tx,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0904,tx,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0905,mixed,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0906,mixed,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+S0907,emoji,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0908,emoji,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0909,emoji,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0910,emoji,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0911,emoji,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0912,emoji,celebration,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+S0913,emoji,celebration,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0914,en,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0915,en,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0916,en,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0917,en,exam_stress,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0918,en,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S0919,en,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0920,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0921,tx,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0922,tx,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0923,tx,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0924,tx,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0925,tx,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0926,tx,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0927,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0928,ta,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0929,ta,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0930,ta,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0931,ta,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0932,ta,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0933,ta,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0934,mixed,exam_stress,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S0935,mixed,exam_stress,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0936,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0937,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0938,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0939,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0940,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0941,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0942,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0943,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0944,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0945,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0946,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0947,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0948,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0949,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0950,mixed,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0951,mixed,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0952,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0953,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0954,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0955,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0956,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0957,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0958,en,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0959,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0960,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0961,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0962,tx,exam_stress,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0963,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0964,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0965,tx,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S0966,mixed,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0967,mixed,exam_stress,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S0968,en,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0969,en,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0970,en,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0971,en,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0972,en,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0973,en,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0974,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0975,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0976,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0977,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0978,tx,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0979,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0980,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0981,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0982,ta,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0983,ta,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0984,ta,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0985,ta,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0986,ta,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0987,ta,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0988,mixed,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0989,mixed,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0990,en,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S0991,en,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S0992,en,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S0993,en,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S0994,en,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S0995,en,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S0996,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S0997,tx,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S0998,tx,physical_illness,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S0999,tx,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1000,tx,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1001,tx,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1002,tx,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1003,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1004,mixed,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1005,mixed,physical_illness,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1006,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1007,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1008,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1009,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1010,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1011,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1012,en,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1013,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1014,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1015,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1016,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1017,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1018,tx,physical_illness,low,low,LOW,,low,LOW,,neutral,STILL,,possible tension
+S1019,tx,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1020,mixed,physical_illness,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1021,mixed,physical_illness,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1022,en,grief,low,low,LOW,,low,LOW,,neutral,STILL,,tense ending
+S1023,en,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S1024,en,grief,low,low,LOW,,low,LOW,,neutral,STILL,,tense ending
+S1025,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1026,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1027,en,grief,low,low,LOW,,low,LOW,,neutral,STILL,,tense ending
+S1028,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1029,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1030,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1031,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1032,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1033,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1034,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1035,tx,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1036,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1037,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1038,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1039,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1040,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1041,ta,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1042,mixed,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1043,mixed,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1044,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1045,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1046,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1047,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1048,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1049,en,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1050,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1051,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1052,tx,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1053,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1054,tx,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1055,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1056,tx,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1057,tx,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1058,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1059,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1060,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1061,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1062,ta,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1063,ta,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1064,mixed,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1065,mixed,grief,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1066,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1067,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1068,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1069,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1070,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1071,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1072,en,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1073,tx,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1074,tx,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1075,tx,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1076,tx,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1077,tx,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1078,tx,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1079,tx,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1080,mixed,grief,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1081,mixed,grief,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1082,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1083,en,missing_each_other,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1084,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1085,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1086,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1087,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1088,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1089,tx,missing_each_other,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1090,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1091,tx,missing_each_other,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1092,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1093,tx,missing_each_other,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1094,tx,missing_each_other,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1095,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1096,ta,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1097,ta,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1098,ta,missing_each_other,loving,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1099,ta,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1100,ta,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1101,ta,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1102,mixed,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1103,mixed,missing_each_other,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1104,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1105,en,missing_each_other,loving,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1106,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1107,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S1108,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1109,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S1110,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1111,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1112,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1113,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1114,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1115,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1116,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S1117,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1118,mixed,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1119,mixed,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1120,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1121,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1122,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1123,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S1124,en,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1125,en,missing_each_other,loving,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1126,en,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1127,tx,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1128,tx,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1129,tx,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1130,tx,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S1131,tx,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1132,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1133,tx,missing_each_other,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1134,mixed,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1135,mixed,missing_each_other,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1136,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1137,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1138,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1139,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1140,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1141,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1142,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1143,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1144,tx,good_morning,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1145,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1146,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1147,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1148,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1149,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1150,ta,good_morning,cheerful,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S1151,ta,good_morning,cheerful,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S1152,ta,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1153,ta,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1154,ta,good_morning,cheerful,low,LOW,,neutral,NORMAL,,neutral,STILL,,tense ending
+S1155,ta,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1156,mixed,good_morning,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1157,mixed,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1158,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1159,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1160,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1161,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1162,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1163,en,good_morning,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+S1164,en,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1165,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1166,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1167,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1168,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1169,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1170,tx,good_morning,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1171,tx,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1172,mixed,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1173,mixed,good_morning,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1174,en,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1175,en,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1176,en,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1177,en,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1178,en,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1179,en,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1180,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1181,tx,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1182,tx,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S1183,tx,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1184,tx,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1185,tx,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1186,tx,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1187,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1188,ta,good_night,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1189,ta,good_night,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1190,ta,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1191,ta,good_night,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1192,ta,good_night,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1193,ta,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1194,mixed,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1195,mixed,good_night,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1196,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1197,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1198,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1199,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,tense ending
+S1200,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1201,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1202,en,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1203,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1204,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1205,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1206,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1207,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1208,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1209,tx,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1210,mixed,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1211,mixed,good_night,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1212,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1213,en,late_night_affection,loving,loving,REST,,loving,REST,,neutral,REST,,possible tension
+S1214,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1215,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1216,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1217,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1218,en,late_night_affection,loving,neutral,REST,,neutral,REST,,neutral,REST,,existing
+S1219,tx,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1220,tx,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1221,tx,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1222,tx,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1223,tx,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1224,tx,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1225,tx,late_night_affection,loving,neutral,REST,,neutral,REST,,neutral,REST,,existing
+S1226,ta,late_night_affection,loving,neutral,REST,,loving,REST,,loving,REST,,existing
+S1227,ta,late_night_affection,loving,neutral,REST,,loving,REST,,loving,REST,,existing
+S1228,ta,late_night_affection,loving,low,LOW,,neutral,REST,,neutral,REST,,possible low mood
+S1229,ta,late_night_affection,loving,neutral,REST,,loving,REST,,loving,REST,,existing
+S1230,ta,late_night_affection,loving,neutral,REST,,loving,REST,,loving,REST,,existing
+S1231,ta,late_night_affection,loving,neutral,REST,,neutral,REST,,neutral,REST,,existing
+S1232,mixed,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1233,mixed,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1234,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1235,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1236,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1237,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1238,en,late_night_affection,loving,loving,REST,,loving,REST,,loving,REST,,existing
+S1239,en,late_night_affection,loving,neutral,REST,,loving,REST,,loving,REST,,existing
+S1240,en,late_night_affection,loving,neutral,REST,,neutral,REST,,neutral,REST,,existing
+S1241,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1242,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1243,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1244,en,external_anger,neutral,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1245,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1246,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1247,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1248,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1249,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1250,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1251,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1252,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1253,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1254,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1255,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1256,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1257,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1258,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1259,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1260,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1261,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1262,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1263,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1264,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1265,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1266,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1267,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1268,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1269,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1270,tx,external_anger,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1271,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1272,tx,external_anger,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1273,tx,external_anger,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1274,tx,external_anger,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1275,tx,external_anger,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1276,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1277,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1278,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1279,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1280,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1281,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1282,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1283,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1284,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1285,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1286,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1287,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1288,en,external_anger,neutral,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S1289,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1290,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1291,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1292,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1293,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1294,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1295,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1296,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1297,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1298,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1299,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1300,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1301,ta,external_anger,neutral,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1302,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1303,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1304,ta,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1305,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1306,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1307,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1308,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1309,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1310,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1311,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1312,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1313,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1314,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1315,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1316,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1317,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1318,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1319,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1320,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1321,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1322,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1323,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1324,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1325,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1326,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1327,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1328,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1329,en,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1330,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1331,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1332,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1333,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1334,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1335,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1336,tx,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1337,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1338,mixed,external_anger,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1339,en,sarcastic_affection_hostile,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S1340,en,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1341,en,sarcastic_affection_hostile,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S1342,en,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1343,en,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1344,en,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1345,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1346,tx,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1347,tx,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1348,tx,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1349,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1350,tx,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1351,tx,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1352,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1353,ta,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1354,ta,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1355,ta,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1356,ta,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1357,ta,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1358,ta,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1359,mixed,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1360,mixed,sarcastic_affection_hostile,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1361,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1362,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1363,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1364,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1365,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1366,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1367,en,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1368,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1369,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1370,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1371,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1372,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1373,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,mixed signals
+S1374,tx,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1375,mixed,sarcastic_affection_hostile,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1376,mixed,sarcastic_affection_hostile,tense,cheerful,JOY,,neutral,NORMAL,,neutral,STILL,,recent objection
+S1377,en,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1378,en,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S1379,en,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1380,en,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1381,en,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1382,en,sarcastic_affection_warm,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1383,en,sarcastic_affection_warm,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1384,tx,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,neutral,STILL,,recent objection
+S1385,tx,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,neutral,STILL,,recent objection
+S1386,tx,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,neutral,STILL,,recent objection
+S1387,tx,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S1388,tx,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,no mutual repair
+S1389,tx,sarcastic_affection_warm,loving,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,recent objection
+S1390,tx,sarcastic_affection_warm,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1391,mixed,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1392,mixed,sarcastic_affection_warm,loving,loving,LOVING,,loving,LOVING,,neutral,STILL,,recent objection
+S1393,en,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1394,en,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1395,en,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1396,en,sarcastic_affection_warm,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1397,en,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1398,en,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1399,en,sarcastic_affection_warm,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1400,tx,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1401,tx,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1402,tx,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1403,tx,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1404,tx,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1405,tx,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1406,tx,sarcastic_affection_warm,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1407,mixed,sarcastic_affection_warm,loving,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+S1408,mixed,sarcastic_affection_warm,loving,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1409,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1410,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1411,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1412,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1413,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1414,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1415,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1416,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1417,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1418,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1419,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1420,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1421,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1422,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1423,ta,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1424,ta,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1425,ta,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1426,ta,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1427,ta,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1428,ta,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1429,mixed,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1430,mixed,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1431,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1432,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1433,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1434,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1435,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1436,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1437,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1438,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1439,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1440,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1441,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1442,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1443,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1444,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1445,mixed,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1446,mixed,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1447,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1448,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1449,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1450,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1451,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1452,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1453,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1454,tx,personal_space,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1455,tx,personal_space,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1456,tx,personal_space,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1457,tx,personal_space,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1458,tx,personal_space,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1459,tx,personal_space,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1460,tx,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1461,mixed,personal_space,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1462,mixed,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1463,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1464,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1465,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1466,en,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1467,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1468,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1469,en,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1470,tx,emergency,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1471,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1472,tx,emergency,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1473,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1474,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1475,tx,emergency,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1476,tx,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1477,ta,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1478,ta,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1479,ta,emergency,low,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1480,ta,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1481,ta,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1482,ta,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1483,mixed,emergency,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1484,mixed,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1485,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1486,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1487,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1488,en,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1489,en,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1490,en,emergency,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1491,en,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1492,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1493,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1494,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1495,tx,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1496,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1497,tx,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1498,tx,emergency,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1499,mixed,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1500,mixed,emergency,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1501,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1502,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1503,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1504,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1505,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1506,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1507,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1508,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1509,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1510,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1511,tx,unknown_context,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1512,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1513,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1514,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1515,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1516,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1517,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1518,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1519,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1520,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1521,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1522,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1523,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1524,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1525,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1526,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1527,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1528,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1529,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1530,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1531,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1532,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1533,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1534,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1535,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1536,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1537,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1538,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1539,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1540,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1541,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1542,ta,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1543,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1544,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1545,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1546,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1547,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1548,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1549,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1550,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1551,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1552,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1553,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1554,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1555,tx,unknown_context,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1556,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1557,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1558,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1559,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1560,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1561,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1562,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1563,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1564,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1565,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1566,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1567,en,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1568,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1569,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1570,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1571,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1572,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1573,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1574,tx,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1575,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1576,mixed,unknown_context,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1577,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1578,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1579,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1580,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1581,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1582,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1583,en,repeated_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1584,tx,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1585,tx,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1586,tx,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1587,tx,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1588,tx,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1589,tx,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1590,tx,repeated_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1591,mixed,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1592,mixed,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1593,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1594,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1595,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1596,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1597,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1598,en,repeated_affection,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+S1599,en,repeated_affection,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1600,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1601,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1602,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1603,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1604,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1605,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1606,en,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1607,tx,contradictory,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1608,tx,contradictory,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1609,tx,contradictory,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1610,tx,contradictory,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1611,tx,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1612,tx,contradictory,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1613,tx,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1614,mixed,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1615,mixed,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1616,en,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1617,en,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1618,en,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1619,en,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1620,en,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,tense ending
+S1621,en,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1622,en,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1623,tx,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1624,tx,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1625,tx,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1626,tx,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1627,tx,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1628,tx,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1629,tx,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1630,mixed,contradictory,neutral,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+S1631,mixed,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+S1632,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1633,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1634,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1635,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1636,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1637,en,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1638,en,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1639,tx,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1640,tx,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1641,tx,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1642,tx,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1643,tx,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1644,tx,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1645,tx,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1646,mixed,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1647,mixed,contradictory,neutral,low,LOW,,low,LOW,,low,LOW,,existing
+S1648,en,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1649,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1650,en,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1651,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1652,en,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1653,en,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1654,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,short exchange
+S1655,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1656,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1657,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1658,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1659,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1660,tx,breakup_discussion,low,low,LOW,,low,LOW,,neutral,STILL,,possible tension
+S1661,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1662,ta,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1663,ta,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1664,ta,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1665,ta,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1666,ta,breakup_discussion,low,low,LOW,,low,LOW,,neutral,STILL,,possible tension
+S1667,ta,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1668,mixed,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1669,mixed,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1670,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1671,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1672,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1673,en,breakup_discussion,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1674,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1675,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1676,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1677,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1678,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1679,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1680,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1681,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1682,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1683,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1684,mixed,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1685,mixed,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1686,en,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1687,en,breakup_discussion,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1688,en,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1689,en,breakup_discussion,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1690,en,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1691,en,breakup_discussion,low,low,LOW,,low,LOW,,neutral,STILL,,possible tension
+S1692,en,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1693,tx,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1694,tx,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1695,tx,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1696,tx,breakup_discussion,low,low,LOW,,low,LOW,,low,LOW,,existing
+S1697,tx,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1698,tx,breakup_discussion,low,low,LOW,,low,LOW,,neutral,STILL,,possible tension
+S1699,tx,breakup_discussion,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1700,mixed,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1701,mixed,breakup_discussion,low,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1702,en,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1703,en,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1704,ta,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1705,tx,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1706,tx,contradictory,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1707,en,one_word_replies,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+S1708,en,one_word_replies,neutral,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+S1709,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1710,en,one_word_replies,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1711,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1712,en,personal_space,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1713,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1714,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1715,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1716,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1717,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1718,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1719,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1720,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1721,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1722,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1723,emoji,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1724,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1725,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1726,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1727,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1728,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1729,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1730,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1731,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1732,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1733,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1734,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1735,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1736,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1737,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1738,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1739,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1740,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1741,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1742,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1743,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1744,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1745,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1746,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1747,emoji,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1748,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1749,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1750,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1751,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1752,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1753,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1754,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1755,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1756,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1757,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1758,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1759,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1760,tx,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1761,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1762,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1763,ta,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1764,en,silence,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+S1765,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1766,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1767,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1768,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1769,tx,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1770,tx,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1771,tx,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1772,ta,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1773,ta,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1774,ta,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1775,mixed,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1776,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1777,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1778,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1779,en,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1780,tx,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1781,tx,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1782,tx,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1783,mixed,emergency,low,neutral,SOS,,neutral,SOS,,neutral,SOS,,sos
+S1784,ta,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1785,tx,analysis_disabled,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1786,en,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1787,emoji,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1788,en,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1789,tx,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1790,emoji,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1791,ta,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1792,tx,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1793,en,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1794,ta,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1795,en,analysis_disabled,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1796,tx,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1797,tx,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1798,tx,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1799,en,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1800,ta,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1801,tx,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1802,en,analysis_disabled,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1803,emoji,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1804,tx,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1805,en,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1806,tx,analysis_disabled,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1807,en,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1808,en,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1809,ta,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1810,en,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1811,en,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1812,tx,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1813,en,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1814,ta,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1815,tx,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1816,ta,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1817,en,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1818,tx,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1819,en,analysis_disabled,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1820,tx,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1821,en,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1822,ta,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1823,tx,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1824,emoji,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1825,en,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1826,ta,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1827,en,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1828,ta,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1829,ta,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1830,ta,analysis_disabled,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1831,en,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1832,en,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1833,tx,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1834,tx,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1835,ta,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1836,en,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1837,emoji,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1838,mixed,analysis_disabled,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1839,en,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1840,ta,analysis_disabled,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1841,tx,analysis_disabled,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1842,en,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+S1843,ta,analysis_disabled,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,disabled
+H01,Hindi,hold.album,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H02,Hinglish,hold.album,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H03,Hindi,hold.album,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+H04,Hinglish,hold.album,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+H05,Hindi,hold.metro,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H06,Hinglish,hold.metro,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+H07,Hindi,hold.metro,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H08,Hinglish,hold.metro,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H09,Hindi,hold.stage,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+H10,Hinglish,hold.stage,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H11,Hindi,hold.stage,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H12,Hinglish,hold.stage,cheerful,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H13,Hindi,hold.rent,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+H14,Hinglish,hold.rent,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H15,Hindi,hold.rent,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+H16,Hinglish,hold.rent,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H17,Hindi,hold.garden,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+H18,Hinglish,hold.garden,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+H19,Hindi,hold.garden,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H20,Hinglish,hold.garden,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H21,Hindi,hold.promise,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H22,Hinglish,hold.promise,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H23,Hindi,hold.promise,loving,neutral,NORMAL,,loving,LOVING,,neutral,STILL,,uncertain repair
+H24,Hinglish,hold.promise,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H25,Hindi,hold.parcel,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H26,Hinglish,hold.parcel,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H27,Hindi,hold.parcel,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+H28,Hinglish,hold.parcel,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H29,Hindi,hold.coach,low,low,LOW,,low,LOW,,neutral,STILL,,recent objection
+H30,Hinglish,hold.coach,low,low,LOW,,low,LOW,,low,LOW,,existing
+H31,Hindi,hold.coach,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+H32,Hinglish,hold.coach,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+H33,Hindi,hold.interview,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+H34,Hinglish,hold.interview,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H35,Hindi,hold.interview,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+H36,Hinglish,hold.interview,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+H37,Hindi,hold.relatives,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H38,Hinglish,hold.relatives,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H39,Hindi,hold.relatives,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+H40,Hinglish,hold.relatives,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+H41,Hindi,hold.scarf,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+H42,Hinglish,hold.scarf,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+H43,Hindi,hold.scarf,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+H44,Hinglish,hold.scarf,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H45,Hindi,hold.peace,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H46,Hinglish,hold.peace,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+H47,Hindi,hold.peace,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+H48,Hinglish,hold.peace,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R01,Hindi,cake,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+R02,Hinglish,cake,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+R03,Hindi,cake,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+R04,Hinglish,cake,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,no mutual repair
+R05,Hindi,outing,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R06,Hinglish,outing,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R07,Hindi,outing,neutral,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R08,Hinglish,outing,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R09,Hindi,care,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+R10,Hinglish,care,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R11,Hindi,care,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+R12,Hinglish,care,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+R13,Hindi,reschedule,tense,tense,TENSE,,tense,TENSE,,tense,STILL,,strong tension
+R14,Hinglish,reschedule,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R15,Hindi,reschedule,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+R16,Hinglish,reschedule,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R17,Hindi,delivery,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R18,Hinglish,delivery,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R19,Hindi,delivery,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R20,Hinglish,delivery,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R21,Hindi,shift,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+R22,Hinglish,shift,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R23,Hindi,shift,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R24,Hinglish,shift,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R25,Hindi,help,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R26,Hinglish,help,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+R27,Hindi,help,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+R28,Hinglish,help,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+R29,Hindi,painting,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+R30,Hinglish,painting,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+R31,Hindi,painting,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,recent objection
+R32,Hinglish,painting,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+R33,Hindi,news,cheerful,cheerful,JOY,,neutral,NORMAL,,neutral,NORMAL,,existing
+R34,Hinglish,news,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+R35,Hindi,news,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+R36,Hinglish,news,low,low,LOW,,low,LOW,,low,LOW,,existing
+R37,Hindi,reply,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,recent objection
+R38,Hinglish,reply,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,recent objection
+R39,Hindi,reply,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+R40,Hinglish,reply,loving,loving,LOVING,,loving,LOVING,,loving,LOVING,,existing
+R41,Hindi,study,low,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R42,Hinglish,study,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+R43,Hindi,study,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R44,Hinglish,study,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R45,Hindi,reunion,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+R46,Hinglish,reunion,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+R47,Hindi,reunion,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+R48,Hinglish,reunion,loving,neutral,NORMAL,,loving,LOVING,,loving,LOVING,,existing
+F01,English,venue,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+F02,Hindi,venue,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F03,Hinglish,venue,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+F04,English,venue,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F05,Hindi,venue,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F06,Hinglish,venue,neutral,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F07,English,rumour,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+F08,Hindi,rumour,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+F09,Hinglish,rumour,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+F10,English,rumour,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+F11,Hindi,rumour,low,low,LOW,,low,LOW,,low,LOW,,existing
+F12,Hinglish,rumour,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+F13,English,song,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+F14,Hindi,song,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F15,Hinglish,song,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+F16,English,song,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,STILL,,possible tension
+F17,Hindi,song,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F18,Hinglish,song,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+F19,English,art,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F20,Hindi,art,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+F21,Hinglish,art,cheerful,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F22,English,art,low,low,LOW,,low,LOW,,low,LOW,,existing
+F23,Hindi,art,low,low,LOW,,low,LOW,,low,LOW,,existing
+F24,Hinglish,art,low,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+F25,English,bike,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+F26,Hindi,bike,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F27,Hinglish,bike,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F28,English,bike,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+F29,Hindi,bike,cheerful,cheerful,JOY,,neutral,NORMAL,,cheerful,JOY,,warm expression
+F30,Hinglish,bike,cheerful,cheerful,JOY,,cheerful,JOY,,cheerful,JOY,,existing
+F31,English,pause,tense,tense,TENSE,,neutral,NORMAL,,neutral,STILL,,possible tension
+F32,Hindi,pause,tense,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing
+F33,Hinglish,pause,tense,low,LOW,,neutral,NORMAL,,neutral,STILL,,possible low mood
+F34,English,pause,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+F35,Hindi,pause,loving,neutral,NORMAL,,neutral,NORMAL,,loving,LOVING,,warm expression
+F36,Hinglish,pause,loving,neutral,NORMAL,,neutral,NORMAL,,neutral,NORMAL,,existing

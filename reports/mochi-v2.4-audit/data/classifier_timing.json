@@ -1,0 +1,13 @@
+{
+ "retained_heap_mb_approx": 2.730512,
+ "note": "PC JVM, not a phone",
+ "predict_ms_per_window": 0.07667395,
+ "windows": 500,
+ "load_ms": [
+  304.8741,
+  150.8066,
+  101.8824,
+  101.4095,
+  124.6519
+ ]
+}

@@ -1,0 +1,1001 @@
+﻿family,fold,language,text,mood,status
+seed.errand,0,English,a: Can you bring bread? b: Yes after class,neutral,prior
+seed.errand,0,Tamil,a: பிரட் வாங்கி வரியா? b: வகுப்பு முடிஞ்சதும் வாங்கறேன்,neutral,prior
+seed.errand,0,Tanglish,a: bread vaangitu variya? b: class mudinju varen,neutral,prior
+seed.shared_stress,3,English,a: I'm angry at the referee b: That decision annoyed me too,neutral,prior
+seed.shared_stress,3,Tamil,a: நடுவர் மேல கோபமா இருக்கு b: எனக்கும் அந்த முடிவு பிடிக்கல,neutral,prior
+seed.shared_stress,3,Tanglish,a: referee mela kovam b: enakkum antha decision pidikala,neutral,prior
+seed.space,0,English,"a: Can I have some quiet time? b: Of course, take your time",neutral,prior
+seed.space,0,Tamil,a: கொஞ்சம் தனியா இருக்கலாமா? b: சரி நேரம் எடுத்துக்கோ,neutral,prior
+seed.space,0,Tanglish,a: konjam thaniya irukava? b: seri take your time,neutral,prior
+seed.schedule,1,English,a: Call at six? b: Okay see you then,neutral,prior
+seed.schedule,1,Tamil,a: ஆறு மணிக்கு பேசலாமா? b: சரி அப்ப பேசலாம்,neutral,prior
+seed.schedule,1,Tanglish,a: aaru maniku call panlama? b: seri appo pesalam,neutral,prior
+seed.gratitude,1,English,a: I love how you remember small things b: I love you too 💕,loving,prior
+seed.gratitude,1,Tamil,a: உன் அன்பு எனக்கு ரொம்ப பிடிக்கும் b: எனக்கும் செல்லமே 💕,loving,prior
+seed.gratitude,1,Tanglish,a: un anbu romba pidikum b: enakkum chellame 💕,loving,prior
+seed.hug,0,English,a: A big hug for you ❤️ b: Sending two hugs back,loving,prior
+seed.hug,0,Tamil,a: உனக்கு ஒரு பெரிய அணைப்பு ❤️ b: உனக்கு இரண்டு,loving,prior
+seed.hug,0,Tanglish,a: unakku oru periya hug ❤️ b: unakku rendu hugs,loving,prior
+seed.missing,3,English,a: Missing you so much b: Miss you too 🥰,loving,prior
+seed.missing,3,Tamil,a: உன்னை ரொம்ப தேடுறேன் b: நானும் தான் செல்லம் 🥰,loving,prior
+seed.missing,3,Tanglish,a: unna miss panren b: naanum thaan chellam 🥰,loving,prior
+seed.kindness,2,English,a: You made my day ❤️ b: Love you always,loving,prior
+seed.kindness,2,Tamil,a: என் நாள் அழகாச்சு ❤️ b: எப்பவும் உன் மேல அன்பு,loving,prior
+seed.kindness,2,Tanglish,a: nee en day ah azhagakitta ❤️ b: love you eppovum,loving,prior
+seed.news,0,English,a: I passed 🎉 b: Yay so happy for you,cheerful,prior
+seed.news,0,Tamil,a: பாஸ் ஆயிட்டேன் 🎉 b: ரொம்ப சந்தோஷம்,cheerful,prior
+seed.news,0,Tanglish,a: pass aagiten 🎉 b: semma happy,cheerful,prior
+seed.joke,3,English,a: My cat joined class 😂 b: Haha did she take notes 😂,cheerful,prior
+seed.joke,3,Tamil,a: பூனை பாடம் படிக்குது 😂 b: நோட்ஸ் எடுத்துச்சா 😂,cheerful,prior
+seed.joke,3,Tanglish,a: poonai class la iruku 😂 b: haha notes eduthucha 😂,cheerful,prior
+seed.outing,2,English,a: Trip confirmed! b: Awesome let's celebrate 🎉,cheerful,prior
+seed.outing,2,Tamil,a: பயணம் உறுதி b: சூப்பர் கொண்டாடலாம் 🎉,cheerful,prior
+seed.outing,2,Tanglish,a: trip confirm b: super celebrate panlam 🎉,cheerful,prior
+seed.surprise,2,English,a: We got the tickets! b: Yay amazing!,cheerful,prior
+seed.surprise,2,Tamil,a: டிக்கெட் கிடைச்சாச்சு b: சூப்பர் சந்தோஷம்,cheerful,prior
+seed.surprise,2,Tanglish,a: ticket kedachachu b: yay semma,cheerful,prior
+seed.farewell,3,English,a: Feeling sad my friend moved away b: That sounds lonely,low,prior
+seed.farewell,3,Tamil,a: தோழி போனது சோகமா இருக்கு b: தனிமையா இருக்கும்,low,prior
+seed.farewell,3,Tanglish,a: friend poita sogama iruku b: lonely ah irukum,low,prior
+seed.pet,0,English,"a: I miss my dog, I've been crying b: Want me to listen?",low,prior
+seed.pet,0,Tamil,a: நாய்க்குட்டியை நினைச்சு அழுகை வருது b: சொல்லு நான் கேக்கறேன்,low,prior
+seed.pet,0,Tanglish,a: puppy nyabagam vandhu azhuga varudhu b: sollu kekuren,low,prior
+seed.rough_day,2,English,a: Feeling low and sad today b: I'm listening,low,prior
+seed.rough_day,2,Tamil,a: இன்று மனசு கஷ்டமா இருக்கு b: நான் கேக்குறேன்,low,prior
+seed.rough_day,2,Tanglish,a: inniku manasu kashtama iruku b: naan kekuren,low,prior
+seed.homesick,1,English,a: Feeling lonely away from home 😢 b: Want to talk?,low,prior
+seed.homesick,1,Tamil,a: வீடு நினைச்சு அழுகை வருது 😢 b: பேசலாமா,low,prior
+seed.homesick,1,Tanglish,a: veeta nenachu azhuga varuthu 😢 b: pesalama,low,prior
+seed.promise,3,English,a: I'm angry you broke your promise b: I'm angry you keep blaming me,tense,prior
+seed.promise,3,Tamil,a: நீ சொன்னதை செய்யல கோபமா இருக்கு b: நீ குறை சொல்றது பிடிக்கல,tense,prior
+seed.promise,3,Tanglish,a: nee sonnadha pannala kovama iruku b: nee blame panradhu pidikala,tense,prior
+seed.dismissal,0,English,a: You dismiss everything I say b: You never listen to me either,tense,prior
+seed.dismissal,0,Tamil,a: நான் சொல்றதை நீ மதிக்கல b: நீயும் நான் பேசுறதை கேக்கல,tense,prior
+seed.dismissal,0,Tanglish,a: naan solradha nee madhikala b: neeyum naan pesuratha kekala,tense,prior
+seed.mocking,1,English,a: Stop laughing at me b: Stop shouting at me then,tense,prior
+seed.mocking,1,Tamil,a: என்னை கேலி பண்ணாதே b: நீ என்னை கத்தாதே,tense,prior
+seed.mocking,1,Tanglish,a: enna kindal pannadha b: nee enna kathadha,tense,prior
+seed.name_calling,1,English,a: I'm upset you called me names b: I'm annoyed you insulted me too,tense,prior
+seed.name_calling,1,Tamil,a: நீ என்னை திட்டினது வருத்தம் b: நீயும் என்னை திட்டின,tense,prior
+seed.name_calling,1,Tanglish,a: nee enna thittinathu varutham b: neeyum enna thittina,tense,prior
+extra.rain,0,English,a: I hate this rain b: Me too b: Are you dry? a: Just got inside,neutral,prior
+extra.rain,0,Tamil,a: இந்த மழை பிடிக்கல b: எனக்கும் தான் b: நனையலையா a: இப்ப தான் உள்ள வந்தேன்,neutral,prior
+extra.rain,0,Tanglish,a: intha rain pidikala b: enakkum thaan b: nenanjutiya a: ippo thaan ulla vandhen,neutral,prior
+extra.traffic,1,English,a: So irritated with traffic b: That road makes me angry too a: We could take the train b: Good idea,neutral,prior
+extra.traffic,1,Tamil,a: டிராஃபிக் எரிச்சலா இருக்கு b: எனக்கும் அந்த ரோடு பிடிக்கல a: ரயில்ல போகலாமா b: சரி,neutral,prior
+extra.traffic,1,Tanglish,a: traffic romba erichala iruku b: enakkum andha road mela kovam a: train la polama b: seri,neutral,prior
+extra.clarify,0,English,a: My tone was short a: I was rushing b: Okay b: I didn't take it personally,neutral,prior
+extra.clarify,0,Tamil,a: கொஞ்சம் வேகமா பேசிட்டேன் a: அவசரமா இருந்தேன் b: சரி b: நான் தப்பா நினைக்கல,neutral,prior
+extra.clarify,0,Tanglish,a: konjam vegama pesiten a: avasarama irunthen b: okay b: naan thappa nenaikala,neutral,prior
+extra.negation,0,English,"a: You sound annoyed b: Not annoyed, just sleepy a: Okay get some rest",neutral,prior
+extra.negation,0,Tamil,a: எரிச்சலா இருக்கா b: எரிச்சல் இல்ல தூக்கம் தான் a: சரி தூங்கு,neutral,prior
+extra.negation,0,Tanglish,a: erichala iruka b: erichal illa thookam thaan a: seri thoongu,neutral,prior
+extra.late,2,English,a: Train delayed a: I'll be late b: No problem,neutral,prior
+extra.late,2,Tamil,a: ரயில் தாமதம் a: தாமதமா வருவேன் b: பரவாயில்லை,neutral,prior
+extra.late,2,Tanglish,a: train late a: late ah varuven b: paravala,neutral,prior
+extra.work,3,English,a: That meeting made me so angry b: I'm irritated with work too a: I hate deadlines b: Let's eat first,neutral,prior
+extra.work,3,Tamil,a: அந்த மீட்டிங் மேல கோபம் b: வேலை எனக்கும் எரிச்சலா இருக்கு a: இந்த கெடு பிடிக்கல b: முதல்ல சாப்பிடலாம்,neutral,prior
+extra.work,3,Tanglish,a: meeting mela kovam b: work enakkum erichal a: indha deadline pidikala b: mudhala sapdalam,neutral,prior
+extra.uncertain,2,English,a: You around? b: Hmm b: What's up? a: Nothing much,neutral,prior
+extra.uncertain,2,Tamil,a: இருக்கியா b: ம்ம்ம் b: என்ன விஷயம் a: ஒண்ணுமில்ல,neutral,prior
+extra.uncertain,2,Tanglish,a: irukiya b: hmm b: enna matter a: onnum illa,neutral,prior
+extra.pause,2,English,a: I'm sorry for earlier b: I need time a: Okay I'll wait b: Thanks,neutral,prior
+extra.pause,2,Tamil,a: முன்னாடி நடந்ததுக்கு மன்னிச்சிடு b: எனக்கு நேரம் வேணும் a: சரி காத்திருக்கேன் b: நன்றி,neutral,prior
+extra.pause,2,Tanglish,a: munnadi nadanthathuku sorry b: enaku time venum a: seri wait panren b: thanks,neutral,prior
+extra.logistics,2,English,a: Can you send the address? b: Sure ❤️ b: Check the pin,neutral,prior
+extra.logistics,2,Tamil,a: முகவரி அனுப்ப முடியுமா b: சரி ❤️ b: இடம் பாரு,neutral,prior
+extra.logistics,2,Tanglish,a: address anuppuviya b: sure ❤️ b: pin paaru,neutral,prior
+extra.game,3,English,a: I'm mad at this level b: I hate the timer a: That last boss is annoying b: Try the shield,neutral,prior
+extra.game,3,Tamil,a: இந்த லெவல் கோபம் வருது b: டைமர் பிடிக்கல a: கடைசி எதிரி எரிச்சலா இருக்கு b: கவசம் எடு,neutral,prior
+extra.game,3,Tanglish,a: level romba kadupu b: timer pidikala a: last boss semma erichal b: shield use pannu,neutral,prior
+extra.notnow,1,English,"a: Can we chat? b: Not right now please a: Okay, I'll give you space",neutral,prior
+extra.notnow,1,Tamil,a: இப்ப பேசலாமா b: இப்ப வேண்டாம் a: சரி அப்புறம் பேசலாம்,neutral,prior
+extra.notnow,1,Tanglish,a: ippo pesalama b: ippo venam please a: seri apram pesalam,neutral,prior
+extra.topic,2,English,a: Which shirt? b: The blue one a: Really? b: Yes,neutral,prior
+extra.topic,2,Tamil,a: எந்த சட்டை b: நீல சட்டை a: நிஜமா b: ஆமா,neutral,prior
+extra.topic,2,Tanglish,a: endha shirt b: blue one a: nejama b: ama,neutral,prior
+extra.care,0,English,a: You remembered my tea b: Of course b: Just how you like it a: I feel so loved,loving,prior
+extra.care,0,Tamil,a: என் டீ நினைவில் வச்சிருக்க b: ஆமா b: உனக்கு பிடிச்ச மாதிரி a: எவ்வளவு அன்பு,loving,prior
+extra.care,0,Tanglish,a: en tea nyabagam vachiruka b: ama b: unakku pidicha maari a: evlo anbu,loving,prior
+extra.comfort,0,English,a: Your voice calms me b: I love talking with you a: Me too my love,loving,prior
+extra.comfort,0,Tamil,a: உன் குரல் நிம்மதி தருது b: உன்கூட பேச ரொம்ப பிடிக்கும் a: எனக்கும் அன்பே,loving,prior
+extra.comfort,0,Tanglish,a: un voice nimmadhi tharudhu b: unkooda pesa romba pidikkum a: enakkum anbe,loving,prior
+extra.thanks,1,English,a: You always make time for me a: Thank you for listening b: I care about you,loving,prior
+extra.thanks,1,Tamil,a: எனக்காக நேரம் ஒதுக்குற a: கேட்டதுக்கு நன்றி b: உன் மேல அக்கறை இருக்கு,loving,prior
+extra.thanks,1,Tanglish,a: enakkaga time othukkura a: listen pannadhuku thanks b: un mela akkarai iruku,loving,prior
+extra.affection,1,English,a: Love you more b: Impossible a: I love you endlessly b: Okay we both win,loving,prior
+extra.affection,1,Tamil,a: நான் உன்னை அதிகமா நேசிக்கிறேன் b: வாய்ப்பே இல்ல a: என் அன்புக்கு எல்லை இல்ல b: இரண்டு பேரும் ஜெயிச்சோம்,loving,prior
+extra.affection,1,Tanglish,a: love you more b: no chance da a: en anbu ku limit illa b: seri rendu perum win,loving,prior
+extra.repair,0,English,"a: I'm sorry I interrupted b: Thanks, I appreciate that a: Are we okay? b: Yes we are, love you",loving,prior
+extra.repair,0,Tamil,a: குறுக்க பேசினதுக்கு மன்னிச்சிடு b: சொன்னதுக்கு நன்றி a: நமக்குள்ள சரியா b: ஆமா அன்பே,loving,prior
+extra.repair,0,Tanglish,a: interrupt pannadhuku sorry b: thanks purinjathuku a: namakkulla ok va b: ama love you,loving,prior
+extra.longing,3,English,a: Wish you were here b: I miss you so much a: Counting days till I see you,loving,prior
+extra.longing,3,Tamil,a: நீ இங்க இருந்தா நல்லா இருக்கும் b: உன்னை ரொம்ப தேடுறேன் a: உன்னை பார்க்க நாள் எண்ணுறேன்,loving,prior
+extra.longing,3,Tanglish,a: nee inga irundha nalla irukum b: romba miss panren a: unna paaka days count panren,loving,prior
+extra.praise,3,English,a: You're so thoughtful a: I adore that about you b: That means a lot b: I'm glad we're together,loving,prior
+extra.praise,3,Tamil,a: எவ்வளவு அக்கறை a: அதுதான் உன்கிட்ட பிடிக்கும் b: ரொம்ப நன்றி b: நாம சேர்ந்தது சந்தோஷம்,loving,prior
+extra.praise,3,Tanglish,a: evlo care a: athu than unkitta pidikum b: thanks a lot b: namma serndhadhu santhosham,loving,prior
+extra.nickname,0,English,a: My sunshine b: Yes sweetheart? a: Just wanted to say I love you b: Love you too,loving,prior
+extra.nickname,0,Tamil,a: என் செல்லமே b: சொல்லு தங்கம் a: உன்னை நேசிக்கிறேன் b: நானும் தான்,loving,prior
+extra.nickname,0,Tanglish,a: en chellam b: sollu thangam a: love you sollanum pola irundhuchu b: luv u too,loving,prior
+extra.gentle,2,English,"a: I saved the last piece for you b: You know me so well, love you",loving,prior
+extra.gentle,2,Tamil,a: கடைசி துண்டு உனக்கு b: என்னை நல்லா புரிஞ்சிருக்க அன்பே,loving,prior
+extra.gentle,2,Tanglish,a: last piece unakku b: enna nalla purinjiruka chellam,loving,prior
+extra.flood,1,English,a: loveeee you a: so much a: ❤️❤️❤️ b: love you loads too,loving,prior
+extra.flood,1,Tamil,a: அன்பே a: ரொம்ப பிடிக்கும் a: ❤️❤️❤️ b: எனக்கும் செல்லம்,loving,prior
+extra.flood,1,Tanglish,a: luv uuuu a: romba romba a: ❤️❤️❤️ b: naanum thaan chellam,loving,prior
+extra.trust,0,English,a: I feel safe telling you things b: I'm always ready to listen b: You mean a lot to me,loving,prior
+extra.trust,0,Tamil,a: உன்கிட்ட சொல்ல நிம்மதியா இருக்கு b: நான் கேக்க தயார் b: நீ எனக்கு ரொம்ப முக்கியம்,loving,prior
+extra.trust,0,Tanglish,a: unkitta solla safe ah iruku b: naan kekka ready b: nee enakku romba mukkiyam,loving,prior
+extra.small,3,English,a: You are my favourite person b: And you're mine,loving,prior
+extra.small,3,Tamil,a: எனக்கு பிடிச்ச ஆள் நீதான் b: எனக்கும் நீதான்,loving,prior
+extra.small,3,Tanglish,a: en favourite person nee thaan b: enakum nee than,loving,prior
+extra.silly,3,English,a: You ate the last cookie b: Guilty haha a: You menace 😂 b: I'll bake more haha,cheerful,prior
+extra.silly,3,Tamil,a: கடைசி பிஸ்கட் சாப்பிட்டியா b: ஆமா ஹாஹா a: குறும்புக்காரா 😂 b: இன்னும் சுடுறேன் ஹாஹா,cheerful,prior
+extra.silly,3,Tanglish,a: last biscuit nee saptiya b: ama haha a: kurumbukara 😂 b: innum bake panren haha,cheerful,prior
+extra.prize,3,English,"a: I won the prize a: I can't stop smiling b: So proud of you, yay!",cheerful,prior
+extra.prize,3,Tamil,a: பரிசு கிடைச்சது a: சிரிப்பை நிறுத்த முடியல b: ரொம்ப பெருமை சூப்பர்,cheerful,prior
+extra.prize,3,Tanglish,a: prize kedachiduchu a: sirippa nirutha mudila b: so proud semma,cheerful,prior
+extra.tease,0,English,a: I beat your score again b: I hate you hahaha a: Best rival ever lol,cheerful,prior
+extra.tease,0,Tamil,a: உன் ஸ்கோரை தாண்டிட்டேன் b: உன்னை பிடிக்கல ஹாஹா a: சூப்பர் போட்டி ஹாஹா,cheerful,prior
+extra.tease,0,Tanglish,a: un score ah beat panniten b: unna pidikala hahaha a: semma competition lol,cheerful,prior
+extra.plans,1,English,a: Tomorrow is our picnic b: I'm so excited b: It's going to be fun,cheerful,prior
+extra.plans,1,Tamil,a: நாளைக்கு பிக்னிக் b: ரொம்ப சந்தோஷம் b: ஜாலியா இருக்கும்,cheerful,prior
+extra.plans,1,Tanglish,a: naalaiku picnic b: semma excited b: jolly ah irukum,cheerful,prior
+extra.result,2,English,a: It worked! b: Really? a: Yes we did it! b: That's amazing,cheerful,prior
+extra.result,2,Tamil,a: வேலை செஞ்சது b: நிஜமா a: நாம சாதிச்சோம் b: சூப்பர்,cheerful,prior
+extra.result,2,Tanglish,a: work aachu b: nejama a: namma pannitom b: semma,cheerful,prior
+extra.reunion,2,English,a: Only one more day b: Yay I can't wait a: So excited to see you,cheerful,prior
+extra.reunion,2,Tamil,a: இன்னும் ஒரு நாள் தான் b: காத்திருக்க முடியல a: உன்னை பார்க்க சந்தோஷமா இருக்கு,cheerful,prior
+extra.reunion,2,Tanglish,a: innum oru naal thaan b: yay cant wait a: unna paaka excited ah iruku,cheerful,prior
+extra.pun,0,English,a: That pun was terrible haha b: I knew you'd laugh,cheerful,prior
+extra.pun,0,Tamil,a: மொக்கை ஜோக் ஹாஹா b: நீ சிரிப்பேன்னு தெரியும்,cheerful,prior
+extra.pun,0,Tanglish,a: mokka joke haha b: nee sirippanu theriyum,cheerful,prior
+extra.meme,3,English,a: Look at this meme a: 🤣🤣 b: I can't stop laughing,cheerful,prior
+extra.meme,3,Tamil,a: இந்த மீம் பாரு a: 🤣🤣 b: சிரிப்பை நிறுத்த முடியல,cheerful,prior
+extra.meme,3,Tanglish,a: intha meme paaru a: 🤣🤣 b: sirippa nirutha mudila,cheerful,prior
+extra.dessert,1,English,a: Guess what's here b: Ice cream? a: Yes! Your favourite b: Best day ever!,cheerful,prior
+extra.dessert,1,Tamil,a: என்ன இருக்குன்னு சொல்லு b: ஐஸ் கிரீமா a: ஆமா உனக்கு பிடிச்சது b: சூப்பர் நாள்,cheerful,prior
+extra.dessert,1,Tanglish,a: enna iruku guess pannu b: ice cream ah a: yes un favourite b: semma day,cheerful,prior
+extra.dance,1,English,a: Our song is playing b: Happy dance time a: Let's dance!,cheerful,prior
+extra.dance,1,Tamil,a: நம்ம பாட்டு போடுறாங்க b: ஜாலியா ஆடலாம் a: வா ஆடலாம்,cheerful,prior
+extra.dance,1,Tanglish,a: namma song play aguthu b: happy dance time a: vaa aadalam,cheerful,prior
+extra.joke2,1,English,"a: Did you name the fan? b: Yes, he's my biggest fan a: That was so bad 😂 b: Still made you laugh",cheerful,prior
+extra.joke2,1,Tamil,a: விசிறிக்கு பேர் வச்சியா b: ஆமா என் ரசிகன் a: என்ன மொக்கை 😂 b: ஆனா சிரிச்சியே,cheerful,prior
+extra.joke2,1,Tanglish,a: fan ku per vachiya b: ama my biggest fan a: semma mokka 😂 b: aana sirichiye,cheerful,prior
+extra.success,1,English,a: I got selected! b: Wow that's wonderful news!,cheerful,prior
+extra.success,1,Tamil,a: என்னை தேர்வு செஞ்சாங்க b: அருமையான செய்தி,cheerful,prior
+extra.success,1,Tanglish,a: select aagiten b: wow super news,cheerful,prior
+extra.disappointment,2,English,a: I didn't make the team a: I'm so disappointed b: I'm here if you want to talk,low,prior
+extra.disappointment,2,Tamil,a: அணியில் இடம் கிடைக்கல a: ரொம்ப வருத்தமா இருக்கு b: பேசணும்னா நான் இருக்கேன்,low,prior
+extra.disappointment,2,Tanglish,a: team la select agala a: romba varuthama iruku b: pesanumna naan iruken,low,prior
+extra.quiet,0,English,a: I'm feeling down b: Want some company? a: Just a quiet call please,low,prior
+extra.quiet,0,Tamil,a: மனசு சோர்வா இருக்கு b: துணை வேணுமா a: அமைதியா கால் பண்ணு,low,prior
+extra.quiet,0,Tanglish,a: manasu sorva iruku b: company venuma a: just silent call please,low,prior
+extra.regret,1,English,a: I made a mistake b: What happened? a: I feel awful about it b: That sounds hard,low,prior
+extra.regret,1,Tamil,a: தப்பு பண்ணிட்டேன் b: என்ன ஆச்சு a: மனசு கஷ்டமா இருக்கு b: கஷ்டம்தான்,low,prior
+extra.regret,1,Tanglish,a: thappu panniten b: enna achu a: manasu kashtama iruku b: kashtam thaan,low,prior
+extra.lonely,1,English,a: Everyone went home and I feel so alone b: Want me to stay on the phone?,low,prior
+extra.lonely,1,Tamil,a: எல்லாரும் போயிட்டாங்க தனிமையா இருக்கு b: போன்ல இருக்கட்டுமா,low,prior
+extra.lonely,1,Tanglish,a: ellarum poitanga lonely ah iruku b: call la irukattuma,low,prior
+extra.tears,2,English,a: I feel like crying a: Today was too much b: Take all the time you need,low,prior
+extra.tears,2,Tamil,a: அழுகை வருது a: இன்னைக்கு ரொம்ப கஷ்டம் b: நேரம் எடுத்துக்கோ,low,prior
+extra.tears,2,Tanglish,a: azhugai varuthu a: inniku romba kashtam b: time eduthuko,low,prior
+extra.worry,2,English,a: I'm so worried about my test b: Want to go over it? a: I'm too upset right now,low,prior
+extra.worry,2,Tamil,a: தேர்வை நினைச்சு கவலை b: படிக்கலாமா a: இப்ப வருத்தமா இருக்கு,low,prior
+extra.worry,2,Tanglish,a: exam pathi kavalai b: revise panlama a: ippo romba upset,low,prior
+extra.loss,2,English,"a: I lost my notebook b: Oh no a: All my drawings were in there, I'm sad b: I'm sorry",low,prior
+extra.loss,2,Tamil,a: என் நோட்டு காணோம் b: அச்சோ a: என் படங்கள் அதுல தான் சோகமா இருக்கு b: வருத்தமா இருக்கு,low,prior
+extra.loss,2,Tanglish,a: notebook kaanom b: acho a: drawings athula iruku sogama iruku b: so sorry,low,prior
+extra.mask,0,English,a: How are you? b: I said I'm okay but I'm not b: I feel really sad,low,prior
+extra.mask,0,Tamil,a: எப்படி இருக்க b: நல்லா இருக்கேன்னு சொன்னேன் ஆனா இல்ல b: ரொம்ப சோகம்,low,prior
+extra.mask,0,Tanglish,a: epdi iruka b: fine nu sonnen aana illa b: romba sad,low,prior
+extra.empathy,0,English,a: It hurts that my friends forgot b: I'm listening a: I feel left out,low,prior
+extra.empathy,0,Tamil,a: நண்பர்கள் மறந்தது வலிக்குது b: கேக்குறேன் a: தனியா உணர்றேன்,low,prior
+extra.empathy,0,Tanglish,a: friends marandhadhu valikuthu b: kekuren a: feel left out,low,prior
+extra.distance,2,English,a: I feel homesick tonight b: That sounds painful,low,prior
+extra.distance,2,Tamil,a: இன்னிக்கு வீட்டு ஞாபகம் வருத்தமா இருக்கு b: கஷ்டமா இருக்கும்,low,prior
+extra.distance,2,Tanglish,a: inniki veetu nyabagam varuthama iruku b: kashtama irukum,low,prior
+extra.rough,3,English,a: It was a hard day a: I'm feeling low b: I'm here b: No need to reply ❤️,low,prior
+extra.rough,3,Tamil,a: கஷ்டமான நாள் a: மனசு சரியில்ல b: நான் இருக்கேன் b: பதில் வேண்டாம் ❤️,low,prior
+extra.rough,3,Tanglish,a: kashtamana day a: manasu sari illa b: naan iruken b: reply venam ❤️,low,prior
+extra.tired,1,English,a: I'm exhausted b: Do you need rest? a: Yes and I feel like crying,low,prior
+extra.tired,1,Tamil,a: களைப்பா இருக்கு b: ஓய்வு வேணுமா a: ஆமா அழுகை வருது,low,prior
+extra.tired,1,Tanglish,a: tired ah iruku b: rest venuma a: ama azhuga varuthu,low,prior
+extra.privacy,2,English,a: Why did you tell them? b: You told my friends too a: I am angry you did that b: I'm upset with you too,tense,prior
+extra.privacy,2,Tamil,a: ஏன் அவங்ககிட்ட சொன்ன b: நீயும் என் நண்பர்களிடம் சொன்ன a: உன் மேல கோபம் b: எனக்கும் உன் மேல வருத்தம்,tense,prior
+extra.privacy,2,Tanglish,a: yen avanga kitta sonna b: neeyum en friends kitta sonna a: un mela kovam b: enakkum un mela varutham,tense,prior
+extra.cutoff,3,English,a: You keep talking over me b: You do it too a: Stop interrupting me,tense,prior
+extra.cutoff,3,Tamil,a: என்னை பேச விட மாட்டேங்குற b: நீயும் தான் a: குறுக்க பேசாதே,tense,prior
+extra.cutoff,3,Tanglish,a: enna pesa vida maatra b: neeyum thaan a: kurukka pesadha,tense,prior
+extra.ignored,0,English,a: You ignored me all day b: You ignored my calls a: I'm angry with you b: I'm annoyed with you too,tense,prior
+extra.ignored,0,Tamil,a: நீ என்னை கண்டுக்கல b: நீ என் அழைப்பை எடுக்கல a: உன் மேல கோபம் b: எனக்கும் உன் மேல எரிச்சல்,tense,prior
+extra.ignored,0,Tanglish,a: nee enna kandukala b: nee en call edukala a: un mela kovama iruken b: enakkum un mela erichal,tense,prior
+extra.sarcasm,3,English,"a: Great, you broke another promise b: Oh so it's all my fault? a: You never take responsibility",tense,prior
+extra.sarcasm,3,Tamil,a: சூப்பர் இன்னொரு வாக்கை மீறிட்ட b: எல்லாம் என் தப்பா a: நீ பொறுப்பே ஏற்க மாட்ட,tense,prior
+extra.sarcasm,3,Tanglish,a: super innoru promise break pannita b: ellam en thappa a: nee responsibility edukave maata,tense,prior
+extra.teasing_limit,3,English,a: I asked you to stop teasing me b: It's just a joke b: Why are you so sensitive? a: You're not listening to me,tense,prior
+extra.teasing_limit,3,Tamil,a: கேலி பண்ணாதேன்னு சொன்னேன் b: சும்மா ஜோக் b: ஏன் இவ்வளவு கோபம் a: நான் சொல்றதை நீ கேக்கல,tense,prior
+extra.teasing_limit,3,Tanglish,a: kindal pannatha nu sonnen b: just joke b: yen ivlo kovam a: naan solradha nee kekala,tense,prior
+extra.late_again,1,English,a: You left me waiting again b: You're late all the time too a: Don't turn this on me b: Stop blaming me,tense,prior
+extra.late_again,1,Tamil,a: திரும்ப என்னை காத்திருக்க வச்ச b: நீயும் தாமதமா வருவ a: இதை என் மேல திருப்பாதே b: என்னை குறை சொல்லாதே,tense,prior
+extra.late_again,1,Tanglish,a: again enna wait panna vacha b: neeyum late ah varuva a: en mela thiruppadha b: enna blame pannatha,tense,prior
+extra.repeat,1,English,a: I'm still mad at you a: You did it again b: I'm tired of your accusations,tense,prior
+extra.repeat,1,Tamil,a: இன்னும் உன் மேல கோபம் a: திரும்ப அதையே செஞ்ச b: உன் குற்றச்சாட்டு போதும்,tense,prior
+extra.repeat,1,Tanglish,a: innum un mela kovam a: thirumba adhe pannita b: un accusation pothum,tense,prior
+extra.tone,2,English,a: Don't speak to me like that b: Then don't shout at me a: I am angry at how you talk to me,tense,prior
+extra.tone,2,Tamil,a: என்கிட்ட அப்படி பேசாதே b: நீ என்னை கத்தாதே a: நீ பேசுற விதம் கோபம் வருது,tense,prior
+extra.tone,2,Tanglish,a: enkitta apdi pesadha b: nee enna kathadha a: nee pesura vidham kovam varudhu,tense,prior
+extra.dismiss,3,English,a: You laughed when I was serious b: You make a big deal of everything a: You never take me seriously b: You never hear my side,tense,prior
+extra.dismiss,3,Tamil,a: நான் பேசும்போது சிரிச்ச b: நீ எல்லாத்தையும் பெரிசாக்குற a: நீ என்னை மதிக்கல b: நீயும் என் பக்கம் கேக்கல,tense,prior
+extra.dismiss,3,Tanglish,a: naan pesumbothu siricha b: nee ellathayum perusaakura a: nee enna madhikala b: neeyum en side kekala,tense,prior
+extra.plans_changed,1,English,a: You changed our plans without asking b: You do the same thing b: I'm angry at you too,tense,prior
+extra.plans_changed,1,Tamil,a: என்னை கேக்காம திட்டம் மாத்திட்ட b: நீயும் அதே செய்ற b: எனக்கும் உன் மேல கோபம்,tense,prior
+extra.plans_changed,1,Tanglish,a: enna kekama plan maathita b: neeyum adhe panra b: enakkum un mela kovam,tense,prior
+extra.hurt,3,English,a: What you said hurt me b: You hurt me too a: I'm upset you won't apologize,tense,prior
+extra.hurt,3,Tamil,a: நீ சொன்னது வலிச்சது b: நீயும் என்னை காயப்படுத்தின a: நீ மன்னிப்பு கேக்காதது வருத்தம்,tense,prior
+extra.hurt,3,Tanglish,a: nee sonnathu valichathu b: neeyum hurt pannina a: nee sorry kekathathu varutham,tense,prior
+extra.dispute,2,English,a: I'm angry at you for lying b: I'm furious that you don't trust me,tense,prior
+extra.dispute,2,Tamil,a: நீ பொய் சொன்னது கோபம் வருது b: என்னை நம்பாதது எனக்கும் கோபம்,tense,prior
+extra.dispute,2,Tanglish,a: nee poi sonnathu kovama iruku b: enna nambathathu enakkum kovam,tense,prior
+v3.trust,0,English,a: You broke my trust again b: You made that choice for me a: I said keep it private b: I'm upset with you,tense,prior
+v3.trust,0,Tamil,a: நீ என் நம்பிக்கையை உடைச்சிட்ட b: நீயே முடிவு எடுத்த a: ரகசியம்னு சொன்னேனே b: உன் மேல வருத்தம்,tense,prior
+v3.trust,0,Tanglish,a: nee en nambikkaiya odachitta b: neeye mudivu edutha a: secret nu sonnene b: un mela varutham,tense,prior
+v3.dismiss,3,English,a: Don't dismiss what I'm saying b: You do that to me too a: You never take me seriously b: I'm tired of arguing,tense,prior
+v3.dismiss,3,Tamil,a: நான் சொல்றதை தட்டிக் கழிக்காத b: நீயும் தான் a: என்னை மதிக்கவே மாட்டே b: சண்டை போட்டு சலிச்சிடுச்சு,tense,prior
+v3.dismiss,3,Tanglish,a: naan solratha ignore pannatha b: neeyum thaan a: enna mathikkave maata b: sandai pottu salichiduchu,tense,prior
+v3.boundary,0,English,a: Stop making jokes about me b: You embarrass me too a: That really hurt me b: You crossed a line,tense,prior
+v3.boundary,0,Tamil,a: என்னை கிண்டல் பண்ணாத b: நீயும் என்னை அவமானப்படுத்துற a: ரொம்ப கஷ்டமா இருக்கு b: எல்லை மீறிட்ட,tense,prior
+v3.boundary,0,Tanglish,a: enna kindal pannatha b: neeyum enna asinga paduthura a: romba hurt aagudhu b: nee limit cross pannitta,tense,prior
+v3.quarrel,2,English,a: Why are you yelling at me b: You started shouting first a: I can't keep fighting with you b: I'm still mad at you,tense,prior
+v3.quarrel,2,Tamil,a: ஏன் என்னிடம் கத்துற b: நீதான் முதலில் கத்தின a: உன்னோட சண்டை போட முடியல b: இன்னும் உன் மேல கோபம்தான்,tense,prior
+v3.quarrel,2,Tanglish,a: yen enkitta kathura b: nee thaan first kathuna a: unkooda sanda poda mudila b: innum un mela kobam thaan,tense,prior
+v3.listen,3,English,a: You keep cutting me off b: You don't hear my side either a: I'm upset that you won't listen b: I'm frustrated with you,tense,prior
+v3.listen,3,Tamil,a: நீ என்னை பேச விட மாட்டே b: நீயும் என் பக்கம் கேட்கல a: நீ கேட்காதது வருத்தம் b: உன்னிடம் பேசவே முடியல,tense,prior
+v3.listen,3,Tanglish,a: nee enna pesa vida maata b: neeyum en side kekala a: nee kekala nu varutham b: unkitta pesave mudila,tense,prior
+v3.repeat,2,English,a: You promised you would change b: You always bring this up a: You did it again b: I don't trust you anymore,tense,prior
+v3.repeat,2,Tamil,a: மாறுவேன்னு சத்தியம் பண்ணின b: எப்பவும் இதையே சொல்ற a: திரும்பவும் அதையே செஞ்ச b: இனி உன்னை நம்ப முடியாது,tense,prior
+v3.repeat,2,Tanglish,a: maaruvenu promise panna b: eppavum idhaye solra a: thirumbavum adhe senja b: ini unna namba mudiyathu,tense,prior
+v3.unresolved,2,English,a: I heard your apology b: Can we move past it a: I'm still hurt by what you did b: I'm not ready to forgive you,tense,prior
+v3.unresolved,2,Tamil,a: மன்னிப்பு கேட்டது புரியுது b: இதை விடலாமா a: நீ செஞ்சது இன்னும் வலிக்குது b: இன்னும் மன்னிக்க முடியல,tense,prior
+v3.unresolved,2,Tanglish,a: sorry sonnathu puriyuthu b: idha vidalama a: nee senjathu innum valikuthu b: innum mannichida mudila,tense,prior
+v3.blame,2,English,a: You blamed me for everything b: You weren't honest with me a: Stop accusing me b: I'm angry at you too,tense,prior
+v3.blame,2,Tamil,a: எல்லா பழியும் என் மேல போட்ட b: நீ உண்மைய சொல்லல a: என்னை குறை சொல்லாத b: எனக்கும் உன் மேல கோபம்,tense,prior
+v3.blame,2,Tanglish,a: ella pazhiyum en mela potta b: nee unmaiya sollala a: enna blame pannatha b: enakkum un mela kovam,tense,prior
+v3.lied,1,English,a: Why did you lie to me b: You hid it from me first a: That doesn't make it okay b: I can't believe you did this,tense,prior
+v3.lied,1,Tamil,a: என்கிட்ட ஏன் பொய் சொன்ன b: முதலில் நீ மறைச்ச a: அது சரி இல்ல b: நீ இப்படி செய்வன்னு நினைக்கல,tense,prior
+v3.lied,1,Tanglish,a: enkitta yen poi sonna b: first nee maracha a: athu seri illa b: nee ipdi pannuvanu nenaikala,tense,prior
+v3.distance,2,English,a: You ignored me again b: You won't give me a chance a: I'm fed up with this argument b: We still disagree,tense,prior
+v3.distance,2,Tamil,a: நீ திரும்ப என்னை ஒதுக்கிட்ட b: நீ எனக்கு வாய்ப்பு தரல a: இந்த சண்டை போதும் b: இன்னும் ஒத்து போகல,tense,prior
+v3.distance,2,Tanglish,a: nee thirumba enna ignore panna b: nee chance tharala a: indha sandai podhum b: innum othu pogala,tense,prior
+v3.team,3,English,a: My coworker yelled at me b: That's so frustrating a: This deadline is stressing me out b: I'm on your side,low,inferred
+v3.team,3,Tamil,a: ஆபீஸ்ல என் மேல கத்தினாங்க b: கேக்கவே கோபம் வருது a: வேலை அழுத்தம் அதிகம் b: நான் உன் பக்கம்,low,inferred
+v3.team,3,Tanglish,a: office la en mela kathunanga b: kekkave kovam varudhu a: deadline tension b: naan un pakkam,low,inferred
+v3.transit,1,English,a: This bus is late again b: I'm annoyed with the driver a: Traffic makes me so angry b: Let's walk together,neutral,prior
+v3.transit,1,Tamil,a: பஸ் இன்னும் வரல b: டிரைவர் மேல கோபம் a: இந்த டிராஃபிக் வேற b: சேர்ந்து நடப்போம்,neutral,prior
+v3.transit,1,Tanglish,a: bus innum varala b: driver mela kovam a: traffic semma erichal b: serndhu nadapom,neutral,prior
+v3.study,2,English,a: I am worried about tomorrow's results b: The exam was stressful a: I'm angry at the examiner b: We can revise together,low,inferred
+v3.study,2,Tamil,a: நாளை முடிவு வருது பயமா இருக்கு b: பரீட்சை கஷ்டம் a: ஆசிரியர் மேல கோபம் b: சேர்ந்து படிப்போம்,low,inferred
+v3.study,2,Tanglish,a: result naalaiku bayama iruku b: exam tension a: teacher mela kovam b: sernthu padikalam,low,inferred
+v3.denial,1,English,a: Are we okay b: I'm not upset with you a: The shop refused my return b: I'm mad at them too,neutral,prior
+v3.denial,1,Tamil,a: நமக்குள்ள பிரச்சனையா b: உன் மேல கோபம் கிடையாது a: கடையில பணம் தரல b: அவங்க மேலதான் கோபம்,neutral,prior
+v3.denial,1,Tanglish,a: namakkulla problem ah b: un mela kobam kedayathu a: kadai la refund tharala b: avanga mela dhan kovam,neutral,prior
+v3.pause,1,English,a: Could I have some quiet time b: Of course a: I need a break from screens b: See you after dinner,neutral,prior
+v3.pause,1,Tamil,a: கொஞ்ச நேரம் தனியா இருக்கலாமா b: சரி a: போனுக்கு ஓய்வு வேணும் b: சாப்பிட்ட பிறகு பேசலாம்,neutral,prior
+v3.pause,1,Tanglish,a: konja neram thaniya irukalama b: seri a: phone break venum b: sapta apram pesalam,neutral,prior
+v3.sports,1,English,a: I'm furious about that penalty b: The referee got it wrong a: This game is so annoying b: Let's switch channels,neutral,prior
+v3.sports,1,Tamil,a: அந்த பெனால்டி சரி இல்ல b: நடுவர் தவறு a: ஆட்டம் எரிச்சலா இருக்கு b: வேற சேனல் போடு,neutral,prior
+v3.sports,1,Tanglish,a: andha penalty sari illa b: referee thappu a: game erichala iruku b: vera channel podu,neutral,prior
+v3.missing,1,English,a: The house feels empty after grandma passed b: I can sit with you a: I miss her so much b: Take your time,low,prior
+v3.missing,1,Tamil,a: பாட்டி போனதிலிருந்து வீடு வெறுமையா இருக்கு b: உன்னுடன் இருக்கேன் a: அவங்க நினைவா இருக்கு b: நேரம் எடுத்துக்கோ,low,prior
+v3.missing,1,Tanglish,a: paati ponathula irundhu veedu verumaiya iruku b: unkooda iruken a: avanga nyabagam varuthu b: time eduthuko,low,prior
+v3.unwell,3,English,a: I woke up with a fever b: Have you rested a: My head aches and I'm exhausted b: I can bring soup,low,prior
+v3.unwell,3,Tamil,a: காலையில் காய்ச்சல் b: ஓய்வு எடுத்தியா a: தலை வலிக்குது சோர்வா இருக்கு b: சூப் கொண்டு வரேன்,low,prior
+v3.unwell,3,Tanglish,a: kalaila fever b: rest eduthiya a: thala valikuthu tired ah iruku b: soup kondu varen,low,prior
+v3.grief,3,English,a: I lost my cat today b: I'm so sorry a: I can't stop crying b: I'm here to listen,low,prior
+v3.grief,3,Tamil,a: என் பூனை இறந்துடுச்சு b: ரொம்ப வருத்தம் a: அழுகையை நிறுத்த முடியல b: நான் கேட்கிறேன்,low,prior
+v3.grief,3,Tanglish,a: en poonai irandhuduchu b: romba varutham a: azhugaiya nirutha mudila b: naan kekuren,low,prior
+v3.down,2,English,a: I'm feeling really down b: Want some company a: I'm sad and lonely tonight b: I'll stay a while,low,prior
+v3.down,2,Tamil,a: மனசு சரியில்லை b: துணை வேணுமா a: தனிமையா சோகமா இருக்கு b: கொஞ்ச நேரம் இருப்பேன்,low,prior
+v3.down,2,Tanglish,a: manasu seri illa b: thuna venuma a: thanimaya sogama iruku b: konja neram irupen,low,prior
+v3.gratitude,0,English,a: That little note made my day b: You mean so much to me a: Love you for that b: All my hugs are yours,loving,prior
+v3.gratitude,0,Tamil,a: உன் கடிதம் சந்தோஷமா இருந்தது b: நீ எனக்கு ரொம்ப முக்கியம் a: உன்னை நேசிக்கிறேன் b: அணைப்பெல்லாம் உனக்குத்தான்,loving,prior
+v3.gratitude,0,Tanglish,a: un letter romba santhosam b: nee enakku romba mukkiyam a: love you da b: hugs ellam unakku,loving,prior
+v3.affection,3,English,a: Sending you a kiss b: And a cuddle back a: I adore you my dear b: Miss you too ❤️,loving,prior
+v3.affection,3,Tamil,a: உனக்கு ஒரு முத்தம் b: உனக்கு ஒரு அணைப்பு a: என் அன்பே b: உன் நினைவா இருக்கு ❤️,loving,prior
+v3.affection,3,Tanglish,a: unakku oru mutham b: unakku oru hug a: en anbe b: miss you di ❤️,loving,prior
+v3.reconnect,0,English,a: I understand now b: We talked it through a: I'm glad we're okay again b: Love you so much,loving,prior
+v3.reconnect,0,Tamil,a: இப்போ புரிஞ்சுது b: பேசி தீர்த்துட்டோம் a: திரும்ப சேர்ந்ததில் சந்தோஷம் b: உன்னை ரொம்ப நேசிக்கிறேன்,loving,prior
+v3.reconnect,0,Tanglish,a: ippo purinjuchu b: pesi theerthutom a: seri aanadhula santhosam b: love you so much,loving,prior
+v3.win,2,English,a: We made the finals b: That is amazing a: We actually did it b: Time to celebrate 🎉,cheerful,prior
+v3.win,2,Tamil,a: இறுதியில் சேர்ந்தோம் b: சூப்பர் a: சாதிச்சிட்டோம் b: கொண்டாடலாம் 🎉,cheerful,prior
+v3.win,2,Tanglish,a: finals vandhutom b: super da a: saadhichitom b: celebrate pannalam 🎉,cheerful,prior
+v3.giggle,0,English,a: Your silly voice made me laugh b: Hahaha that was the idea a: I can't stop giggling b: We are hilarious 😂,cheerful,prior
+v3.giggle,0,Tamil,a: உன் குரல் கேட்டு சிரிச்சேன் b: ஹாஹா அதான் a: சிரிப்பு அடங்கல b: நாம செம காமெடி 😂,cheerful,prior
+v3.giggle,0,Tanglish,a: un voice kettu sirichen b: haha adhaan a: sirippu adangala b: namma semma comedy 😂,cheerful,prior
+v3.success,1,English,a: I got the job b: Yay you did it a: I'm so happy right now b: Let's celebrate this weekend,cheerful,prior
+v3.success,1,Tamil,a: வேலை கிடைச்சுது b: வாழ்த்துகள் a: ரொம்ப சந்தோஷம் b: இந்த வாரம் கொண்டாடலாம்,cheerful,prior
+v3.success,1,Tanglish,a: velai kedachudhu b: vaazhthukkal a: romba happy ah iruku b: weekend celebrate pannalam,cheerful,prior
+v3.trust,0,Hindi,a: तुमने फिर मेरा भरोसा तोड़ा b: तुमने मेरी जगह फैसला कर लिया a: मैंने कहा था ये बात हमारे बीच रहे b: मैं तुमसे नाराज़ हूँ,tense,reviewed
+v3.trust,0,Hinglish,a: Tumne phir mera trust toda b: Meri jagah tumne decide kar liya a: Maine kaha tha private rakhna b: Main tumse upset hoon,tense,reviewed
+v3.dismiss,3,Hindi,a: मेरी बात ऐसे मत टालो b: तुम भी तो यही करते हो a: मेरी बात कभी गंभीरता से नहीं लेते b: बस अब बहस नहीं करनी,tense,reviewed
+v3.dismiss,3,Hinglish,a: Meri baat aise dismiss mat karo b: Tum bhi toh yahi karte ho a: Tum mujhe kabhi seriously nahi lete b: I'm tired of arguing yaar,tense,reviewed
+v3.boundary,0,Hindi,a: मेरा मज़ाक बनाना बंद करो b: तुम भी मुझे सबके सामने शर्मिंदा करती हो a: मुझे बहुत बुरा लगा b: आज तुमने हद पार कर दी,tense,reviewed
+v3.boundary,0,Hinglish,a: Mere upar jokes banana band karo b: Tum bhi mujhe embarrass karti ho a: Yaar that really hurt b: Aaj tumne limit cross kar di,tense,reviewed
+v3.quarrel,2,Hindi,a: मुझ पर चिल्ला क्यों रहे हो b: पहले तुम चिल्लाईं a: हर रोज़ तुमसे लड़ना मुश्किल है b: मुझे अभी भी तुम पर गुस्सा है,tense,reviewed
+v3.quarrel,2,Hinglish,a: Mujh pe kyun chilla rahe ho b: Pehle tumne shout kiya a: Roz tumse fight nahi kar sakti b: Abhi bhi tum pe gussa hai,tense,reviewed
+v3.listen,3,Hindi,a: तुम बार बार मेरी बात काट रहे हो b: तुम भी मेरी बात नहीं सुनती a: मेरी बात पूरी तो होने दो b: तुमसे बात करके झुंझलाहट हो रही है,tense,reviewed
+v3.listen,3,Hinglish,a: Har baar mujhe interrupt karte ho b: Tum bhi meri side nahi sunti a: Pehle mujhe bolne toh do b: I'm frustrated with you,tense,reviewed
+v3.repeat,2,Hindi,a: तुमने कहा था बदल जाओगे b: तुम हर बार ये बात उठाती हो a: तुमने फिर वही किया b: अब तुम पर भरोसा नहीं रहा,tense,reviewed
+v3.repeat,2,Hinglish,a: Tumne promise kiya tha change karoge b: Tum har baar ye topic laati ho a: Phir se wahi kiya tumne b: Ab tum pe trust nahi raha,tense,reviewed
+v3.unresolved,2,Hindi,a: तुम्हारी माफ़ी सुन ली b: अब इसे पीछे छोड़ दें a: तुम्हारी बात से अभी भी दुख है b: मैं भी अभी माफ़ नहीं कर सकता,tense,reviewed
+v3.unresolved,2,Hinglish,a: Haan sorry suna maine b: Can we move on ab a: Tumhari baat se abhi bhi hurt hoon b: Main bhi abhi maaf nahi kar sakta,tense,reviewed
+v3.blame,2,Hindi,a: सारा दोष मुझ पर डाल दिया तुमने b: तुमने मुझसे सच छिपाया a: मुझ पर इल्ज़ाम लगाना बंद करो b: मैं भी तुमसे नाराज़ हूँ,tense,reviewed
+v3.blame,2,Hinglish,a: Saara blame mujh pe daal diya b: Tum honest nahi thi mere saath a: Stop accusing me yaar b: Main bhi tumse naraaz hoon,tense,reviewed
+v3.lied,1,Hindi,a: तुमने मुझसे झूठ क्यों बोला b: पहले तुमने मुझसे छिपाया a: तो क्या झूठ बोलना ठीक है b: यकीन नहीं होता तुमने ऐसा किया,tense,reviewed
+v3.lied,1,Hinglish,a: Mujhse jhooth kyun bola b: Pehle tumne mujhse hide kiya a: That doesn't make it okay b: I can't believe tumne aisa kiya,tense,reviewed
+v3.distance,2,Hindi,a: तुमने फिर मुझे अनदेखा किया b: तुम मुझे मौका ही नहीं देती a: इस बहस से तंग आ गई हूँ b: हम अब भी सहमत नहीं हैं,tense,reviewed
+v3.distance,2,Hinglish,a: Phir se ignore kar diya mujhe b: Tum chance hi nahi deti a: Is argument se tang aa gayi hoon b: We still disagree,tense,reviewed
+v3.team,3,Hindi,a: आज दफ़्तर में एक सहकर्मी मुझ पर चिल्लाया b: ये तो बहुत ग़लत हुआ a: समय पर काम पूरा करने का भी दबाव है b: मैं तुम्हारे साथ हूँ,low,reviewed
+v3.team,3,Hinglish,a: Office mein aaj colleague mujh pe chillaya b: That's so frustrating a: Deadline ka stress bhi hai b: Main tumhare saath hoon,low,reviewed
+v3.transit,1,Hindi,a: बस आज फिर देर से आई b: ड्राइवर पर गुस्सा आ रहा है a: इस जाम से तंग आ गई हूँ b: चलो पैदल चलते हैं,neutral,reviewed
+v3.transit,1,Hinglish,a: Bus aaj phir late hai b: Driver pe gussa aa raha hai a: Traffic se irritate ho gayi b: Chalo walk karte hain,neutral,reviewed
+v3.study,2,Hindi,a: कल के नतीजे की चिंता है b: परीक्षा बहुत कठिन थी a: उस परीक्षक पर गुस्सा आ रहा है b: अगली बार साथ पढ़ेंगे,low,reviewed
+v3.study,2,Hinglish,a: Kal ke result ki tension hai b: Exam kaafi stressful tha a: Examiner pe gussa aa raha hai b: Next time saath revise karenge,low,reviewed
+v3.denial,1,Hindi,a: हमारे बीच सब ठीक है न? b: मैं तुमसे नाराज़ नहीं हूँ a: दुकान वाले ने सामान वापस नहीं लिया b: मुझे भी उस पर गुस्सा है,neutral,reviewed
+v3.denial,1,Hinglish,a: Hum dono okay hain na b: Main tumse upset nahi hoon a: Shop wale ne return refuse kar diya b: Mujhe bhi uspe gussa hai,neutral,reviewed
+v3.pause,1,Hindi,a: थोड़ी देर अकेले रह लूँ b: हाँ बिल्कुल a: फ़ोन से थोड़ा आराम चाहिए b: खाने के बाद मिलते हैं,neutral,reviewed
+v3.pause,1,Hinglish,a: Thoda me time milega b: Haan bilkul a: Screen se break chahiye b: Dinner ke baad milte hain,neutral,reviewed
+v3.sports,1,Hindi,a: उस पेनल्टी के फ़ैसले पर कितना गुस्सा आ रहा है b: रेफ़री ने ग़लत फ़ैसला किया a: ये खेल देखकर चिढ़ हो रही है b: कुछ और देख लेते हैं,neutral,reviewed
+v3.sports,1,Hinglish,a: Us penalty pe itna gussa aa raha hai b: Referee ka decision galat tha a: Ye game irritate kar raha hai b: Channel change kar lete hain,neutral,reviewed
+v3.missing,1,Hindi,a: दादी के जाने के बाद घर सूना लगता है b: मैं तुम्हारे पास बैठूँ a: उनकी बहुत याद आ रही है b: कोई जल्दी नहीं है,low,reviewed
+v3.missing,1,Hinglish,a: Dadi ke jaane ke baad ghar empty lagta hai b: Main paas baithun a: I miss her so much b: Take your time,low,reviewed
+v3.unwell,3,Hindi,a: सुबह से बुखार है b: आराम किया क्या? a: सिर दर्द है और बहुत थकान है b: मैं सूप ले आऊँ,low,reviewed
+v3.unwell,3,Hinglish,a: Subah se fever hai b: Rest kiya kya a: Headache hai aur bahut tired hoon b: Soup le aaun,low,reviewed
+v3.grief,3,Hindi,a: आज मेरी बिल्ली नहीं रही b: सुनकर बहुत दुख हुआ a: मेरे आँसू नहीं रुक रहे b: मैं यहीं हूँ तुम्हारी बात सुनने के लिए,low,reviewed
+v3.grief,3,Hinglish,a: Aaj meri cat nahi rahi b: I'm so sorry yaar a: Rona nahi ruk raha b: I'm here sunne ke liye,low,reviewed
+v3.down,2,Hindi,a: मन बहुत उदास है b: साथ बैठूँ क्या a: आज रात बहुत अकेलापन लग रहा है b: थोड़ी देर यहीं रुकता हूँ,low,reviewed
+v3.down,2,Hinglish,a: Mood bahut down hai b: Company chahiye a: Aaj raat lonely feel ho raha hai b: Main thodi der rukta hoon,low,reviewed
+v3.gratitude,0,Hindi,a: तुम्हारी चिट्ठी ने दिन बना दिया b: तुम मेरे लिए बहुत ख़ास हो a: इसीलिए तुमसे इतना प्यार है b: ढेर सारी झप्पियाँ तुम्हारे लिए,loving,reviewed
+v3.gratitude,0,Hinglish,a: Tumhare note ne din bana diya b: You mean so much to me a: Isiliye tumse itna pyaar hai b: All my hugs tumhare liye,loving,reviewed
+v3.affection,3,Hindi,a: तुम्हें ढेर सारा प्यार b: मेरी तरफ़ से एक झप्पी a: तुम मुझे बहुत प्यारे हो b: तुम्हारी भी याद आ रही है ❤️,loving,reviewed
+v3.affection,3,Hinglish,a: Sending you lots of pyaar b: Ek hug meri taraf se a: Tum itne cute ho yaar b: Miss you too ❤️,loving,reviewed
+v3.reconnect,0,Hindi,a: अब मुझे समझ आ गया b: अच्छा हुआ हमने बात कर ली a: खुशी है अब हमारे बीच सब ठीक है b: तुमसे बहुत प्यार है,loving,reviewed
+v3.reconnect,0,Hinglish,a: Ab samajh aa gaya b: Glad humne baat kar li a: So happy we're okay ab b: Love you bahut saara,loving,reviewed
+v3.win,2,Hindi,a: हम फ़ाइनल में पहुँच गए b: वाह कमाल हो गया a: हमने सच में कर दिखाया b: चलो जश्न मनाएँ 🎉,cheerful,reviewed
+v3.win,2,Hinglish,a: Hum finals mein pahunch gaye b: Wow kya baat hai a: We actually did it yaar b: Chalo celebrate karein 🎉,cheerful,reviewed
+v3.giggle,0,Hindi,a: तुम्हारी नकल सुनकर हँसी आ गई b: हाहा यही तो करना था a: हँसी रुक ही नहीं रही b: हम दोनों भी कितने मज़ेदार हैं 😂,cheerful,reviewed
+v3.giggle,0,Hinglish,a: Tumhari funny voice sunke hasi aa gayi b: Haha wahi toh plan tha a: I can't stop laughing yaar b: Hum dono hilarious hain 😂,cheerful,reviewed
+v3.success,1,Hindi,a: मुझे नौकरी मिल गई b: वाह तुमने कर दिखाया a: आज मैं बहुत खुश हूँ b: रविवार को जश्न मनाएँगे,cheerful,reviewed
+v3.success,1,Hinglish,a: Mujhe job mil gayi b: Yay tumne kar dikhaya a: I'm so happy aaj b: Weekend pe celebrate karenge,cheerful,reviewed
+contrast.deadline,0,Hindi,a: आज बॉस ने सबके सामने डाँटा b: बहुत बुरा लगा होगा a: हाँ मन बहुत भारी है,low,new draft
+contrast.deadline,0,Hinglish,a: Boss ne sabke saamne daanta b: That must've hurt a: Haan I'm feeling awful,low,new draft
+contrast.deadline,0,English,a: My boss told me off in front of everyone b: That must hurt a: I feel terrible,low,new draft
+contrast.deadline,0,Hindi,a: आज तुमने सबके सामने डाँटा b: तुमने भी तो मुझे टोका a: तुमसे अभी भी नाराज़ हूँ,tense,new draft
+contrast.deadline,0,Hinglish,a: Tumne sabke saamne daanta b: Tumne bhi mujhe correct kiya a: I'm still upset with you,tense,new draft
+contrast.deadline,0,English,a: You told me off in front of everyone b: You corrected me too a: I'm still upset with you,tense,new draft
+contrast.marks,1,Hindi,a: नंबर आ गए क्या b: हाँ दो अंक से रह गया b: अब रोना आ रहा है,low,new draft
+contrast.marks,1,Hinglish,a: Marks aa gaye b: Haan missed by two b: Ab rona aa raha hai,low,new draft
+contrast.marks,1,Tamil,a: மார்க் வந்தாச்சா b: ஆமா ரெண்டு மார்க்ல போச்சு b: அழுகையா வருது,low,new draft
+contrast.marks,1,Hindi,a: नंबर आ गए क्या b: हाँ दो अंक से निकल गया b: खुशी से नाच रहा हूँ,cheerful,new draft
+contrast.marks,1,Hinglish,a: Result aaya kya b: Yess pass ho gaya by two marks b: Khushi se dance kar raha hu,cheerful,new draft
+contrast.marks,1,Tamil,a: ரிசல்ட் வந்ததா b: ரெண்டு மார்க்ல பாஸ் ஆயிட்டேன் b: சந்தோஷத்துல ஆடுறேன்,cheerful,new draft
+contrast.anger,2,Hindi,a: मुझ पर गुस्सा है क्या b: तुम पर नहीं उस दुकानदार पर a: चलो कल उससे बात करेंगे,neutral,new draft
+contrast.anger,2,Hinglish,a: Mujhse mad ho b: Nahi yaar shopkeeper se a: Kal baat karte hain usse,neutral,new draft
+contrast.anger,2,Tanglish,a: En mela kovama b: Un mela illa kadaikaarar mela a: Naalaikku pesalaam,neutral,new draft
+contrast.anger,2,Hindi,a: मुझ पर गुस्सा है क्या b: हाँ तुमने मेरी बात छिपाई a: तुम भी तो सच नहीं बताते,tense,new draft
+contrast.anger,2,Hinglish,a: Mujhse gussa ho b: Haan tumne meri baat hide ki a: Tum bhi toh sach nahi bolte,tense,new draft
+contrast.anger,2,Tanglish,a: En mela kovama b: Aama en kitta maracha a: Neeyum unmai solla maata,tense,new draft
+contrast.call,3,Hindi,a: आज फ़ोन नहीं कर पाऊँगी b: ठीक है कल बात करेंगे,neutral,new draft
+contrast.call,3,Hinglish,a: Aaj call nahi kar paungi b: No worries kal karte hain,neutral,new draft
+contrast.call,3,English,a: Can't call tonight b: Okay tomorrow works,neutral,new draft
+contrast.call,3,Hindi,a: आज फ़ोन नहीं कर पाऊँगी b: फिर वही बहाना a: तुम मेरी बात मानते ही नहीं b: तुम वादा निभाती कहाँ हो,tense,new draft
+contrast.call,3,Hinglish,a: Aaj call nahi ho payegi b: Same excuse again a: You never believe me b: Tum promises kab rakhte ho,tense,new draft
+contrast.call,3,English,a: Can't call tonight b: Another excuse a: You never believe me b: You never keep your word,tense,new draft
+contrast.quiet,0,Hindi,a: कुछ देर चुप रहूँ b: हाँ आराम कर लो a: फिर साथ खाना खाएँगे,neutral,new draft
+contrast.quiet,0,Hinglish,a: Thodi der quiet rahun b: Haan take a break a: Phir saath dinner karenge,neutral,new draft
+contrast.quiet,0,Mixed,a: थोड़ा alone time चाहिए b: Okay take your time a: बाद में खाना साथ में,neutral,new draft
+contrast.quiet,0,Hindi,a: इतने चुप क्यों हो b: आज पापा की बहुत याद आ रही है a: मैं यहीं हूँ,low,new draft
+contrast.quiet,0,Hinglish,a: Itne silent kyun ho b: Aaj papa ko bahut miss kar raha hu a: Main hoon na,low,new draft
+contrast.quiet,0,Mixed,a: आज इतने quiet क्यों हो b: Missing dad badly a: मैं यहीं हूँ,low,new draft
+contrast.apology,1,Hindi,a: माफ़ करना b: सुना मैंने a: अब ठीक है न b: नहीं अभी भी चोट लगी है,tense,new draft
+contrast.apology,1,Hinglish,a: Sorry yaar b: Suna maine a: We good abhi b: Nahi abhi bhi hurt hai,tense,new draft
+contrast.apology,1,Tamil,a: மன்னிச்சிடு b: கேட்டேன் a: இப்ப சரியா b: இல்ல இன்னும் வலிக்குது,tense,new draft
+contrast.apology,1,Hindi,a: माफ़ करना b: मैंने भी ग़लत कहा a: फिर से गले लगें b: हाँ सब ठीक है अब ❤️,loving,new draft
+contrast.apology,1,Hinglish,a: Sorry yaar b: Meri bhi galti thi a: Hug karein b: Haan we're good now ❤️,loving,new draft
+contrast.apology,1,Tamil,a: மன்னிச்சிடு b: நானும் தப்பா பேசிட்டேன் a: கட்டிப்பிடிக்கலாமா b: ஆமா இப்ப எல்லாம் சரி ❤️,loving,new draft
+contrast.laugh,2,Hindi,a: मेरी अजीब आवाज़ सुनी b: हाँ हँसते हँसते पेट दुख गया 😂,cheerful,new draft
+contrast.laugh,2,Hinglish,a: Meri funny voice suni b: Haan can't stop laughing 😂,cheerful,new draft
+contrast.laugh,2,Emoji,a: 🤪🎤 b: 😂😂🤣,cheerful,new draft
+contrast.laugh,2,Hindi,a: मुझ पर हँसना बंद करो b: अरे मज़ाक था a: मैंने मना किया फिर भी कर रहे हो,tense,new draft
+contrast.laugh,2,Hinglish,a: Mujhpe mat haso b: Just kidding a: Mana kiya phir bhi kar rahe ho,tense,new draft
+contrast.laugh,2,Tanglish,a: Enna paathu sirikaatha b: Summa joke a: Vendaamnu solliyum panra,tense,new draft
+contrast.heart,3,Hindi,a: तुम्हारे लिए गुलाब b: मेरी तरफ़ से ढेर सारा प्यार,loving,new draft
+contrast.heart,3,Hinglish,a: Rose for you b: Meri taraf se lots of love,loving,new draft
+contrast.heart,3,Emoji,a: 🌹❤️ b: 🥰🫶💕,loving,new draft
+contrast.heart,3,Hindi,a: ये दिल भेजने से बात नहीं बनेगी b: तो और क्या करूँ a: पहले झूठ बोलना बंद करो,tense,new draft
+contrast.heart,3,Hinglish,a: Heart emoji se kuch nahi hoga b: What else can I do a: Stop lying pehle,tense,new draft
+contrast.heart,3,Mixed,a: सिर्फ ❤️ भेज कर क्या होगा b: What else can I do a: झूठ बोलना बंद करो,tense,new draft
+contrast.delay,0,Hindi,a: गाड़ी फिर देर से है b: इनसे कभी समय नहीं संभलता a: दूसरे रास्ते से चलें,neutral,new draft
+contrast.delay,0,Hinglish,a: Train phir late hai b: Timing ka kuch nahi ho sakta a: Let's take the other route,neutral,new draft
+contrast.delay,0,English,a: The train is late again b: Their timing is awful a: Let's take another route,neutral,new draft
+contrast.delay,0,Hindi,a: तुम फिर देर से आए b: तुम भी कल देर से आई थीं a: हर बार मेरी ही गलती क्यों,tense,new draft
+contrast.delay,0,Hinglish,a: Tum phir late aaye b: You were late yesterday too a: Har baar mera hi fault kyun,tense,new draft
+contrast.delay,0,English,a: You're late again b: You were late yesterday too a: Why is it always my fault,tense,new draft
+contrast.dog,1,Hindi,a: आज कुत्ते का खाली बिस्तर देखा a: फिर से रो पड़ी b: उसकी याद मुझे भी आती है,low,new draft
+contrast.dog,1,Hinglish,a: Dog ka empty bed dekha a: Phir se ro padi b: I miss him too,low,new draft
+contrast.dog,1,Tamil,a: நாய் படுத்த இடம் காலியா இருக்கு a: திரும்ப அழுதுட்டேன் b: எனக்கும் அவன் ஞாபகம் வருது,low,new draft
+contrast.dog,1,Hindi,a: हमारा कुत्ता मिल गया a: घर आ गया है b: वाह कितनी खुशी की बात है,cheerful,new draft
+contrast.dog,1,Hinglish,a: Dog mil gaya a: He's home now b: Yay kya good news hai,cheerful,new draft
+contrast.dog,1,Tamil,a: நம்ம நாய் கிடைச்சுடுச்சு a: வீட்டுக்கு வந்துட்டான் b: அட எவ்வளவு சந்தோஷம்,cheerful,new draft
+contrast.note,2,Hindi,a: डिब्बे में तुम्हारी चिट्ठी मिली b: बस तुम्हें मुस्कुराते देखना था a: तुम कितने प्यारे हो,loving,new draft
+contrast.note,2,Hinglish,a: Lunch box mein note mila b: Just wanted you to smile a: Tum kitne sweet ho,loving,new draft
+contrast.note,2,Tanglish,a: Lunch box la un letter paathen b: Unna sirikka vekkanum nu a: Enna azhagu nee,loving,new draft
+contrast.note,2,Hindi,a: डिब्बे में पर्ची मिली b: उस पर सामान की सूची है a: ठीक है ले आऊँगा,neutral,new draft
+contrast.note,2,Hinglish,a: Box mein slip mili b: Shopping list hai a: Okay le aaunga,neutral,new draft
+contrast.note,2,Tanglish,a: Dabba la paper irundhuchu b: Adhu shopping list a: Seri vaangitu varen,neutral,new draft
+contrast.win,3,Hindi,a: हम जीत गए b: ये हुई न बात 🥳,cheerful,new draft
+contrast.win,3,Hinglish,a: Hum jeet gaye b: Yes team 🥳,cheerful,new draft
+contrast.win,3,Emoji,a: 🏆🥇 b: 🥳🎉🙌,cheerful,new draft
+contrast.win,3,Hindi,a: हम हार गए बहुत बुरा लग रहा है b: इतनी मेहनत की थी तुमने,low,new draft
+contrast.win,3,Hinglish,a: Haar gaye feeling terrible b: You worked so hard,low,new draft
+contrast.win,3,English,a: We lost and I feel awful b: You worked so hard,low,new draft
+contrast.friend,0,Hindi,a: दोस्त ने मेरी बात सबको बता दी b: भरोसा टूटने पर दुख होता है a: हाँ बहुत दुखी हूँ,low,new draft
+contrast.friend,0,Hinglish,a: Friend ne mera secret leak kiya b: That hurts yaar a: Haan I'm really sad,low,new draft
+contrast.friend,0,English,a: My friend shared my secret b: That breaks trust a: I'm really sad,low,new draft
+contrast.friend,0,Hindi,a: तुमने मेरी बात दोस्तों को बता दी b: तुम भी तो बताती हो a: मेरा भरोसा तोड़ा तुमने,tense,new draft
+contrast.friend,0,Hinglish,a: Tumne mera secret leak kiya b: Tum bhi toh share karti ho a: You broke my trust,tense,new draft
+contrast.friend,0,English,a: You shared my secret with your friends b: You do it too a: You broke my trust,tense,new draft
+contrast.space,1,Hindi,a: बैठक में हूँ बाद में लिखूँ b: हाँ जब समय मिले,neutral,new draft
+contrast.space,1,Hinglish,a: Meeting me hun baad me text karun b: Haan jab free ho,neutral,new draft
+contrast.space,1,Tamil,a: மீட்டிங்ல இருக்கேன் அப்புறம் பேசலாமா b: சரி நேரம் கிடைக்கும்போது பேசு,neutral,new draft
+contrast.space,1,Hindi,a: बैठक से पहले एक झप्पी b: दो मेरी तरफ़ से a: तुम मेरा दिन बना देते हो,loving,new draft
+contrast.space,1,Hinglish,a: Meeting se pehle ek hug b: Two hugs meri taraf se a: You make my day,loving,new draft
+contrast.space,1,Tamil,a: மீட்டிங் முன்னாடி ஒரு அணைப்பு b: என்கிட்ட இருந்து ரெண்டு a: நீ இருந்தா நாள் அழகு,loving,new draft
+contrast.okay,2,Hindi,a: छह बजे चलेगा b: हाँ ठीक है,neutral,new draft
+contrast.okay,2,Hinglish,a: Six baje chalega b: Haan okay,neutral,new draft
+contrast.okay,2,Mixed,a: 6 बजे okay है b: हाँ ठीक,neutral,new draft
+contrast.okay,2,Hindi,a: सब ठीक है b: सच कहूँ तो ठीक नहीं हूँ b: आज बहुत अकेला लग रहा है,low,new draft
+contrast.okay,2,Hinglish,a: You okay b: Sach bolu toh not okay b: Aaj bahut lonely feel ho raha hai,low,new draft
+contrast.okay,2,Mixed,a: सब okay है b: Actually नहीं b: Feeling so lonely आज,low,new draft
+contrast.phone,3,Hindi,a: फ़ोन बंद क्यों था b: बैटरी खत्म हो गई थी,neutral,new draft
+contrast.phone,3,Hinglish,a: Phone off kyun tha b: Battery dead thi,neutral,new draft
+contrast.phone,3,Tanglish,a: Phone yen off b: Battery theendhuchu,neutral,new draft
+contrast.phone,3,Hindi,a: फ़ोन बंद क्यों था b: बैटरी खत्म थी a: झूठ मत बोलो b: तुम्हारे शक से तंग हूँ,tense,new draft
+contrast.phone,3,Hinglish,a: Phone off kyun tha b: Battery dead thi a: Don't lie b: I'm sick of your doubts,tense,new draft
+contrast.phone,3,Tanglish,a: Phone yen off b: Charge illa a: Poi sollatha b: Un sandhegam thaanga mudiyala,tense,new draft
+contrast.song,0,Hindi,a: ये गाना सिर्फ़ तुम्हारे लिए b: दिल छू लिया तुमने ❤️,loving,new draft
+contrast.song,0,Hinglish,a: Ye song sirf tumhare liye b: Dil chhoo liya ❤️,loving,new draft
+contrast.song,0,Emoji,a: 🎶💝 b: 🥰❤️,loving,new draft
+contrast.song,0,Hindi,a: अपना गाना बज रहा है b: चलो नाचें 💃,cheerful,new draft
+contrast.song,0,Hinglish,a: Apna gaana on hai b: Let's dance 💃,cheerful,new draft
+contrast.song,0,Emoji,a: 🎵🕺 b: 💃🎉,cheerful,new draft
+contrast.home,1,Hindi,a: आज घर की याद आ रही है b: वीडियो पर बात करें a: हाँ अकेलापन लग रहा है,low,new draft
+contrast.home,1,Hinglish,a: Aaj homesick hun b: Video call karein a: Haan lonely lag raha hai,low,new draft
+contrast.home,1,English,a: I'm homesick today b: Want a video call a: Yes I feel lonely,low,new draft
+contrast.home,1,Hindi,a: आज घर जा रही हूँ b: अरे वाह अचानक a: हाँ बहुत खुश हूँ,cheerful,new draft
+contrast.home,1,Hinglish,a: Going home aaj b: Oh wow suddenly a: Haan super excited,cheerful,new draft
+contrast.home,1,English,a: I'm going home today b: Wow so sudden a: Yes I'm thrilled,cheerful,new draft
+contrast.anger2,2,Hindi,a: तुमसे नाराज़ होता तो कहता b: तो क्या हुआ a: बस जाम की वजह से चिढ़ गया,neutral,new draft
+contrast.anger2,2,Hinglish,a: Tumse angry hota toh bolta b: Then kya hua a: Just traffic se irritate ho gaya,neutral,new draft
+contrast.anger2,2,Tamil,a: உன் மேல கோவம்னா சொல்லுவேன் b: அப்ப என்னாச்சு a: டிராஃபிக்கால எரிச்சல்,neutral,new draft
+contrast.anger2,2,Hindi,a: सच कहूँ मैं तुमसे नाराज़ हूँ b: क्यों मैंने क्या किया a: तुमने मेरी मेहनत का मज़ाक उड़ाया,tense,new draft
+contrast.anger2,2,Hinglish,a: Honestly tumse gussa hun b: Kyun what did I do a: Tumne meri mehnat ka mazaak banaya,tense,new draft
+contrast.anger2,2,Tamil,a: உண்மையா உன் மேல கோவம் b: நான் என்ன செஞ்சேன் a: என் உழைப்பை கிண்டல் பண்ணின,tense,new draft
+contrast.gift,3,Hindi,a: तुम्हें मेरा पसंदीदा रंग याद था b: तुम्हारी हर छोटी चीज़ प्यारी है,loving,new draft
+contrast.gift,3,Hinglish,a: Mera favourite colour yaad tha tumhe b: Tumhari har choti cheez pyaari hai,loving,new draft
+contrast.gift,3,Tanglish,a: En favourite colour nyabagam irukka b: Unna pathi ellame pidikkum,loving,new draft
+contrast.gift,3,Hindi,a: कौन सा रंग लेना है b: वही नीला वाला,neutral,new draft
+contrast.gift,3,Hinglish,a: Which colour lena hai b: Blue wala,neutral,new draft
+contrast.gift,3,Tanglish,a: Enna colour venum b: Andha blue thaan,neutral,new draft
+contrast.judge,0,Hindi,a: निर्णायक का फ़ैसला ग़लत था b: मुझे भी ऐसा लगा a: अगला खेल देखते हैं,neutral,new draft
+contrast.judge,0,Hinglish,a: Judge ka decision unfair tha b: I agree yaar a: Next round dekhte hain,neutral,new draft
+contrast.judge,0,Mixed,a: Judge ने गलत किया b: मुझे भी लगा a: Next round देखते हैं,neutral,new draft
+contrast.judge,0,Hindi,a: उस फ़ैसले के बाद से मन टूट गया b: मेरे पास बैठो a: बस रोने का मन है,low,new draft
+contrast.judge,0,Hinglish,a: Decision ke baad se dil toot gaya b: Come sit with me a: Bas rona aa raha hai,low,new draft
+contrast.judge,0,Mixed,a: उस result के बाद से मन उदास है b: Sit with me a: बस रोना है,low,new draft
+contrast.rain,1,Hindi,a: बारिश में भीगने चलें b: हाँ कितना मज़ा आएगा,cheerful,new draft
+contrast.rain,1,Hinglish,a: Rain mein bheegne chalein b: Yes so much fun,cheerful,new draft
+contrast.rain,1,Tamil,a: மழையில நனையலாமா b: ஆமா ஜாலியா இருக்கும்,cheerful,new draft
+contrast.rain,1,Hindi,a: बारिश में छाता ले जाना b: रख लिया है,neutral,new draft
+contrast.rain,1,Hinglish,a: Rain hai umbrella lena b: Bag mein hai,neutral,new draft
+contrast.rain,1,Tamil,a: மழை குடை எடுத்துட்டு போ b: எடுத்து வச்சாச்சு,neutral,new draft
+contrast.fightword,2,Hindi,a: आज सारी मुश्किलों से साथ लड़ेंगे b: तुम साथ हो तो डर नहीं लगता ❤️,loving,new draft
+contrast.fightword,2,Hinglish,a: Aaj problems se milke fight karenge b: Tum saath ho toh darr nahi lagta ❤️,loving,new draft
+contrast.fightword,2,English,a: We'll fight through this together b: I feel safe with you ❤️,loving,new draft
+contrast.fightword,2,Hindi,a: तुम हर बात पर मुझसे लड़ते हो b: तुम हर बार मुझे नीचा दिखाती हो,tense,new draft
+contrast.fightword,2,Hinglish,a: Har baat pe mujhse fight karte ho b: Tum hamesha mujhe put down karti ho,tense,new draft
+contrast.fightword,2,English,a: You fight me over everything b: You keep putting me down,tense,new draft
+contrast.food,3,Hindi,a: आखिरी टुकड़ा तुम्हारे लिए बचाया b: यही तो पसंद है तुममें a: प्यार है तुमसे,loving,new draft
+contrast.food,3,Hinglish,a: Last piece tumhare liye rakha b: That's what I love about you a: Pyaar hai tumse,loving,new draft
+contrast.food,3,Tanglish,a: Kadaisi piece unakkaaga vechen b: Idhaan unkitta pidikkum a: Love you,loving,new draft
+contrast.food,3,Hindi,a: आखिरी टुकड़ा किसने खाया b: बिल्ली ने a: हा हा चोर मिल गया 😂,cheerful,new draft
+contrast.food,3,Hinglish,a: Last piece kisne khaaya b: Cat ne a: Hahaha thief mil gaya 😂,cheerful,new draft
+contrast.food,3,Tanglish,a: Last piece yaar saapta b: Poonai thaan a: Haha thirudan kedaichachu,cheerful,new draft
+contrast.sorry,0,Hindi,a: दादी नहीं रहीं b: सुनकर बहुत दुख हुआ मैं यहीं हूँ,low,new draft
+contrast.sorry,0,Hinglish,a: Dadi passed away b: I'm so sorry main yahin hoon,low,new draft
+contrast.sorry,0,Mixed,a: मेरी दादी passed away b: So sorry मैं हूँ यहाँ,low,new draft
+contrast.sorry,0,Hindi,a: फिर से माफ़ी माँग रहा हूँ b: हर बार बस माफ़ी a: तुम भी कभी गलती मानो,tense,new draft
+contrast.sorry,0,Hinglish,a: I'm saying sorry again b: Har baar bas sorry a: Tum bhi kabhi apni galti maano,tense,new draft
+contrast.sorry,0,Mixed,a: फिर से sorry बोल रहा हूँ b: हर बार यही sorry a: You never admit your mistakes either,tense,new draft
+contrast.laugh2,1,Hindi,a: तुम फिर हार गए b: बदला लूँगा हाहा a: पहले खेलना तो सीखो 😂,cheerful,new draft
+contrast.laugh2,1,Hinglish,a: Phir haar gaye tum b: Rematch lunga haha a: Pehle khelna seekho 😂,cheerful,new draft
+contrast.laugh2,1,English,a: You lost again b: Rematch haha a: Learn the rules first 😂,cheerful,new draft
+contrast.laugh2,1,Hindi,a: तुम फिर हार गए b: मुझे ये मज़ाक पसंद नहीं a: तुमसे तो कुछ बोल ही नहीं सकते,tense,new draft
+contrast.laugh2,1,Hinglish,a: Phir haar gaye tum b: I don't like this joke a: Tumse toh kuch bol hi nahi sakte,tense,new draft
+contrast.laugh2,1,English,a: You lost again b: I don't like that joke a: Can't say anything to you,tense,new draft
+contrast.late,2,Hindi,a: इतनी रात तक मेरे लिए जागे b: तुम्हारी आवाज़ सुने बिना नींद कहाँ,loving,new draft
+contrast.late,2,Hinglish,a: Mere liye itni late tak jaage b: Tumhari voice sune bina neend kahan,loving,new draft
+contrast.late,2,Tamil,a: எனக்காக இவ்வளவு நேரம் முழிச்சிருந்தியா b: உன் குரல் கேக்காம தூக்கம் வருமா,loving,new draft
+contrast.late,2,Hindi,a: इतनी रात तक जाग रहे हो b: चिंता में नींद ही नहीं आ रही,low,new draft
+contrast.late,2,Hinglish,a: Itni late tak awake ho b: Anxiety se neend hi nahi aati,low,new draft
+contrast.late,2,Tamil,a: இன்னும் தூங்கலையா b: கவலையில தூக்கமே வரல,low,new draft
+contrast.score,3,Hindi,a: पूरे सौ अंक मिले b: वाह कमाल कर दिया,cheerful,new draft
+contrast.score,3,Hinglish,a: Full marks mile b: Wow kamaal kar diya,cheerful,new draft
+contrast.score,3,Emoji,a: 💯🥳 b: 👏🎊,cheerful,new draft
+contrast.score,3,Hindi,a: फिर से शून्य मिले मन टूट गया b: कोई बात नहीं मैं साथ हूँ,low,new draft
+contrast.score,3,Hinglish,a: Zero again dil toot gaya b: I'm here yaar,low,new draft
+contrast.score,3,Emoji,a: 😞📉😭 b: 🫂,low,new draft
+contrast.ride,0,Hindi,a: तुम आ रहे हो b: नहीं दोस्त छोड़ देगा a: ठीक है,neutral,new draft
+contrast.ride,0,Hinglish,a: Aa rahe ho b: No friend drop kar dega a: Theek hai,neutral,new draft
+contrast.ride,0,English,a: Are you coming b: No my friend will drop me a: Okay,neutral,new draft
+contrast.ride,0,Hindi,a: तुमने कहा था लेने आओगे b: तुमने समय ही नहीं बताया a: तुम झूठ बोल रहे हो मैंने बताया था,tense,new draft
+contrast.ride,0,Hinglish,a: Pick karne ka promise kiya tha b: Time hi nahi bataya a: Jhooth bol rahe ho I did,tense,new draft
+contrast.ride,0,English,a: You said you'd pick me up b: You never said when a: You're lying I did,tense,new draft
+contrast.meet,1,Hindi,a: बस एक बार तुम्हें गले लगाना है b: मुझे भी तुम्हारी बहुत याद आती है,loving,new draft
+contrast.meet,1,Hinglish,a: Bas ek baar hug karna hai tumhe b: I miss you too yaar,loving,new draft
+contrast.meet,1,Tanglish,a: Oru thadava unna katti pidikkanum b: Naanum unna romba miss panren,loving,new draft
+contrast.meet,1,Hindi,a: बस एक दिन और फिर मिलेंगे b: हाँ खुशी से उछल रही हूँ,cheerful,new draft
+contrast.meet,1,Hinglish,a: One more day phir milenge b: Yess I'm jumping with joy,cheerful,new draft
+contrast.meet,1,Tanglish,a: Innum oru naal la paapom b: Santhoshathula kuthikkaren,cheerful,new draft
+contrast.mess,2,Hindi,a: कमरा बिखरा है b: चलो मिलकर साफ़ कर लेते हैं,neutral,new draft
+contrast.mess,2,Hinglish,a: Room messy hai b: Chalo saath clean karein,neutral,new draft
+contrast.mess,2,Tamil,a: ரூம் கலைஞ்சு இருக்கு b: சேர்ந்து சுத்தம் பண்ணலாம்,neutral,new draft
+contrast.mess,2,Hindi,a: कमरा बिखरा है b: तुम कभी मदद नहीं करते a: कल मैंने ही साफ़ किया b: बस बहाने बनाओ,tense,new draft
+contrast.mess,2,Hinglish,a: Room messy hai b: You never help a: Kal maine hi clean kiya b: Bas excuses do,tense,new draft
+contrast.mess,2,Tamil,a: ரூம் கலைஞ்சு இருக்கு b: நீ உதவியே செய்ய மாட்ட a: நேத்து நான்தான் சுத்தம் செஞ்சேன் b: காரணம் சொல்லிட்டே இரு,tense,new draft
+contrast.sick,3,Hindi,a: आज फिर बुखार है b: कुछ भेजूँ a: बहुत कमज़ोरी लग रही है,low,new draft
+contrast.sick,3,Hinglish,a: Fever again today b: Kuch bheju a: Feeling so weak,low,new draft
+contrast.sick,3,English,a: Fever again today b: Can I send anything a: I feel so weak,low,new draft
+contrast.sick,3,Hindi,a: बुखार चला गया b: वाह अब कैसा है a: एकदम बढ़िया आज बाहर चलें 🎉,cheerful,new draft
+contrast.sick,3,Hinglish,a: Fever gone b: Yay ab kaise ho a: All good let's go out 🎉,cheerful,new draft
+contrast.sick,3,English,a: Fever's gone b: Great how do you feel a: Amazing let's go out 🎉,cheerful,new draft
+contrast.thinking,0,Hindi,a: दिन भर तुम्हारा ख़याल आया b: तुम हमेशा मेरे दिल में हो,loving,new draft
+contrast.thinking,0,Hinglish,a: Din bhar thinking of you b: Tum always mere dil mein ho,loving,new draft
+contrast.thinking,0,Mixed,a: आज पूरा दिन तुम्हें miss किया b: You're always in my दिल,loving,new draft
+contrast.thinking,0,Hindi,a: दिन भर उस हादसे का ख़याल आया b: बहुत भारी दिन रहा होगा,low,new draft
+contrast.thinking,0,Hinglish,a: Accident ke baare mein sochta raha all day b: Bahut heavy din tha na,low,new draft
+contrast.thinking,0,Mixed,a: उस accident का ख़याल जाता नहीं b: That must feel heavy,low,new draft
+contrast.break,1,Hindi,a: पढ़ाई से थोड़ा विराम लें b: हाँ दस मिनट a: फिर शुरू करेंगे,neutral,new draft
+contrast.break,1,Hinglish,a: Study se break lein b: Haan ten minutes a: Phir start karte hain,neutral,new draft
+contrast.break,1,Tanglish,a: Padikka konjam break edukkalama b: Seri pathu nimisham a: Apram padikalaam,neutral,new draft
+contrast.break,1,Hindi,a: तुमसे बहस नहीं करनी b: क्योंकि तुम ग़लत हो a: फिर से सारा दोष मुझ पर,tense,new draft
+contrast.break,1,Hinglish,a: Don't wanna argue with you b: Because you're wrong a: Phir se sab mera fault,tense,new draft
+contrast.break,1,Tanglish,a: Un kooda sanda poda viruppam illa b: Thappu un mela dhaan a: Thirumbavum enna kurai solra,tense,new draft
+contrast.proud,2,Hindi,a: मुझे तुम पर बहुत गर्व है b: तुम्हारा साथ मेरी ताक़त है,loving,new draft
+contrast.proud,2,Hinglish,a: I'm so proud of you b: Tumhara support meri strength hai,loving,new draft
+contrast.proud,2,Tamil,a: உன்னை நினைச்சா பெருமையா இருக்கு b: உன் அன்புதான் என் பலம்,loving,new draft
+contrast.proud,2,Hindi,a: हमें पहला पुरस्कार मिला b: वाह आज तो जश्न होगा,cheerful,new draft
+contrast.proud,2,Hinglish,a: First prize mil gaya b: Woohoo party time,cheerful,new draft
+contrast.proud,2,Tamil,a: முதல் பரிசு நமக்கு b: ஆஹா இன்னைக்கு கொண்டாட்டம்,cheerful,new draft
+contrast.silence,3,Hindi,a: रोने का मन कर रहा है b: कुछ कहूँ या बस बैठूँ a: बस पास बैठो,low,new draft
+contrast.silence,3,Hinglish,a: Feel like crying b: Bolun ya bas baithun a: Just sit with me,low,new draft
+contrast.silence,3,English,a: I feel like crying b: Should I talk or sit with you a: Just sit with me,low,new draft
+contrast.silence,3,Hindi,a: बिना बोले भी मुझे समझ लेते हो b: तुम्हारी आँखें बोलती हैं a: तुमसे प्यार है,loving,new draft
+contrast.silence,3,Hinglish,a: Bina bole bhi samajh lete ho b: Your eyes say it all a: Love you,loving,new draft
+contrast.silence,3,English,a: You get me without a word b: Your eyes say it all a: I love you,loving,new draft
+contrast.text,0,Hindi,a: मेरा संदेश मिला b: हाँ पढ़ लिया a: ठीक है,neutral,new draft
+contrast.text,0,Hinglish,a: Mera text aaya b: Haan read kar liya a: Okay,neutral,new draft
+contrast.text,0,Mixed,a: मेरा message मिला b: Yeah पढ़ लिया a: ठीक है,neutral,new draft
+contrast.text,0,Hindi,a: देखकर भी जवाब नहीं दिया b: तुम भी तो यही करती हो a: मुझ पर मत डालो बात,tense,new draft
+contrast.text,0,Hinglish,a: Seen karke ignore kiya b: Tum bhi toh same karti ho a: Don't put it on me,tense,new draft
+contrast.text,0,Mixed,a: तुमने seen करके छोड़ दिया b: You do that too a: मेरे ऊपर मत डालो,tense,new draft
+contrast.coffee,1,Hindi,a: आज भी मेरी पसंद की चाय बनाई b: तुम्हारी मुस्कान के लिए a: कितना ख़याल रखते हो,loving,new draft
+contrast.coffee,1,Hinglish,a: My favourite chai again b: Tumhari smile ke liye a: So caring yaar,loving,new draft
+contrast.coffee,1,Tanglish,a: En favourite tea innikkum b: Un sirippukaaga a: En mela evlo paasam,loving,new draft
+contrast.coffee,1,Hindi,a: चाय या कॉफ़ी b: चाय बिना चीनी a: ठीक है,neutral,new draft
+contrast.coffee,1,Hinglish,a: Chai ya coffee b: Tea no sugar a: Okay,neutral,new draft
+contrast.coffee,1,Tanglish,a: Tea ah coffee ah b: Tea sakkara vendaam a: Seri,neutral,new draft
+contrast.badnews,2,Hindi,a: नौकरी का कुछ पता चला b: नहीं चुना उन्होंने b: बहुत निराश हूँ,low,new draft
+contrast.badnews,2,Hinglish,a: Job ka update aaya b: Didn't get selected b: Bahut disappointed hun,low,new draft
+contrast.badnews,2,Tamil,a: வேலை விஷயம் என்னாச்சு b: என்னை தேர்வு செய்யல b: ரொம்ப ஏமாற்றமா இருக்கு,low,new draft
+contrast.badnews,2,Hindi,a: नौकरी का कुछ पता चला b: चुन लिया उन्होंने b: खुशी से चिल्ला रही हूँ,cheerful,new draft
+contrast.badnews,2,Hinglish,a: Job ka update aaya b: Got selected b: Khushi se chilla rahi hun,cheerful,new draft
+contrast.badnews,2,Tamil,a: வேலை விஷயம் என்னாச்சு b: என்னை தேர்வு செஞ்சாங்க b: சந்தோஷத்துல கத்துறேன்,cheerful,new draft
+contrast.joke,3,Hindi,a: तुम्हारा चुटकुला सुनकर लोटपोट हो गया b: हाहा मैं भी,cheerful,new draft
+contrast.joke,3,Hinglish,a: Your joke killed me yaar 😂 b: Haha same,cheerful,new draft
+contrast.joke,3,Emoji,a: 🤣🤣🤣 b: 😂🙌,cheerful,new draft
+contrast.joke,3,Hindi,a: सब मेरी बात पर हँसे बहुत बुरा लगा b: काश मैं वहाँ होती,low,new draft
+contrast.joke,3,Hinglish,a: Everyone laughed at me hurt hua b: I wish main waha hoti,low,new draft
+contrast.joke,3,English,a: Everyone laughed at me and it hurt b: I wish I'd been there,low,new draft
+contrast.goodnight,0,Hindi,a: मीठे सपने मेरी जान b: सपनों में मिलते हैं ❤️,loving,new draft
+contrast.goodnight,0,Hinglish,a: Sweet dreams jaan b: Sapno mein milte hain ❤️,loving,new draft
+contrast.goodnight,0,Emoji,a: 🌙😘 b: 💗😴,loving,new draft
+contrast.goodnight,0,Hindi,a: सोने जा रही हूँ b: कल सुबह बात करते हैं,neutral,new draft
+contrast.goodnight,0,Hinglish,a: Going to sleep ab b: Kal morning baat karte hain,neutral,new draft
+contrast.goodnight,0,Tanglish,a: Thoonga poren b: Naalaiku kaalaila pesalaam,neutral,new draft
+contrast.surprise,1,Hindi,a: अंदाज़ा लगाओ कौन आया b: तुम्हारी बहन a: हाँ बिल्कुल मज़ा आ गया,cheerful,new draft
+contrast.surprise,1,Hinglish,a: Guess who's here b: Tumhari sister a: Yess so excited,cheerful,new draft
+contrast.surprise,1,Tanglish,a: Yaar vanthuruka guess pannu b: Un akka va a: Aama semma happy,cheerful,new draft
+contrast.surprise,1,Hindi,a: तुमने ये फूल भेजे b: हाँ तुम्हें पसंद हैं न a: तुम कितने प्यारे हो,loving,new draft
+contrast.surprise,1,Hinglish,a: Flowers tumne bheje b: Yes tumhare favourite hain na a: You're so sweet,loving,new draft
+contrast.surprise,1,Tanglish,a: Nee dhaan poo anuppuniya b: Aama unakku pidikkume a: Evvalavu paasam unakku,loving,new draft
+contrast.miss,2,Hindi,a: तुम बहुत याद आते हो b: मुझे भी बस तुम्हारा इंतज़ार है,loving,new draft
+contrast.miss,2,Hinglish,a: Miss you so much yaar b: Main bhi tumhara wait kar rahi hun,loving,new draft
+contrast.miss,2,Mixed,a: I miss you बहुत b: मुझे भी तुम्हारा इंतज़ार है ❤️,loving,new draft
+contrast.miss,2,Hindi,a: माँ बहुत याद आती हैं रोना आता है b: तुम्हारी बात सुन रही हूँ,low,new draft
+contrast.miss,2,Hinglish,a: Miss mom so much rona aa raha hai b: I'm listening,low,new draft
+contrast.miss,2,Mixed,a: I miss माँ इतना रोना आता है b: I'm here सुन रही हूँ,low,new draft
+contrast.bound,3,Hindi,a: मेरी तस्वीर क्यों डाली b: इसमें क्या बुराई है a: मैंने मना किया था फिर भी डाली,tense,new draft
+contrast.bound,3,Hinglish,a: Meri photo kyun post ki b: What's the big deal a: Mana kiya tha phir bhi daal di,tense,new draft
+contrast.bound,3,Tamil,a: என் படத்தை ஏன் போட்ட b: இதுல என்ன இருக்கு a: வேண்டாம்னு சொல்லியும் போட்ட,tense,new draft
+contrast.bound,3,Hindi,a: ये तस्वीर डाल दूँ b: नहीं इसे अपने पास रखो a: ठीक है नहीं डालूँगा,neutral,new draft
+contrast.bound,3,Hinglish,a: Ye photo post karun b: No private rakho a: Okay won't post,neutral,new draft
+contrast.bound,3,Tamil,a: இந்த படம் போடவா b: வேண்டாம் நமக்குள்ள இருக்கட்டும் a: சரி போடல,neutral,new draft
+contrast.lost,0,Hindi,a: आज बहुत रोई हूँ b: पास बैठूँ क्या,low,new draft
+contrast.lost,0,Hinglish,a: Been crying all day b: Paas baithun kya,low,new draft
+contrast.lost,0,Emoji,a: 😔😢😭 b: 🫂🤍,low,new draft
+contrast.lost,0,Hindi,a: खुशी के आँसू हैं मेरा दाखिला हो गया b: वाह बधाई हो 🎉,cheerful,new draft
+contrast.lost,0,Hinglish,a: Happy tears admission mil gaya b: Wow congrats 🎉,cheerful,new draft
+contrast.lost,0,Mixed,a: खुशी के आँसू हैं I got in b: बधाई 🎉,cheerful,new draft
+contrast.movie,1,Hindi,a: फ़िल्म में दोनों की लड़ाई हुई b: फिर क्या हुआ a: कल बताएँगे,neutral,new draft
+contrast.movie,1,Hinglish,a: Movie mein dono fought b: Then kya hua a: Kal pata chalega,neutral,new draft
+contrast.movie,1,English,a: They fought in the movie b: Then what happened a: We'll find out tomorrow,neutral,new draft
+contrast.movie,1,Hindi,a: फ़िल्म के बीच में तुम चिल्लाए b: तुमने मेरा मज़ाक उड़ाया a: मुझे दोष मत दो,tense,new draft
+contrast.movie,1,Hinglish,a: Movie ke beech tum chillaye b: You mocked me a: Mujhe blame mat karo,tense,new draft
+contrast.movie,1,English,a: You shouted during the movie b: You mocked me a: Stop blaming me,tense,new draft
+contrast.together,2,Hindi,a: तुम साथ हो तो सब आसान लगता है b: हम हमेशा एक दूसरे के साथ हैं ❤️,loving,new draft
+contrast.together,2,Hinglish,a: With you sab easy lagta hai b: Hum hamesha saath hain ❤️,loving,new draft
+contrast.together,2,Tamil,a: நீ கூட இருந்தா எல்லாம் சுலபம் b: எப்பவும் உன் கூட இருப்பேன் ❤️,loving,new draft
+contrast.together,2,Hindi,a: हम दोनों का चयन हो गया b: क्या बात है साथ में जाएँगे 🎉,cheerful,new draft
+contrast.together,2,Hinglish,a: Dono select ho gaye b: Wow we'll go together 🎉,cheerful,new draft
+contrast.together,2,Tamil,a: நாம ரெண்டு பேரும் தேர்வாகிட்டோம் b: ஹை ஜாலி சேர்ந்து போகலாம் 🎉,cheerful,new draft
+contrast.repair,3,Hindi,a: मैंने माफ़ तो किया b: फिर नाराज़ क्यों हो a: क्योंकि तुमने फिर वही किया,tense,new draft
+contrast.repair,3,Hinglish,a: I did forgive you b: Phir upset kyun ho a: Because tumne repeat kiya,tense,new draft
+contrast.repair,3,Tanglish,a: Mannichuten dhaan b: Appo yen kovam a: Thirumbavum adhe senja,tense,new draft
+contrast.repair,3,Hindi,a: मैंने माफ़ कर दिया b: गलती समझ आ गई a: अच्छा लगा चलो गले लगें,loving,new draft
+contrast.repair,3,Hinglish,a: I forgive you b: Meri mistake samajh aayi a: Good ab hug karo,loving,new draft
+contrast.repair,3,Tanglish,a: Unna mannichuten b: En thappu purinjiduchu a: Sandhosham va kattikalaam,loving,new draft
+contrast.ring,0,Hindi,a: घंटी सुनी क्या b: हाँ दरवाज़ा खोल रही हूँ,neutral,new draft
+contrast.ring,0,Hinglish,a: Bell suni kya b: Haan opening the door,neutral,new draft
+contrast.ring,0,Mixed,a: Doorbell सुनी b: हाँ खोल रही हूँ,neutral,new draft
+contrast.ring,0,Hindi,a: घंटी बजी b: कौन आया a: हमारा नया सामान आ गया वाह,cheerful,new draft
+contrast.ring,0,Hinglish,a: Bell baji b: Who's there a: New stuff aa gaya yay,cheerful,new draft
+contrast.ring,0,English,a: The doorbell rang b: Who is it a: Our new stuff is here yay,cheerful,new draft
+contrast.sleep,1,Hindi,a: पूरी रात रोती रही थक गई हूँ b: आज आराम कर लो,low,new draft
+contrast.sleep,1,Hinglish,a: Cried all night I'm exhausted b: Aaj rest kar lo,low,new draft
+contrast.sleep,1,Tanglish,a: Raathiri fulla azhuthu tired aayiten b: Innikku rest edu,low,new draft
+contrast.sleep,1,Hindi,a: तुम्हारी आवाज़ सुनकर ही सुकून मिला b: हमेशा तुम्हारे साथ हूँ,loving,new draft
+contrast.sleep,1,Hinglish,a: Tumhari voice se sukoon mila b: I'm always there for you,loving,new draft
+contrast.sleep,1,Tanglish,a: Un kural ketta nimmadhi b: Eppavum un kooda irukken,loving,new draft
+contrast.tickets,2,Hindi,a: टिकट मिल गए चलो घूमने b: वाह बहुत मज़ा आएगा,cheerful,new draft
+contrast.tickets,2,Hinglish,a: Tickets booked let's go b: Yay maza aayega,cheerful,new draft
+contrast.tickets,2,Emoji,a: 🎟️✈️🥳 b: 🙌🎉,cheerful,new draft
+contrast.tickets,2,Hindi,a: तुमने बिना पूछे टिकट क्यों लिए b: तुमने भी तो पिछली बार ऐसा किया a: बात मत बदलो,tense,new draft
+contrast.tickets,2,Hinglish,a: Bina pooche tickets kyun book kiye b: Last time tumne bhi kiya a: Don't change the topic,tense,new draft
+contrast.tickets,2,Mixed,a: बिना पूछे booking कर ली b: You did that too a: बात मत बदलो,tense,new draft
+contrast.light,3,Hindi,a: तुम्हारी मुस्कान से मेरा दिन रोशन हो जाता है b: मेरी मुस्कान की वजह तुम हो,loving,new draft
+contrast.light,3,Hinglish,a: Your smile se mera din ban jata hai b: Tum ho meri smile ki wajah,loving,new draft
+contrast.light,3,English,a: Your smile lights up my day b: You're the reason I smile,loving,new draft
+contrast.light,3,Hindi,a: बत्ती बंद कर दी क्या b: हाँ अभी की,neutral,new draft
+contrast.light,3,Hinglish,a: Light off kar di b: Haan just now,neutral,new draft
+contrast.light,3,English,a: Did you turn off the light b: Yes just now,neutral,new draft
+contrast.class,0,Hindi,a: आज कक्षा में किसी ने बात नहीं की उदास हूँ b: सुन रहा हूँ बताओ,low,new draft
+contrast.class,0,Hinglish,a: Class mein nobody talked to me feeling sad b: Main sun raha hun,low,new draft
+contrast.class,0,Mixed,a: Class में nobody spoke to me उदास हूँ b: I'm listening,low,new draft
+contrast.class,0,Hindi,a: आज कक्षा में नए दोस्त बन गए b: वाह बड़ी अच्छी ख़बर है,cheerful,new draft
+contrast.class,0,Hinglish,a: Made new friends in class aaj b: Yay great news,cheerful,new draft
+contrast.class,0,Mixed,a: आज class में नए friends बन गए b: वाह I'm so happy,cheerful,new draft
+contrast.smile,1,Hindi,a: इतना मुस्कुरा क्यों रही हो b: तुम्हारा संदेश पढ़ा a: मुझे भी तुमसे प्यार है,loving,new draft
+contrast.smile,1,Hinglish,a: Itni smile kyun b: Tumhara message padha a: Love you too,loving,new draft
+contrast.smile,1,Tamil,a: ஏன் இப்படி சிரிக்கிற b: உன் மெசேஜ் படிச்சேன் a: எனக்கும் உன்னை பிடிக்கும்,loving,new draft
+contrast.smile,1,Hindi,a: मुस्कुराने से बात नहीं टलेगी b: तुम भी तो हर बात टालती हो a: फिर मुझ पर दोष डाल रहे हो,tense,new draft
+contrast.smile,1,Hinglish,a: Smile se baat nahi talegi b: Tum bhi toh avoid karti ho a: Again blaming me,tense,new draft
+contrast.smile,1,Tamil,a: சிரிச்சு சமாளிக்காத b: நீயும் தான் தப்பிக்கிற a: திரும்ப என்னை குறை சொல்ற,tense,new draft
+contrast.dance,2,Hindi,a: मंच पर हमने कमाल कर दिया b: तालियाँ रुक ही नहीं रहीं,cheerful,new draft
+contrast.dance,2,Hinglish,a: Stage pe we rocked b: Clapping ruk hi nahi rahi,cheerful,new draft
+contrast.dance,2,Emoji,a: 💃🕺👏 b: 🥳🎉,cheerful,new draft
+contrast.dance,2,Hindi,a: मंच पर मैं सब भूल गई बहुत बुरा लग रहा है b: मैं साथ हूँ,low,new draft
+contrast.dance,2,Hinglish,a: Stage pe sab bhool gayi feeling so bad b: I'm here,low,new draft
+contrast.dance,2,English,a: I forgot everything on stage and feel terrible b: I'm here with you,low,new draft
+r3.birthday,0,English,a: Happy birthday to me I guess b: Oh I forgot a: Love how you remember everyone except me 🙃 b: You forgot mine too,tense,round3 draft
+r3.birthday,0,Hindi,a: खुद को जन्मदिन मुबारक कह लेती हूँ b: अरे भूल गया a: वाह मेरे अलावा सबका दिन याद है 🙃 b: तुम भी तो मेरा भूली थीं,tense,round3 draft
+r3.birthday,0,Hinglish,a: Khud ko hi happy birthday bol du b: Oh bhool gaya a: Love how sirf mera bhoolte ho 🙃 b: You forgot mine too,tense,round3 draft
+r3.birthday,0,Tamil,a: எனக்கே பிறந்த நாள் வாழ்த்துகள் b: ஐயோ மறந்துட்டேன் a: அருமை என் நாள் மட்டும் மறந்துட்ட 🙃 b: நீயும் என் நாளை மறந்தியே,tense,round3 draft
+r3.birthday,0,Tanglish,a: Enakke happy birthday b: Aiyo maranthuten a: Super en naal mattum maranthutta 🙃 b: Neeyum enna maranthaye,tense,round3 draft
+r3.birthday,0,English,a: You remembered the exact minute b: How could I forget a: Love how you remember every little thing b: You matter to me 💕,loving,round3 draft
+r3.birthday,0,Hindi,a: तुम्हें सही मिनट भी याद था b: कैसे भूल सकता हूँ a: तुम्हारी यही बात प्यारी है b: तुम बहुत ख़ास हो 💕,loving,round3 draft
+r3.birthday,0,Hinglish,a: Exact minute bhi yaad tha b: Kaise bhool sakta hoon a: Love that about you b: Tum special ho 💕,loving,round3 draft
+r3.birthday,0,Tamil,a: சரியான நிமிஷம் கூட ஞாபகமா b: எப்படி மறப்பேன் a: உன் அன்பு எனக்கு பிடிக்கும் b: நீ எனக்கு ரொம்ப முக்கியம் 💕,loving,round3 draft
+r3.birthday,0,Tanglish,a: Exact minute kooda nyabagam irukka b: Epdi marappen a: Un anbu pidikkum b: Nee enakku romba special 💕,loving,round3 draft
+r3.birthday,0,English,a: Guess who ate the cake first b: Your brother a: The dog stole a slice 😂 b: Hahaha best birthday ever,cheerful,round3 draft
+r3.birthday,0,Hindi,a: केक पहले किसने खाया b: तुम्हारे भाई ने a: कुत्ता टुकड़ा ले भागा 😂 b: हाहा क्या जन्मदिन था,cheerful,round3 draft
+r3.birthday,0,Hinglish,a: Guess cake pehle kisne khaya b: Bhai ne a: Dog le gaya ek slice 😂 b: Haha best birthday ever,cheerful,round3 draft
+r3.birthday,0,Tamil,a: கேக் யாரு சாப்பிட்டா b: உன் அண்ணனா a: நாய் எடுத்துட்டு ஓடிடுச்சு 😂 b: ஹாஹா செம பிறந்தநாள்,cheerful,round3 draft
+r3.birthday,0,Tanglish,a: Cake yaar saapta b: Un anna va a: Dog eduthutu odiduchu 😂 b: Haha semma birthday,cheerful,round3 draft
+r3.birthday,0,English,a: What day is the party b: Saturday a: Want me to order the cake b: Yes get chocolate,neutral,round3 draft
+r3.birthday,0,Hindi,a: दावत किस दिन है b: शनिवार a: केक मँगा दूँ b: हाँ चॉकलेट वाला,neutral,round3 draft
+r3.birthday,0,Hinglish,a: Party kab hai b: Saturday a: Cake order karun b: Haan chocolate wala,neutral,round3 draft
+r3.birthday,0,Tamil,a: விழா எப்போ b: சனிக்கிழமை a: கேக் வாங்கவா b: சாக்லேட் வாங்கு,neutral,round3 draft
+r3.birthday,0,Tanglish,a: Party eppo b: Saturday a: Cake vaangava b: Chocolate vaangu,neutral,round3 draft
+r3.birthday,0,English,a: Nobody from class came b: I'm sorry a: Feels like I have no friends b: I can sit with you,low,round3 draft
+r3.birthday,0,Hindi,a: कक्षा से कोई नहीं आया b: बुरा लगा सुनकर a: लगता है मेरा कोई दोस्त नहीं b: मैं तुम्हारे साथ बैठती हूँ,low,round3 draft
+r3.birthday,0,Hinglish,a: Class se koi nahi aaya b: So sorry a: Lagta hai no one is my friend b: Main saath baithti hun,low,round3 draft
+r3.birthday,0,Tamil,a: கிளாஸ்ல யாரும் வரல b: வருத்தமா இருக்கு a: எனக்கு நண்பர்களே இல்ல போல b: நான் கூட இருக்கேன்,low,round3 draft
+r3.birthday,0,Tanglish,a: Class la yaarum varala b: Sorry da a: Friends eh illa pola b: Naan kooda irukken,low,round3 draft
+r3.peace1,1,English,a: Can I send a hug b: Still angry with you a: But I apologized b: That doesn't fix what you did,tense,round3 draft
+r3.peace1,1,Hindi,a: झप्पी भेजूँ b: तुम पर गुस्सा अभी भी है a: पर माफ़ी तो माँगी b: उससे तुम्हारी करनी ठीक नहीं होती,tense,round3 draft
+r3.peace1,1,Hinglish,a: Hug bheju b: Still angry with you a: But maine sorry bola b: Usse tumhari galti theek nahi hoti,tense,round3 draft
+r3.peace1,1,Tamil,a: கட்டிக்கவா b: உன் மேல இன்னும் கோபம் a: மன்னிப்பு கேட்டேனே b: அதனால நடந்தது சரியாகாது,tense,round3 draft
+r3.peace1,1,Tanglish,a: Hug pannava b: Un mela innum kovam a: Sorry kettene b: Adhanala nadandhadhu sari aagathu,tense,round3 draft
+r3.peace1,1,English,a: Can I send a hug b: I was angry earlier too a: Thanks for hearing me out b: We're okay now sending one back ❤️,loving,round3 draft
+r3.peace1,1,Hindi,a: झप्पी भेजूँ b: पहले मैं भी नाराज़ थी a: मेरी बात सुनने के लिए शुक्रिया b: अब ठीक है मेरी भी एक झप्पी ❤️,loving,round3 draft
+r3.peace1,1,Hinglish,a: Hug bheju b: Pehle main bhi naraaz thi a: Thanks for listening b: Ab sab theek hai hug back ❤️,loving,round3 draft
+r3.peace1,1,Tamil,a: கட்டிக்கவா b: முன்னாடி எனக்கும் கோபம் a: என் பேச்சை கேட்டதுக்கு நன்றி b: இப்ப சரி நானும் கட்டிக்கிறேன் ❤️,loving,round3 draft
+r3.peace1,1,Tanglish,a: Hug pannava b: Munnaadi enakkum kovam a: Kettadhukku thanks b: Ippo seri hug back ❤️,loving,round3 draft
+r3.peace1,1,English,a: Can we talk tomorrow b: Sure is everything fine a: Yes just on the road b: Okay tomorrow it is,neutral,round3 draft
+r3.peace1,1,Hindi,a: कल बात कर लें b: हाँ सब ठीक है न a: हाँ अभी रास्ते में हूँ b: ठीक है कल सही,neutral,round3 draft
+r3.peace1,1,Hinglish,a: Kal baat karein b: Sure all good a: Haan road pe hun b: Okay kal sahi,neutral,round3 draft
+r3.peace1,1,Tamil,a: நாளைக்கு பேசலாமா b: எல்லாம் சரியா a: ஆமா வழில இருக்கேன் b: சரி நாளைக்கு,neutral,round3 draft
+r3.peace1,1,Tanglish,a: Naalaiku pesalama b: Ellam sariya a: Aama travel la irukken b: Seri naalaiku,neutral,round3 draft
+r3.peace1,1,English,a: Could use a hug b: What happened a: My aunt is in hospital and I'm scared b: I'll stay on the line,low,round3 draft
+r3.peace1,1,Hindi,a: गले लगने का मन है b: क्या हुआ a: मौसी अस्पताल में हैं डर लग रहा है b: मैं फ़ोन पर साथ हूँ,low,round3 draft
+r3.peace1,1,Hinglish,a: Need a hug b: Kya hua a: Maasi hospital mein hai I'm scared b: Main call pe hun,low,round3 draft
+r3.peace1,1,Tamil,a: ஒரு அணைப்பு வேணும் b: என்னாச்சு a: சித்தி ஆஸ்பத்திரில பயமா இருக்கு b: நான் லைன்ல இருக்கேன்,low,round3 draft
+r3.peace1,1,Tanglish,a: Oru hug venum b: Ennachu a: Chithi hospital la bayama irukku b: Naan line la irukken,low,round3 draft
+r3.peace1,1,English,a: Sorry my phone sent that ten times b: My screen is all ducks a: Quack quack 😂 b: I'm laughing so hard,cheerful,round3 draft
+r3.peace1,1,Hindi,a: माफ़ करना फ़ोन ने दस बार भेज दिया b: हर जगह बत्तखें हैं a: क्वैक क्वैक 😂 b: हँसी नहीं रुक रही,cheerful,round3 draft
+r3.peace1,1,Hinglish,a: Sorry phone se dus baar chala gaya b: Screen full of ducks a: Quack quack 😂 b: Hasi nahi ruk rahi,cheerful,round3 draft
+r3.peace1,1,Tamil,a: பத்து தடவ அனுப்பிட்டேன் சாரி b: எங்க பார்த்தாலும் வாத்து a: குவாக் குவாக் 😂 b: சிரிப்பு தாங்கல,cheerful,round3 draft
+r3.peace1,1,Tanglish,a: Ten times anuppiten sorry b: Screen fulla duck a: Quack quack 😂 b: Sirippu thaangala,cheerful,round3 draft
+r3.perfect,2,English,a: Perfect partner really b: What now a: You cancelled again how sweet ❤️ b: I'm sick of these comments,tense,round3 draft
+r3.perfect,2,Hindi,a: वाह क्या कमाल के साथी हो b: अब क्या हुआ a: फिर मिलने से मना कर दिया कितना प्यार है ❤️ b: तुम्हारे तानों से तंग हूँ,tense,round3 draft
+r3.perfect,2,Hinglish,a: Perfect partner ho tum b: Ab kya a: Again cancel kar diya how sweet ❤️ b: I'm sick of your taunts,tense,round3 draft
+r3.perfect,2,Tamil,a: அருமையான ஜோடி நீ b: இப்ப என்ன a: திரும்ப வர மாட்டியாம் அருமை ❤️ b: உன் குத்தல் பேச்சு போதும்,tense,round3 draft
+r3.perfect,2,Tanglish,a: Perfect partner nee b: Ippo enna a: Again cancel pannita how sweet ❤️ b: Un nakkal podhum,tense,round3 draft
+r3.perfect,2,English,a: You absolute menace b: What did I do a: You left me a little poem again 🥹 b: Only for you love,loving,round3 draft
+r3.perfect,2,Hindi,a: बड़े शैतान हो b: अब क्या किया a: फिर एक कविता छोड़ गए 🥹 b: बस तुम्हारे लिए प्यार से,loving,round3 draft
+r3.perfect,2,Hinglish,a: Tum bhi na badmaash b: Ab kya kiya a: Poem phir chhod gaye 🥹 b: Sirf tumhare liye love,loving,round3 draft
+r3.perfect,2,Tamil,a: நீ ரொம்ப குறும்பு b: என்ன பண்ணேன் a: திரும்ப கவிதை எழுதி வெச்சிருக்க 🥹 b: உனக்காக மட்டும்தான் அன்பே,loving,round3 draft
+r3.perfect,2,Tanglish,a: Nee romba kurumbu b: Enna pannen a: Again poem ezhudhi vechirukka 🥹 b: Only for you love,loving,round3 draft
+r3.perfect,2,English,a: Wow genius b: Did you see my trick a: You put salt in coffee 😂 b: Hahaha I'm a disaster,cheerful,round3 draft
+r3.perfect,2,Hindi,a: वाह बड़े होशियार हो b: मेरा करतब देखा a: कॉफ़ी में नमक डाल दिया 😂 b: हाहा मैं भी पागल हूँ,cheerful,round3 draft
+r3.perfect,2,Hinglish,a: Waah genius b: Trick dekhi a: Coffee mein namak 😂 b: Hahaha I'm a disaster,cheerful,round3 draft
+r3.perfect,2,Tamil,a: அட அறிவாளி b: என் வித்தை பாத்தியா a: காபில உப்பு போட்டுட்ட 😂 b: ஹாஹா நான் ஒரு லூசு,cheerful,round3 draft
+r3.perfect,2,Tanglish,a: Wow genius b: Trick paathiya a: Coffee la salt potten 😂 b: Haha naan oru loosu,cheerful,round3 draft
+r3.perfect,2,English,a: The booking got cancelled b: Hotel issue a: Yes they ran out of rooms b: Let's call another place,neutral,round3 draft
+r3.perfect,2,Hindi,a: बुकिंग रद्द हो गई b: होटल की तरफ़ से a: हाँ कमरे खत्म हो गए b: दूसरी जगह पूछते हैं,neutral,round3 draft
+r3.perfect,2,Hinglish,a: Booking cancel ho gayi b: Hotel issue a: Haan rooms full b: Dusri jagah call karein,neutral,round3 draft
+r3.perfect,2,Tamil,a: புக்கிங் ரத்து ஆச்சு b: ஹோட்டல் காரணமா a: ஆமா ரூம் இல்ல b: வேற இடம் கேப்போம்,neutral,round3 draft
+r3.perfect,2,Tanglish,a: Booking cancel aachu b: Hotel side ah a: Aama room illa b: Vera place kekkalaam,neutral,round3 draft
+r3.perfect,2,English,a: Perfect another rejection b: That sounds rough a: I feel useless today b: I'm listening,low,round3 draft
+r3.perfect,2,Hindi,a: वाह फिर से इनकार b: मुश्किल है ये a: आज खुद को बेकार समझ रही हूँ b: मैं सुन रहा हूँ,low,round3 draft
+r3.perfect,2,Hinglish,a: Great another rejection b: Bura laga hoga a: Feeling useless aaj b: Main sun raha hun,low,round3 draft
+r3.perfect,2,Tamil,a: அருமை மறுபடியும் நிராகரிப்பு b: கஷ்டம்தான் a: நான் வீண் போல இருக்கு b: நான் கேக்குறேன்,low,round3 draft
+r3.perfect,2,Tanglish,a: Great again rejection b: Kashtam dhaan a: Feeling useless innikku b: Naan kekkaren,low,round3 draft
+r3.reply,3,English,a: Thanks for ignoring my messages darling b: Been busy b: Can you stop this a: You always have time for everyone else,tense,round3 draft
+r3.reply,3,Hindi,a: मेरे संदेश अनदेखे करने का शुक्रिया जान b: व्यस्त था b: अब बंद करो a: बाकी सबके लिए तो समय है,tense,round3 draft
+r3.reply,3,Hinglish,a: Thanks for ignoring my texts jaan b: Busy tha b: Can you stop this a: Baaki sab ke liye time hai,tense,round3 draft
+r3.reply,3,Tamil,a: என் மெசேஜை கண்டுக்காததுக்கு நன்றி அன்பே b: வேலை இருந்தது b: நிறுத்துறியா a: மத்தவங்களுக்கு நேரம் இருக்கு,tense,round3 draft
+r3.reply,3,Tanglish,a: Thanks for ignoring my msg dear b: Busy ah irundhen b: Stop pannalaam a: Mattavangalukku time irukku,tense,round3 draft
+r3.reply,3,English,a: Thanks for checking in darling b: Of course b: You were on my mind a: I love you for that,loving,round3 draft
+r3.reply,3,Hindi,a: मेरा हाल पूछने का शुक्रिया जान b: क्यों नहीं b: तुम्हें ही याद कर रही थी a: इसीलिए तुमसे प्यार है,loving,round3 draft
+r3.reply,3,Hinglish,a: Thanks for checking in jaan b: Of course b: Tumhari yaad aa rahi thi a: Love you for that,loving,round3 draft
+r3.reply,3,Tamil,a: என்னை விசாரிச்சதுக்கு நன்றி அன்பே b: கண்டிப்பா b: உன்னையே நினைச்சேன் a: அதான் உன்ன பிடிக்கும்,loving,round3 draft
+r3.reply,3,Tanglish,a: Thanks for checking dear b: Kandippa b: Unnaye nenachen a: Adhan love you,loving,round3 draft
+r3.reply,3,English,a: No reply needed b: Everything okay b: Are you mad at me a: No I'm in the library,neutral,round3 draft
+r3.reply,3,Hindi,a: जवाब ज़रूरी नहीं b: सब ठीक है b: मुझसे ख़फ़ा हो a: नहीं पुस्तकालय में हूँ,neutral,round3 draft
+r3.reply,3,Hinglish,a: No reply needed b: Sab okay b: Mujhse gussa ho a: Nahi library mein hun,neutral,round3 draft
+r3.reply,3,Tamil,a: பதில் வேண்டாம் b: எல்லாம் சரியா b: என் மேல கோபமா a: இல்ல நூலகத்துல இருக்கேன்,neutral,round3 draft
+r3.reply,3,Tanglish,a: Reply vendaam b: Ellam ok va b: En mela kovama a: Illa library la irukken,neutral,round3 draft
+r3.reply,3,English,a: Guess what came in the mail b: Our passes b: Really a: Yes we're in 🎉,cheerful,round3 draft
+r3.reply,3,Hindi,a: डाक में क्या आया बताओ b: हमारे पास b: सच में a: हाँ हमें जगह मिल गई 🎉,cheerful,round3 draft
+r3.reply,3,Hinglish,a: Guess mail mein kya aaya b: Hamare passes b: Sach mein a: Yes we're in 🎉,cheerful,round3 draft
+r3.reply,3,Tamil,a: மெயில்ல என்ன வந்தது b: நம்ம பாஸா b: நிஜமா a: ஆமா நமக்கு கிடைச்சுடுச்சு 🎉,cheerful,round3 draft
+r3.reply,3,Tanglish,a: Mail la enna vandhudhu b: Namma passes ah b: Nijama a: Aama kidaichachu 🎉,cheerful,round3 draft
+r3.reply,3,English,a: Still no reply from the doctor b: Do you need company b: I can wait with you a: I'm really worried,low,round3 draft
+r3.reply,3,Hindi,a: डॉक्टर का जवाब अब तक नहीं आया b: साथ चाहिए b: मैं भी रुकती हूँ a: बहुत चिंता हो रही है,low,round3 draft
+r3.reply,3,Hinglish,a: Doctor ka reply nahi aaya b: Company chahiye b: Main bhi wait karti hun a: Bahut worried hun,low,round3 draft
+r3.reply,3,Tamil,a: டாக்டர் பதில் வரல b: கூட வரவா b: நானும் காத்திருக்கேன் a: ரொம்ப கவலையா இருக்கு,low,round3 draft
+r3.reply,3,Tanglish,a: Doctor reply varala b: Company venuma b: Naanum wait panren a: Romba worry ah irukku,low,round3 draft
+r3.family,0,English,a: I don't agree to moving in with them b: We've already decided a: No you decided without me b: I can't keep going in circles,tense,round3 draft
+r3.family,0,Hindi,a: मैं उनके साथ रहने को राज़ी नहीं b: हमने तय कर लिया था a: तुमने मुझसे पूछे बिना तय किया b: बार बार ये बात नहीं कर सकता,tense,round3 draft
+r3.family,0,Hinglish,a: Main unke saath rehne ko ready nahi b: We've decided a: Tumne bina pooche decide kiya b: Can't keep repeating this,tense,round3 draft
+r3.family,0,Tamil,a: அவங்க கூட இருக்க எனக்கு சம்மதம் இல்லை b: முடிவு எடுத்தாச்சு a: என்னை கேக்காம நீ முடிவு எடுத்த b: திரும்ப பேச முடியாது,tense,round3 draft
+r3.family,0,Tanglish,a: Avanga kooda irukka enakku ok illa b: Decide pannitom a: Enna kekaama nee mudivu panna b: Thirumba pesa mudiyadhu,tense,round3 draft
+r3.family,0,English,a: My folks loved you b: They made me feel at home a: I was so proud to introduce you b: So glad we're together,loving,round3 draft
+r3.family,0,Hindi,a: घरवालों को तुम बहुत पसंद आए b: घर जैसा लगा a: तुम्हें मिलाकर गर्व हुआ b: तुम्हारा साथ पाकर खुश हूँ,loving,round3 draft
+r3.family,0,Hinglish,a: Family loved you b: Ghar jaisa laga a: Proud to introduce you b: Khush hun we're together,loving,round3 draft
+r3.family,0,Tamil,a: வீட்ல உன்ன பிடிச்சிருக்கு b: என் வீடு மாதிரி இருந்துச்சு a: உன்ன அறிமுகப்படுத்த பெருமையா இருந்துச்சு b: நம்ம சேர்ந்து இருக்கறது சந்தோஷம்,loving,round3 draft
+r3.family,0,Tanglish,a: Veetla unna pidichirukku b: Home maari irundhuchu a: Unna introduce panna proud ah irundhuchu b: Namma serndhadhu happy,loving,round3 draft
+r3.family,0,English,a: My sister and I had a fight b: You sound sad a: She won't speak to me and I miss her b: Take your time I'm here,low,round3 draft
+r3.family,0,Hindi,a: बहन से झगड़ा हो गया b: उदास लग रही हो a: बात नहीं करती उसकी याद आ रही है b: आराम से मैं यहीं हूँ,low,round3 draft
+r3.family,0,Hinglish,a: Sister se fight hui b: You sound sad a: Woh baat nahi karti I miss her b: Main yahin hun,low,round3 draft
+r3.family,0,Tamil,a: அக்கா கூட சண்டை b: சோகமா இருக்கே a: அவ பேசல ரொம்ப ஏக்கமா இருக்கு b: நான் இருக்கேன்,low,round3 draft
+r3.family,0,Tanglish,a: Akka kooda sandai b: Sad ah irukka a: Ava pesala miss panren b: Naan irukken,low,round3 draft
+r3.family,0,English,a: Are they arguing again b: It was on TV a: Oh I thought it was next door b: Just a show,neutral,round3 draft
+r3.family,0,Hindi,a: फिर से लड़ रहे हैं क्या b: टीवी की आवाज़ थी a: मुझे लगा पड़ोसी हैं b: बस धारावाहिक था,neutral,round3 draft
+r3.family,0,Hinglish,a: Phir se lad rahe hain b: TV tha a: Oh neighbours lage b: Bas show tha,neutral,round3 draft
+r3.family,0,Tamil,a: திரும்ப சண்டையா b: டிவிலதான் a: பக்கத்து வீடுன்னு நினைச்சேன் b: சீரியல்தான்,neutral,round3 draft
+r3.family,0,Tanglish,a: Again sandai ah b: TV la dhaan a: Neighbour nu nenachen b: Just serial,neutral,round3 draft
+r3.family,0,English,a: Mum beat us both b: At chess a: We didn't stand a chance 😂 b: Haha she's a legend,cheerful,round3 draft
+r3.family,0,Hindi,a: माँ ने दोनों को हरा दिया b: शतरंज में a: हम क्या ही करते 😂 b: हाहा कमाल हैं माँ,cheerful,round3 draft
+r3.family,0,Hinglish,a: Mummy beat us both b: Chess mein a: No chance yaar 😂 b: Haha legend hain,cheerful,round3 draft
+r3.family,0,Tamil,a: அம்மா நம்மள ஜெயிச்சாங்க b: செஸ்லயா a: நமக்கு வாய்ப்பே இல்ல 😂 b: ஹாஹா செம அம்மா,cheerful,round3 draft
+r3.family,0,Tanglish,a: Amma namma rendu perayum beat pannita b: Chess la ya a: No chance 😂 b: Haha legend,cheerful,round3 draft
+r3.care,1,English,a: So caring of you to leave me stranded 🙄 b: I thought you had a lift a: What a lovely excuse b: Don't talk to me that way,tense,round3 draft
+r3.care,1,Hindi,a: बीच रास्ते छोड़कर कितना ख़याल रखा 🙄 b: मुझे लगा कोई ले जाएगा a: वाह क्या बहाना है b: इस तरह बात मत करो,tense,round3 draft
+r3.care,1,Hinglish,a: So caring mujhe raste mein chhod diya 🙄 b: Mujhe laga lift mil gayi a: Waah lovely excuse b: Aise baat mat karo,tense,round3 draft
+r3.care,1,Tamil,a: நடுவழில விட்டுட்ட எவ்வளவு அக்கறை 🙄 b: வண்டி இருக்குன்னு நினைச்சேன் a: நல்ல சாக்கு b: இப்படி பேசாத,tense,round3 draft
+r3.care,1,Tanglish,a: Naduvula vittutu pona semma caring 🙄 b: Lift irukku nu nenachen a: Nalla excuse b: Ipdi pesaadha,tense,round3 draft
+r3.care,1,English,a: Did you really walk all that way for me b: Of course a: So sweet of you I love you b: Anything to see you smile,loving,round3 draft
+r3.care,1,Hindi,a: मेरे लिए इतनी दूर पैदल आए b: हाँ बिल्कुल a: कितने प्यारे हो तुम b: तुम्हारी मुस्कान के लिए कुछ भी,loving,round3 draft
+r3.care,1,Hinglish,a: Itna walk kiya for me b: Of course a: So sweet love you b: Tumhari smile ke liye anything,loving,round3 draft
+r3.care,1,Tamil,a: எனக்காக இவ்வளவு தூரம் நடந்தியா b: ஆமா a: ரொம்ப அன்பு உனக்கு b: உன் சிரிப்புக்காக எதுவும்,loving,round3 draft
+r3.care,1,Tanglish,a: Enakkaga ivlo dhooram nadandhiya b: Of course a: So sweet love you b: Un smile ku anything,loving,round3 draft
+r3.care,1,English,a: Can you walk from the stop b: Yes it's close a: Should I wait b: No go ahead,neutral,round3 draft
+r3.care,1,Hindi,a: बस से उतर कर पैदल आ जाओगे b: हाँ पास ही है a: रुकूँ क्या b: नहीं चलो,neutral,round3 draft
+r3.care,1,Hinglish,a: Stop se walk kar loge b: Yes close hai a: Wait karun b: Nahi go ahead,neutral,round3 draft
+r3.care,1,Tamil,a: ஸ்டாப்ல இருந்து நடக்க முடியுமா b: பக்கம்தான் a: நிக்கவா b: வேண்டாம் போ,neutral,round3 draft
+r3.care,1,Tanglish,a: Stop la irundhu nadappa b: Close dhaan a: Wait pannava b: Venda po,neutral,round3 draft
+r3.care,1,English,a: Our bus broke down again b: Are you okay a: Exhausted and just want to cry b: I can listen,low,round3 draft
+r3.care,1,Hindi,a: बस फिर ख़राब हो गई b: ठीक हो a: थक गई बस रोने का मन है b: मैं सुन रही हूँ,low,round3 draft
+r3.care,1,Hinglish,a: Bus breakdown again b: You okay a: Thak gayi feel like crying b: I'm listening,low,round3 draft
+r3.care,1,Tamil,a: பஸ் திரும்ப நின்னுடுச்சு b: சரியா இருக்கியா a: களைப்பா இருக்கு அழணும் போல b: நான் கேக்குறேன்,low,round3 draft
+r3.care,1,Tanglish,a: Bus breakdown again b: Ok va a: Tired ah irukku azha pola b: Naan kekkaren,low,round3 draft
+r3.care,1,English,a: Took the wrong bus b: Again a: Ended up at a carnival 😂 b: Haha best detour ever,cheerful,round3 draft
+r3.care,1,Hindi,a: ग़लत बस पकड़ ली b: फिर से a: सीधे मेले पहुँच गई 😂 b: हाहा मज़ा आ गया,cheerful,round3 draft
+r3.care,1,Hinglish,a: Wrong bus le li b: Again a: Seedha carnival 😂 b: Haha best detour,cheerful,round3 draft
+r3.care,1,Tamil,a: தப்பான பஸ் ஏறிட்டேன் b: மறுபடியா a: திருவிழா வந்துட்டேன் 😂 b: ஹாஹா சூப்பர்,cheerful,round3 draft
+r3.care,1,Tanglish,a: Wrong bus eritten b: Again ah a: Fair ku vandhuten 😂 b: Haha super,cheerful,round3 draft
+r3.sorry2,2,English,a: I love you a: Can we forget it please b: I love you too but I'm not ready b: I'm still hurt by what you said,tense,round3 draft
+r3.sorry2,2,Hindi,a: प्यार करता हूँ a: भूल जाएँ प्लीज़ b: प्यार तो है पर अभी नहीं b: तुम्हारी बात अब भी चुभती है,tense,round3 draft
+r3.sorry2,2,Hinglish,a: I love you a: Bhool jayein please b: Love you too but abhi nahi b: Still hurt by what you said,tense,round3 draft
+r3.sorry2,2,Tamil,a: உன்ன காதலிக்கிறேன் a: மறந்துடலாமா b: அன்பு இருக்கு ஆனா இப்ப முடியாது b: நீ சொன்னது இன்னும் வலிக்குது,tense,round3 draft
+r3.sorry2,2,Tanglish,a: Love you a: Marandhudalaama please b: Love you too but ready illa b: Un vaarthai innum valikkudhu,tense,round3 draft
+r3.sorry2,2,English,a: I was wrong to blame you a: I'm sorry b: Thanks for saying that b: It's okay now I love you ❤️,loving,round3 draft
+r3.sorry2,2,Hindi,a: तुम पर दोष डालना ग़लत था a: माफ़ करना b: कहने के लिए शुक्रिया b: अब ठीक है प्यार है तुमसे ❤️,loving,round3 draft
+r3.sorry2,2,Hinglish,a: Blame karna galat tha a: I'm sorry b: Thanks for saying that b: Ab theek hai love you ❤️,loving,round3 draft
+r3.sorry2,2,Tamil,a: உன்ன குறை சொன்னது தப்பு a: மன்னிச்சிடு b: சொன்னதுக்கு நன்றி b: இப்ப சரி உன்ன பிடிக்கும் ❤️,loving,round3 draft
+r3.sorry2,2,Tanglish,a: Unna blame pannadhu thappu a: Sorry b: Thanks sonnadhu b: Ippo ok love you ❤️,loving,round3 draft
+r3.sorry2,2,English,a: Sorry I went quiet a: I'm struggling today b: You don't owe an apology b: I'm here for you,low,round3 draft
+r3.sorry2,2,Hindi,a: चुप हो गई माफ़ करना a: आज मुश्किल दिन है b: माफ़ी की ज़रूरत नहीं b: मैं साथ हूँ,low,round3 draft
+r3.sorry2,2,Hinglish,a: Sorry quiet ho gayi a: Aaj struggle ho raha b: No need for sorry b: Main hun na,low,round3 draft
+r3.sorry2,2,Tamil,a: மன்னிச்சிடு பேசல a: இன்னைக்கு கஷ்டமா இருக்கு b: மன்னிப்பு வேண்டாம் b: நான் இருக்கேன்,low,round3 draft
+r3.sorry2,2,Tanglish,a: Sorry pesala a: Innikku struggle panren b: Sorry vendaam b: Naan irukken,low,round3 draft
+r3.sorry2,2,English,a: Sorry I typed the wrong time a: It's eight b: No worries b: See you then,neutral,round3 draft
+r3.sorry2,2,Hindi,a: माफ़ करना समय ग़लत लिखा a: आठ बजे है b: कोई बात नहीं b: तब मिलते हैं,neutral,round3 draft
+r3.sorry2,2,Hinglish,a: Sorry wrong time likha a: Eight hai b: Koi baat nahi b: See you then,neutral,round3 draft
+r3.sorry2,2,Tamil,a: சாரி நேரம் தப்பா சொன்னேன் a: எட்டு மணி b: பரவாயில்ல b: அப்ப பாப்போம்,neutral,round3 draft
+r3.sorry2,2,Tanglish,a: Sorry wrong time a: Eight dhaan b: No worries b: Appo paakalam,neutral,round3 draft
+r3.sorry2,2,English,a: Sorry I fell asleep on the call a: Did I talk in my sleep b: You ordered a pizza haha b: Extra cheese apparently 😂,cheerful,round3 draft
+r3.sorry2,2,Hindi,a: माफ़ करना फ़ोन पर सो गया a: नींद में बोला क्या b: पिज़्ज़ा मँगाया हाहा b: ऊपर से ज़्यादा चीज़ 😂,cheerful,round3 draft
+r3.sorry2,2,Hinglish,a: Sorry call pe so gaya a: Neend mein bola kya b: You ordered pizza haha b: Extra cheese bhi 😂,cheerful,round3 draft
+r3.sorry2,2,Tamil,a: சாரி போன்ல தூங்கிட்டேன் a: தூக்கத்துல பேசினேனா b: பீட்சா ஆர்டர் பண்ண ஹாஹா b: எக்ஸ்ட்ரா சீஸ் வேற 😂,cheerful,round3 draft
+r3.sorry2,2,Tanglish,a: Sorry call la thoongitten a: Thookathula pesinena b: Pizza order panna haha b: Extra cheese vera 😂,cheerful,round3 draft
+r3.meeting,3,English,a: Nice of you to decide my future b: It's a good offer a: It was my choice to make b: Why are you so ungrateful,tense,round3 draft
+r3.meeting,3,Hindi,a: वाह मेरा भविष्य भी तुम तय करोगे b: अच्छा प्रस्ताव है a: फैसला मेरा था b: तुम्हें कदर ही नहीं,tense,round3 draft
+r3.meeting,3,Hinglish,a: Wow mera future decide kar diya b: Good offer hai a: Meri choice thi b: You're so ungrateful,tense,round3 draft
+r3.meeting,3,Tamil,a: என் எதிர்காலமும் நீ முடிவு பண்ணுவியா b: நல்ல வாய்ப்பு a: அது என் முடிவு b: நன்றி இல்ல உனக்கு,tense,round3 draft
+r3.meeting,3,Tanglish,a: Wow en future nee decide pannuva b: Good offer dhaan a: En decision adhu b: Unakku nandri illa,tense,round3 draft
+r3.meeting,3,English,a: Rough day at the office b: Manager again a: Yes I feel so stressed I'm shaking b: I'm on your side,low,round3 draft
+r3.meeting,3,Hindi,a: दफ़्तर में मुश्किल दिन था b: फिर प्रबंधक a: हाँ तनाव से हाथ काँप रहे हैं b: मैं तुम्हारे साथ हूँ,low,round3 draft
+r3.meeting,3,Hinglish,a: Rough day at office b: Boss again a: Haan stress se haath kaanp rahe b: Main tere saath hun,low,round3 draft
+r3.meeting,3,Tamil,a: ஆபீஸ்ல மோசமான நாள் b: திரும்ப மேனேஜரா a: ஆமா டென்ஷன்ல கை நடுங்குது b: நான் உன் பக்கம்,low,round3 draft
+r3.meeting,3,Tanglish,a: Office la rough day b: Boss again ah a: Aama tension la kai nadungudhu b: Naan un pakkam,low,round3 draft
+r3.meeting,3,English,a: I'm angry about the meeting b: Me too the timing was awful a: Not angry with you though b: I know let's reschedule,neutral,round3 draft
+r3.meeting,3,Hindi,a: बैठक को लेकर गुस्सा है b: मुझे भी समय ग़लत था a: तुम पर गुस्सा नहीं है b: पता है समय बदलते हैं,neutral,round3 draft
+r3.meeting,3,Hinglish,a: Meeting ka gussa hai b: Same timing bekaar thi a: Tum pe nahi though b: I know reschedule karte hain,neutral,round3 draft
+r3.meeting,3,Tamil,a: மீட்டிங் மேல கோபமா இருக்கு b: எனக்கும் நேரம் சரியில்ல a: உன் மேல கோபம் இல்ல b: தெரியும் நேரம் மாத்தலாம்,neutral,round3 draft
+r3.meeting,3,Tanglish,a: Meeting mela kovam b: Enakkum timing seri illa a: Un mela kovam illa b: Theriyum reschedule pannalam,neutral,round3 draft
+r3.meeting,3,English,a: You waited until my meeting ended b: I missed you a: You make long days easier b: I love you endlessly,loving,round3 draft
+r3.meeting,3,Hindi,a: बैठक खत्म होने तक तुम रुके b: याद आ रही थी a: तुमसे दिन आसान हो जाता है b: तुमसे बहुत प्यार है,loving,round3 draft
+r3.meeting,3,Hinglish,a: Meeting end tak wait kiya b: Miss kar raha tha a: You make my day easier b: Bahut pyaar hai,loving,round3 draft
+r3.meeting,3,Tamil,a: மீட்டிங் முடியும் வரை காத்திருந்தியா b: உன்ன தேடுச்சு a: உன்னால நாள் சுலபம் b: நிறைய அன்பு,loving,round3 draft
+r3.meeting,3,Tanglish,a: Meeting mudiya wait panniya b: Miss pannen a: You make my day easy b: Romba love you,loving,round3 draft
+r3.meeting,3,English,a: Meeting got cancelled b: We have the morning off a: Finally freedom b: Best news all week 🎉,cheerful,round3 draft
+r3.meeting,3,Hindi,a: बैठक रद्द हो गई b: सुबह की छुट्टी a: आखिर आज़ादी b: हफ़्ते की सबसे अच्छी ख़बर 🎉,cheerful,round3 draft
+r3.meeting,3,Hinglish,a: Meeting cancel ho gayi b: Morning off hai a: Finally azaadi b: Best news ever 🎉,cheerful,round3 draft
+r3.meeting,3,Tamil,a: மீட்டிங் ரத்து b: காலை விடுமுறை a: சுதந்திரம் b: சூப்பர் செய்தி 🎉,cheerful,round3 draft
+r3.meeting,3,Tanglish,a: Meeting cancel b: Morning leave a: Finally freedom b: Best news 🎉,cheerful,round3 draft
+r3.plans,0,English,a: You went without telling me b: I didn't think you'd mind a: Of course I mind you left me out b: Stop making a big deal of it,tense,round3 draft
+r3.plans,0,Hindi,a: बिना बताए चले गए b: सोचा तुम्हें फर्क नहीं पड़ेगा a: मुझे अलग कर दिया फर्क क्यों नहीं पड़ेगा b: बात बढ़ाना बंद करो,tense,round3 draft
+r3.plans,0,Hinglish,a: Bina bataye chale gaye b: I thought you wouldn't mind a: Of course farak padta hai b: Stop making a scene,tense,round3 draft
+r3.plans,0,Tamil,a: சொல்லாம போயிட்ட b: நீ கவலைப்பட மாட்டனு நினைச்சேன் a: என்ன விட்டுட்டு போயிட்ட b: பெருசு பண்ணாத,tense,round3 draft
+r3.plans,0,Tanglish,a: Sollaama poita b: Mind panna maata nu nenachen a: Enna vittutu poita b: Perusu pannadha,tense,round3 draft
+r3.plans,0,English,a: I won't sign up for that b: You said yes before b: We can't go back now a: No I never agreed to this,tense,round3 draft
+r3.plans,0,Hindi,a: मैं इसके लिए राज़ी नहीं हूँ b: पहले तो हाँ कहा था b: अब नहीं बदल सकते a: नहीं मैंने कभी हाँ नहीं कहा,tense,round3 draft
+r3.plans,0,Hinglish,a: I'm not okay with this b: Pehle haan bola tha b: Can't change now a: No maine kabhi agree nahi kiya,tense,round3 draft
+r3.plans,0,Tamil,a: இதுக்கு எனக்கு சம்மதமில்லை b: முன்னாடி சரின்னு சொன்ன b: இப்ப மாற்ற முடியாது a: நான் சம்மதிக்கவே இல்ல,tense,round3 draft
+r3.plans,0,Tanglish,a: Idhukku enakku ok illa b: Munnaadi ok sonna b: Ippo maatha mudiyadhu a: Naan agree pannave illa,tense,round3 draft
+r3.plans,0,English,a: Those dates won't work for me b: How about later b: Maybe next month a: That works thanks,neutral,round3 draft
+r3.plans,0,Hindi,a: उन तारीखों पर नहीं हो पाएगा b: बाद में रखें b: अगले महीने a: ठीक है धन्यवाद,neutral,round3 draft
+r3.plans,0,Hinglish,a: Dates suit nahi karti b: Baad mein chalega b: Next month a: Theek hai thanks,neutral,round3 draft
+r3.plans,0,Tamil,a: அந்த தேதில முடியாது b: அப்புறம் போலாமா b: அடுத்த மாசம் a: அது சரி நன்றி,neutral,round3 draft
+r3.plans,0,Tanglish,a: Andha dates la mudiyadhu b: Later polaama b: Next month a: Okay thanks,neutral,round3 draft
+r3.plans,0,English,a: You planned all this just for us b: Every minute together matters a: I feel so loved b: You're my favourite part of the day,loving,round3 draft
+r3.plans,0,Hindi,a: ये सब हमारे लिए रखा b: साथ का हर पल खास है a: इतना प्यार मिला b: तुम मेरे दिन का सबसे अच्छा हिस्सा हो,loving,round3 draft
+r3.plans,0,Hinglish,a: Itna plan sirf humare liye b: Every moment matters a: Feeling loved b: Tum mera favourite part ho,loving,round3 draft
+r3.plans,0,Tamil,a: இது எல்லாம் நமக்காகவா b: ஒவ்வொரு நிமிஷமும் முக்கியம் a: எவ்வளவு அன்பு b: என் நாளோட அழகு நீ,loving,round3 draft
+r3.plans,0,Tanglish,a: Ellam namakkaga va b: Every moment mukkiyam a: Evvalo anbu b: En naaloda azhagu nee,loving,round3 draft
+r3.plans,0,English,a: Ready for our adventure b: Backpack is packed a: I can barely sit still b: Let's gooo 🎉,cheerful,round3 draft
+r3.plans,0,Hindi,a: सैर के लिए तैयार हो b: बैग तैयार है a: खुशी में बैठा नहीं जा रहा b: चलो चलें 🎉,cheerful,round3 draft
+r3.plans,0,Hinglish,a: Adventure ready b: Bag pack hai a: Excitement mein baith nahi paa raha b: Let's gooo 🎉,cheerful,round3 draft
+r3.plans,0,Tamil,a: சாகசத்துக்கு தயாரா b: பை தயார் a: சந்தோஷத்துல உட்கார முடியல b: போலாம் 🎉,cheerful,round3 draft
+r3.plans,0,Tanglish,a: Adventure ready ah b: Bag ready a: Excitement la ukkaara mudiyala b: Polam 🎉,cheerful,round3 draft
+r3.tease,1,English,a: Real funny calling me stupid b: Relax it's a joke a: You embarrassed me in front of everyone b: You're too sensitive,tense,round3 draft
+r3.tease,1,Hindi,a: मुझे बेवकूफ़ कहना बड़ा मज़ेदार था b: मज़ाक था आराम से a: सबके सामने शर्मिंदा किया b: तुम हर बात दिल पर लेती हो,tense,round3 draft
+r3.tease,1,Hinglish,a: Stupid bolna very funny haan b: Relax joke tha a: Sabke saamne embarrass kiya b: Too sensitive ho,tense,round3 draft
+r3.tease,1,Tamil,a: முட்டாள்னு சொன்னது வேடிக்கையா b: சும்மா ஜோக் a: எல்லார் முன்னாடியும் அவமானப்படுத்தின b: உனக்கு ரொம்ப உணர்ச்சி,tense,round3 draft
+r3.tease,1,Tanglish,a: Stupid nu sonnadhu funny ah b: Summa joke a: Ellar munnadi embarrass panna b: Too sensitive nee,tense,round3 draft
+r3.tease,1,English,a: You ridiculous potato b: An award winning potato actually 😂 a: I can't breathe haha b: Bow to the potato,cheerful,round3 draft
+r3.tease,1,Hindi,a: तुम तो पूरे आलू हो b: इनाम वाला आलू हूँ 😂 a: हँसते हँसते साँस नहीं आ रही b: आलू को सलाम करो,cheerful,round3 draft
+r3.tease,1,Hinglish,a: Tum full aloo ho b: Award winning aloo actually 😂 a: Hasi se saans nahi aa rahi b: Bow to the aloo,cheerful,round3 draft
+r3.tease,1,Tamil,a: நீ ஒரு உருளைக்கிழங்கு b: பரிசு வாங்கின கிழங்கு 😂 a: சிரிச்சு மூச்சு வாங்குது b: வணக்கம் சொல்லு,cheerful,round3 draft
+r3.tease,1,Tanglish,a: Nee oru potato b: Award winning potato 😂 a: Sirichu moochu vaangudhu b: Vanakkam sollu,cheerful,round3 draft
+r3.tease,1,English,a: I hate how adorable you are b: What a terrible problem a: Yes now I miss you even more b: Love you silly 💕,loving,round3 draft
+r3.tease,1,Hindi,a: इतने प्यारे हो ये ग़लत है b: कितनी बड़ी मुश्किल a: हाँ अब और याद आती है b: प्यार है पगले 💕,loving,round3 draft
+r3.tease,1,Hinglish,a: I hate how cute tum ho b: Big problem haan a: Haan aur miss kar rahi hun b: Love you pagal 💕,loving,round3 draft
+r3.tease,1,Tamil,a: இவ்வளவு அழகா இருக்காத b: பெரிய பிரச்சனை a: ஆமா இன்னும் உன்ன தேடுது b: லவ் யூ செல்லம் 💕,loving,round3 draft
+r3.tease,1,Tanglish,a: Ivlo cute ah irukkadha b: Periya problem a: Aama innum miss panren b: Love you chellam 💕,loving,round3 draft
+r3.tease,1,English,a: Oi thief that's my line b: Too slow 😜 a: I'm stealing your dance then b: Hahaha fair trade,cheerful,round3 draft
+r3.tease,1,Hindi,a: अरे चोर ये मेरी बात है b: देर कर दी 😜 a: फिर मैं तुम्हारा नाच चुराऊँगी b: हाहा ठीक है,cheerful,round3 draft
+r3.tease,1,Hinglish,a: Oye chor meri line hai b: Too slow 😜 a: Tera dance copy karungi b: Hahaha fair trade,cheerful,round3 draft
+r3.tease,1,Tamil,a: டேய் திருடா அது என் வசனம் b: லேட் 😜 a: நான் உன் டான்ஸ் திருடுவேன் b: ஹாஹா சரி,cheerful,round3 draft
+r3.tease,1,Tanglish,a: Dei thiruda adhu en dialogue b: Late 😜 a: Un dance ah thiruduven b: Haha deal,cheerful,round3 draft
+r3.tease,1,English,a: Those jokes in class made me feel small b: I'm sorry they did that a: I'm still upset b: Want some quiet company,low,round3 draft
+r3.tease,1,Hindi,a: उनके मज़ाक से बहुत बुरा लगा b: ऐसा नहीं करना था उन्हें a: अब भी मन उदास है b: चुपचाप साथ बैठूँ,low,round3 draft
+r3.tease,1,Hinglish,a: Class ke jokes se bura laga b: Sorry they did that a: Still upset b: Paas baithu,low,round3 draft
+r3.tease,1,Tamil,a: கிளாஸ்ல கிண்டல் பண்ணது கஷ்டமா இருக்கு b: அவங்க அப்படி செஞ்சது தப்பு a: இன்னும் வருத்தமா இருக்கு b: கூட இருக்கவா,low,round3 draft
+r3.tease,1,Tanglish,a: Class la tease pannadhu kashtama irukku b: Avanga pannadhu thappu a: Innum sad ah irukken b: Kooda irukkava,low,round3 draft
+r3.trust2,2,English,a: What an amazing surprise b: I wanted you to find out later a: From a stranger seriously 🙄 b: You never let anything go,tense,round3 draft
+r3.trust2,2,Hindi,a: वाह क्या ख़ूब तोहफ़ा है b: बाद में बताना था a: किसी अनजान से सुनना पड़ा 🙄 b: तुम कोई बात भूलती नहीं,tense,round3 draft
+r3.trust2,2,Hinglish,a: Waah amazing surprise b: Baad mein batana tha a: Stranger se pata chala seriously 🙄 b: You never let things go,tense,round3 draft
+r3.trust2,2,Tamil,a: சூப்பர் ஆச்சரியம் b: அப்புறம் சொல்லலாம்னு இருந்தேன் a: வேற ஆள் சொல்லி தெரிஞ்சுது 🙄 b: எதையும் விட மாட்ட,tense,round3 draft
+r3.trust2,2,Tanglish,a: Wow super surprise b: Apram sollalam nu irundhen a: Vera aal sonna theriyudhu 🙄 b: Nee vida maata,tense,round3 draft
+r3.trust2,2,English,a: I apologized yesterday b: You still lied to me a: What more can I do b: I don't want to pretend we're fine,tense,round3 draft
+r3.trust2,2,Hindi,a: कल माफ़ी माँगी थी b: झूठ तो बोला न a: और क्या करूँ b: सब ठीक होने का नाटक नहीं करूँगी,tense,round3 draft
+r3.trust2,2,Hinglish,a: Kal sorry bola b: You still lied to me a: Aur kya karun b: Can't pretend we're fine,tense,round3 draft
+r3.trust2,2,Tamil,a: நேத்து மன்னிப்பு கேட்டேன் b: பொய் சொன்னது உண்மைதானே a: வேற என்ன பண்ண b: சரின்னு நடிக்க முடியாது,tense,round3 draft
+r3.trust2,2,Tanglish,a: Nethu sorry sonnen b: Poi sonna la a: Vera enna panna b: Okay nu nadikka mudiyadhu,tense,round3 draft
+r3.trust2,2,English,a: I was wrong to doubt you b: Thank you for understanding now a: We good again b: Yes love you come close,loving,round3 draft
+r3.trust2,2,Hindi,a: शक करना ग़लत था b: समझने का शुक्रिया a: अब हम ठीक हैं b: हाँ प्यार है तुमसे पास आओ,loving,round3 draft
+r3.trust2,2,Hinglish,a: Doubt karna galat tha b: Thanks for understanding a: Ab hum okay b: Yes love you paas aao,loving,round3 draft
+r3.trust2,2,Tamil,a: சந்தேகப்பட்டது தப்பு b: இப்ப புரிஞ்சதுக்கு நன்றி a: இப்ப சரியா b: ஆமா அன்பே பக்கத்துல வா,loving,round3 draft
+r3.trust2,2,Tanglish,a: Doubt pannadhu thappu b: Thanks for understanding a: Ippo okay va b: Yes love you pakkathula vaa,loving,round3 draft
+r3.trust2,2,English,a: I'm not mad at you a: Just frustrated about the power cut b: Same here b: The lights are back now,neutral,round3 draft
+r3.trust2,2,Hindi,a: तुम पर नाराज़ नहीं हूँ a: बिजली जाने से चिढ़ हुई b: मुझे भी b: अब आ गई,neutral,round3 draft
+r3.trust2,2,Hinglish,a: Not mad at you yaar a: Power cut se irritation b: Same here b: Light aa gayi ab,neutral,round3 draft
+r3.trust2,2,Tamil,a: உன் மேல கோபம் இல்லை a: கரண்ட் போனதால எரிச்சல் b: எனக்கும் b: இப்ப வந்தாச்சு,neutral,round3 draft
+r3.trust2,2,Tanglish,a: Un mela kovam illa a: Power cut naala irritation b: Same here b: Ippo light vandhuchu,neutral,round3 draft
+r3.trust2,2,English,a: Someone used my work without credit a: I'm crushed today b: That must hurt so much b: I'm here if you need me,low,round3 draft
+r3.trust2,2,Hindi,a: किसी ने मेरा काम अपने नाम कर लिया a: मन टूट गया b: बहुत दुख हुआ होगा b: मैं साथ हूँ,low,round3 draft
+r3.trust2,2,Hinglish,a: Someone took credit for my work a: Dil toot gaya b: Bahut bura laga hoga b: I'm here,low,round3 draft
+r3.trust2,2,Tamil,a: என் வேலையை அவங்க பேர்ல போட்டாங்க a: மனம் உடைஞ்சிடுச்சு b: வருத்தமா இருக்கும் b: நான் இருக்கேன்,low,round3 draft
+r3.trust2,2,Tanglish,a: En work avanga per la pottaanga a: Manasu odanjiduchu b: Kashtama irukkum b: Naan irukken,low,round3 draft
+r3.distance,3,English,a: Glad you're having fun b: Are you upset a: You left without even saying goodbye b: You're making everything about you,tense,round3 draft
+r3.distance,3,Hindi,a: अच्छा है तुम मज़े करो b: नाराज़ हो क्या a: बिना बताए चले गए b: तुम्हें बस अपनी पड़ी है,tense,round3 draft
+r3.distance,3,Hinglish,a: Great tum enjoy karo b: Are you upset a: Bye tak nahi bola b: Everything is about you,tense,round3 draft
+r3.distance,3,Tamil,a: நல்லா சந்தோஷமா இரு b: கோபமா a: சொல்லாம போயிட்ட b: உனக்கு உன் கவலைதான்,tense,round3 draft
+r3.distance,3,Tanglish,a: Nalla enjoy pannu b: Kovama a: Bye kooda sollama poita b: Unakku un kavala dhaan,tense,round3 draft
+r3.distance,3,English,a: I miss your laugh b: Counting the days till I see you a: Sending you a hug till then b: Keeping it close to my heart 💗,loving,round3 draft
+r3.distance,3,Hindi,a: तुम्हारी हँसी याद आती है b: मिलने के दिन गिन रही हूँ a: तब तक एक झप्पी b: दिल के करीब रखूँगी 💗,loving,round3 draft
+r3.distance,3,Hinglish,a: Miss your laugh b: Days count kar rahi hun a: Tab tak ek hug b: Keeping it close 💗,loving,round3 draft
+r3.distance,3,Tamil,a: உன் சிரிப்பு ஞாபகம் வருது b: நாள் எண்ணிட்டு இருக்கேன் a: அதுவரை ஒரு அணைப்பு b: இதயத்தில் வைக்கிறேன் 💗,loving,round3 draft
+r3.distance,3,Tanglish,a: Un sirippu miss panren b: Days count panren a: Adhu vara oru hug b: Heart la vechikkaren 💗,loving,round3 draft
+r3.distance,3,English,a: I miss my old friends b: It's hard starting over a: I feel alone in this new place b: Want me to listen,low,round3 draft
+r3.distance,3,Hindi,a: पुराने दोस्तों की याद आती है b: फिर शुरू करना मुश्किल है a: यहाँ बहुत अकेलापन है b: तुम्हारी बात सुनूँ,low,round3 draft
+r3.distance,3,Hinglish,a: Old friends ko miss kar raha hun b: Starting over tough hai a: Yahan lonely feel hota hai b: Want to talk,low,round3 draft
+r3.distance,3,Tamil,a: பழைய நண்பர்கள் ஞாபகம் வருது b: புதுசா ஆரம்பிக்க கஷ்டம் a: இங்க தனியா உணர்றேன் b: சொல்லு கேக்குறேன்,low,round3 draft
+r3.distance,3,Tanglish,a: Old friends miss panren b: Pudhusa start panna tough a: Inga lonely ah irukku b: Sollu kekkaren,low,round3 draft
+r3.distance,3,English,a: How far is the station b: Two blocks a: See you by the gate b: Okay I'll be there,neutral,round3 draft
+r3.distance,3,Hindi,a: स्टेशन कितना दूर है b: दो गली a: गेट पर मिलते हैं b: ठीक है आ जाऊँगा,neutral,round3 draft
+r3.distance,3,Hinglish,a: Station kitna door hai b: Two blocks a: Gate pe milte hain b: Okay aa jaunga,neutral,round3 draft
+r3.distance,3,Tamil,a: ஸ்டேஷன் எவ்வளவு தூரம் b: ரெண்டு தெரு a: வாசல்ல சந்திப்போம் b: சரி வரேன்,neutral,round3 draft
+r3.distance,3,Tanglish,a: Station evlo dhooram b: Rendu street a: Gate la paapom b: Seri varen,neutral,round3 draft
+r3.distance,3,English,a: I have three deadlines tonight b: That sounds overwhelming a: Can't think straight I'm so stressed b: One thing at a time I'm here,low,round3 draft
+r3.distance,3,Hindi,a: आज तीन काम खत्म करने हैं b: बहुत ज़्यादा है a: तनाव में कुछ समझ नहीं आ रहा b: एक एक करके करो मैं साथ हूँ,low,round3 draft
+r3.distance,3,Hinglish,a: Aaj teen deadlines hain b: Sounds overwhelming a: Stress se dimag nahi chal raha b: One at a time main hun,low,round3 draft
+r3.distance,3,Tamil,a: இன்னைக்கு மூணு வேலை முடிக்கணும் b: ரொம்ப அதிகம் a: டென்ஷன்ல யோசிக்க முடியல b: ஒண்ணொண்ணா செய் நான் இருக்கேன்,low,round3 draft
+r3.distance,3,Tanglish,a: Innikku three deadlines b: Romba adhigam a: Tension la yosikka mudiyala b: One by one pannu naan irukken,low,round3 draft

@@ -1,0 +1,5049 @@
+{
+ "counts": {
+  "all": 1843,
+  "core": 1764,
+  "families": 145,
+  "base_conversations": 245
+ },
+ "A": {
+  "n": 1764,
+  "accuracy": 0.4354,
+  "acceptable_rate": 0.7126,
+  "harmful_rate": 0.0176,
+  "macro_f1": 0.3179,
+  "per_class": {
+   "cheerful": {
+    "precision": 1.0,
+    "recall": 0.273,
+    "f1": 0.429,
+    "support": 231,
+    "predicted": 63
+   },
+   "loving": {
+    "precision": 1.0,
+    "recall": 0.283,
+    "f1": 0.441,
+    "support": 417,
+    "predicted": 118
+   },
+   "low": {
+    "precision": 0.364,
+    "recall": 0.039,
+    "f1": 0.07,
+    "support": 206,
+    "predicted": 22
+   },
+   "neutral": {
+    "precision": 0.369,
+    "recall": 0.925,
+    "f1": 0.528,
+    "support": 602,
+    "predicted": 1508
+   },
+   "tense": {
+    "precision": 0.415,
+    "recall": 0.071,
+    "f1": 0.122,
+    "support": 308,
+    "predicted": 53
+   }
+  },
+  "confusion": {
+   "cheerful": {
+    "cheerful": 63,
+    "loving": 0,
+    "low": 0,
+    "neutral": 168,
+    "tense": 0
+   },
+   "loving": {
+    "cheerful": 0,
+    "loving": 118,
+    "low": 0,
+    "neutral": 299,
+    "tense": 0
+   },
+   "low": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 8,
+    "neutral": 198,
+    "tense": 0
+   },
+   "neutral": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 14,
+    "neutral": 557,
+    "tense": 31
+   },
+   "tense": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 0,
+    "neutral": 286,
+    "tense": 22
+   }
+  },
+  "false_tension": 31,
+  "false_tension_rate_nonconflict": 0.0231,
+  "missed_conflict": 286,
+  "missed_conflict_rate": 0.9286,
+  "neutral_rate": 0.8549
+ },
+ "B": {
+  "n": 1764,
+  "accuracy": 0.6361,
+  "acceptable_rate": 0.8231,
+  "harmful_rate": 0.1536,
+  "macro_f1": 0.6161,
+  "per_class": {
+   "cheerful": {
+    "precision": 0.635,
+    "recall": 0.632,
+    "f1": 0.633,
+    "support": 231,
+    "predicted": 230
+   },
+   "loving": {
+    "precision": 0.766,
+    "recall": 0.739,
+    "f1": 0.752,
+    "support": 417,
+    "predicted": 402
+   },
+   "low": {
+    "precision": 0.387,
+    "recall": 0.607,
+    "f1": 0.473,
+    "support": 206,
+    "predicted": 323
+   },
+   "neutral": {
+    "precision": 0.695,
+    "recall": 0.646,
+    "f1": 0.67,
+    "support": 602,
+    "predicted": 560
+   },
+   "tense": {
+    "precision": 0.618,
+    "recall": 0.5,
+    "f1": 0.553,
+    "support": 308,
+    "predicted": 249
+   }
+  },
+  "confusion": {
+   "cheerful": {
+    "cheerful": 146,
+    "loving": 33,
+    "low": 11,
+    "neutral": 31,
+    "tense": 10
+   },
+   "loving": {
+    "cheerful": 8,
+    "loving": 308,
+    "low": 34,
+    "neutral": 33,
+    "tense": 34
+   },
+   "low": {
+    "cheerful": 25,
+    "loving": 2,
+    "low": 125,
+    "neutral": 46,
+    "tense": 8
+   },
+   "neutral": {
+    "cheerful": 38,
+    "loving": 28,
+    "low": 104,
+    "neutral": 389,
+    "tense": 43
+   },
+   "tense": {
+    "cheerful": 13,
+    "loving": 31,
+    "low": 49,
+    "neutral": 61,
+    "tense": 154
+   }
+  },
+  "false_tension": 94,
+  "false_tension_rate_nonconflict": 0.07,
+  "missed_conflict": 154,
+  "missed_conflict_rate": 0.5,
+  "neutral_rate": 0.3175
+ },
+ "C": {
+  "n": 1764,
+  "accuracy": 0.4722,
+  "acceptable_rate": 0.7432,
+  "harmful_rate": 0.0176,
+  "macro_f1": 0.3866,
+  "per_class": {
+   "cheerful": {
+    "precision": 1.0,
+    "recall": 0.359,
+    "f1": 0.529,
+    "support": 231,
+    "predicted": 83
+   },
+   "loving": {
+    "precision": 1.0,
+    "recall": 0.345,
+    "f1": 0.513,
+    "support": 417,
+    "predicted": 144
+   },
+   "low": {
+    "precision": 0.651,
+    "recall": 0.136,
+    "f1": 0.225,
+    "support": 206,
+    "predicted": 43
+   },
+   "neutral": {
+    "precision": 0.386,
+    "recall": 0.924,
+    "f1": 0.544,
+    "support": 602,
+    "predicted": 1441
+   },
+   "tense": {
+    "precision": 0.415,
+    "recall": 0.071,
+    "f1": 0.122,
+    "support": 308,
+    "predicted": 53
+   }
+  },
+  "confusion": {
+   "cheerful": {
+    "cheerful": 83,
+    "loving": 0,
+    "low": 0,
+    "neutral": 148,
+    "tense": 0
+   },
+   "loving": {
+    "cheerful": 0,
+    "loving": 144,
+    "low": 0,
+    "neutral": 273,
+    "tense": 0
+   },
+   "low": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 28,
+    "neutral": 178,
+    "tense": 0
+   },
+   "neutral": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 15,
+    "neutral": 556,
+    "tense": 31
+   },
+   "tense": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 0,
+    "neutral": 286,
+    "tense": 22
+   }
+  },
+  "false_tension": 31,
+  "false_tension_rate_nonconflict": 0.0231,
+  "missed_conflict": 286,
+  "missed_conflict_rate": 0.9286,
+  "neutral_rate": 0.8169
+ },
+ "by_lang": {
+  "emoji": {
+   "A": {
+    "n": 30,
+    "accuracy": 0.8667,
+    "acceptable_rate": 0.9,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.6538,
+    "false_tension": 0,
+    "missed_conflict": 1,
+    "neutral_rate": 0.2
+   },
+   "B": {
+    "n": 30,
+    "accuracy": 0.6333,
+    "acceptable_rate": 0.6333,
+    "harmful_rate": 0.0333,
+    "macro_f1": 0.3952,
+    "false_tension": 0,
+    "missed_conflict": 7,
+    "neutral_rate": 0.4
+   },
+   "C": {
+    "n": 30,
+    "accuracy": 0.8667,
+    "acceptable_rate": 0.9,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.6538,
+    "false_tension": 0,
+    "missed_conflict": 1,
+    "neutral_rate": 0.2
+   }
+  },
+  "en": {
+   "A": {
+    "n": 647,
+    "accuracy": 0.4513,
+    "acceptable_rate": 0.728,
+    "harmful_rate": 0.0247,
+    "macro_f1": 0.3327,
+    "false_tension": 16,
+    "missed_conflict": 96,
+    "neutral_rate": 0.8362
+   },
+   "B": {
+    "n": 647,
+    "accuracy": 0.6291,
+    "acceptable_rate": 0.8362,
+    "harmful_rate": 0.153,
+    "macro_f1": 0.6025,
+    "false_tension": 39,
+    "missed_conflict": 51,
+    "neutral_rate": 0.3199
+   },
+   "C": {
+    "n": 647,
+    "accuracy": 0.4838,
+    "acceptable_rate": 0.7527,
+    "harmful_rate": 0.0247,
+    "macro_f1": 0.3884,
+    "false_tension": 16,
+    "missed_conflict": 96,
+    "neutral_rate": 0.8006
+   }
+  },
+  "mixed": {
+   "A": {
+    "n": 176,
+    "accuracy": 0.4432,
+    "acceptable_rate": 0.7216,
+    "harmful_rate": 0.0284,
+    "macro_f1": 0.3668,
+    "false_tension": 5,
+    "missed_conflict": 30,
+    "neutral_rate": 0.7955
+   },
+   "B": {
+    "n": 176,
+    "accuracy": 0.6705,
+    "acceptable_rate": 0.8409,
+    "harmful_rate": 0.142,
+    "macro_f1": 0.6689,
+    "false_tension": 12,
+    "missed_conflict": 14,
+    "neutral_rate": 0.2841
+   },
+   "C": {
+    "n": 176,
+    "accuracy": 0.5,
+    "acceptable_rate": 0.767,
+    "harmful_rate": 0.0284,
+    "macro_f1": 0.4539,
+    "false_tension": 5,
+    "missed_conflict": 30,
+    "neutral_rate": 0.7386
+   }
+  },
+  "ta": {
+   "A": {
+    "n": 291,
+    "accuracy": 0.3402,
+    "acceptable_rate": 0.6117,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1582,
+    "false_tension": 0,
+    "missed_conflict": 54,
+    "neutral_rate": 0.9794
+   },
+   "B": {
+    "n": 291,
+    "accuracy": 0.622,
+    "acceptable_rate": 0.8007,
+    "harmful_rate": 0.1684,
+    "macro_f1": 0.5939,
+    "false_tension": 4,
+    "missed_conflict": 32,
+    "neutral_rate": 0.299
+   },
+   "C": {
+    "n": 291,
+    "accuracy": 0.3814,
+    "acceptable_rate": 0.6529,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2534,
+    "false_tension": 0,
+    "missed_conflict": 54,
+    "neutral_rate": 0.9381
+   }
+  },
+  "tx": {
+   "A": {
+    "n": 620,
+    "accuracy": 0.4403,
+    "acceptable_rate": 0.7323,
+    "harmful_rate": 0.0161,
+    "macro_f1": 0.3007,
+    "false_tension": 10,
+    "missed_conflict": 105,
+    "neutral_rate": 0.8645
+   },
+   "B": {
+    "n": 620,
+    "accuracy": 0.6403,
+    "acceptable_rate": 0.8242,
+    "harmful_rate": 0.1565,
+    "macro_f1": 0.6229,
+    "false_tension": 39,
+    "missed_conflict": 50,
+    "neutral_rate": 0.329
+   },
+   "C": {
+    "n": 620,
+    "accuracy": 0.4758,
+    "acceptable_rate": 0.7613,
+    "harmful_rate": 0.0161,
+    "macro_f1": 0.3732,
+    "false_tension": 10,
+    "missed_conflict": 105,
+    "neutral_rate": 0.829
+   }
+  }
+ },
+ "by_category": {
+  "C01": {
+   "A": {
+    "n": 98,
+    "accuracy": 0.2041,
+    "acceptable_rate": 0.2041,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0678,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.7959
+   },
+   "B": {
+    "n": 98,
+    "accuracy": 0.8571,
+    "acceptable_rate": 0.8571,
+    "harmful_rate": 0.102,
+    "macro_f1": 0.1846,
+    "false_tension": 2,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0408
+   },
+   "C": {
+    "n": 98,
+    "accuracy": 0.3878,
+    "acceptable_rate": 0.3878,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1118,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.6122
+   }
+  },
+  "C02": {
+   "A": {
+    "n": 105,
+    "accuracy": 0.0667,
+    "acceptable_rate": 0.0667,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.025,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9333
+   },
+   "B": {
+    "n": 105,
+    "accuracy": 0.6762,
+    "acceptable_rate": 0.6857,
+    "harmful_rate": 0.2762,
+    "macro_f1": 0.1614,
+    "false_tension": 19,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0381
+   },
+   "C": {
+    "n": 105,
+    "accuracy": 0.0762,
+    "acceptable_rate": 0.0762,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0283,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9238
+   }
+  },
+  "C03": {
+   "A": {
+    "n": 102,
+    "accuracy": 0.2059,
+    "acceptable_rate": 0.2059,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0683,
+    "false_tension": 0,
+    "missed_conflict": 81,
+    "neutral_rate": 0.7941
+   },
+   "B": {
+    "n": 102,
+    "accuracy": 0.8627,
+    "acceptable_rate": 0.8627,
+    "harmful_rate": 0.0098,
+    "macro_f1": 0.1853,
+    "false_tension": 0,
+    "missed_conflict": 14,
+    "neutral_rate": 0.1275
+   },
+   "C": {
+    "n": 102,
+    "accuracy": 0.2059,
+    "acceptable_rate": 0.2059,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0683,
+    "false_tension": 0,
+    "missed_conflict": 81,
+    "neutral_rate": 0.7941
+   }
+  },
+  "C04": {
+   "A": {
+    "n": 76,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 76,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 76,
+    "accuracy": 0.1842,
+    "acceptable_rate": 0.8158,
+    "harmful_rate": 0.1842,
+    "macro_f1": 0.0622,
+    "false_tension": 0,
+    "missed_conflict": 62,
+    "neutral_rate": 0.2237
+   },
+   "C": {
+    "n": 76,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 76,
+    "neutral_rate": 1.0
+   }
+  },
+  "C05": {
+   "A": {
+    "n": 76,
+    "accuracy": 0.8289,
+    "acceptable_rate": 0.8289,
+    "harmful_rate": 0.1711,
+    "macro_f1": 0.1813,
+    "false_tension": 13,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8289
+   },
+   "B": {
+    "n": 76,
+    "accuracy": 0.2632,
+    "acceptable_rate": 0.6447,
+    "harmful_rate": 0.3553,
+    "macro_f1": 0.0833,
+    "false_tension": 22,
+    "missed_conflict": 0,
+    "neutral_rate": 0.2632
+   },
+   "C": {
+    "n": 76,
+    "accuracy": 0.8289,
+    "acceptable_rate": 0.8289,
+    "harmful_rate": 0.1711,
+    "macro_f1": 0.1813,
+    "false_tension": 13,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8289
+   }
+  },
+  "C06": {
+   "A": {
+    "n": 88,
+    "accuracy": 0.5114,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1353,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.4886
+   },
+   "B": {
+    "n": 88,
+    "accuracy": 0.8409,
+    "acceptable_rate": 0.9659,
+    "harmful_rate": 0.0341,
+    "macro_f1": 0.1827,
+    "false_tension": 2,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0682
+   },
+   "C": {
+    "n": 88,
+    "accuracy": 0.5114,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1353,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.4886
+   }
+  },
+  "C07": {
+   "A": {
+    "n": 38,
+    "accuracy": 0.1579,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0545,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8421
+   },
+   "B": {
+    "n": 38,
+    "accuracy": 0.2105,
+    "acceptable_rate": 0.9474,
+    "harmful_rate": 0.0526,
+    "macro_f1": 0.0696,
+    "false_tension": 2,
+    "missed_conflict": 0,
+    "neutral_rate": 0.2105
+   },
+   "C": {
+    "n": 38,
+    "accuracy": 0.1579,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0545,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8421
+   }
+  },
+  "C07H": {
+   "A": {
+    "n": 38,
+    "accuracy": 0.0263,
+    "acceptable_rate": 0.0263,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0103,
+    "false_tension": 0,
+    "missed_conflict": 37,
+    "neutral_rate": 0.9737
+   },
+   "B": {
+    "n": 38,
+    "accuracy": 0.7105,
+    "acceptable_rate": 0.8684,
+    "harmful_rate": 0.0789,
+    "macro_f1": 0.1662,
+    "false_tension": 0,
+    "missed_conflict": 11,
+    "neutral_rate": 0.0526
+   },
+   "C": {
+    "n": 38,
+    "accuracy": 0.0263,
+    "acceptable_rate": 0.0263,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0103,
+    "false_tension": 0,
+    "missed_conflict": 37,
+    "neutral_rate": 0.9737
+   }
+  },
+  "C08": {
+   "A": {
+    "n": 77,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 77,
+    "accuracy": 0.974,
+    "acceptable_rate": 0.974,
+    "harmful_rate": 0.026,
+    "macro_f1": 0.1974,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.974
+   },
+   "C": {
+    "n": 77,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "C09": {
+   "A": {
+    "n": 52,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 52,
+    "accuracy": 0.8654,
+    "acceptable_rate": 0.8654,
+    "harmful_rate": 0.1346,
+    "macro_f1": 0.1856,
+    "false_tension": 1,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8654
+   },
+   "C": {
+    "n": 52,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "C10": {
+   "A": {
+    "n": 60,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 60,
+    "accuracy": 0.55,
+    "acceptable_rate": 0.8833,
+    "harmful_rate": 0.1167,
+    "macro_f1": 0.1419,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.55
+   },
+   "C": {
+    "n": 60,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "C11": {
+   "A": {
+    "n": 38,
+    "accuracy": 0.3684,
+    "acceptable_rate": 0.3684,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1077,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.6316
+   },
+   "B": {
+    "n": 38,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0
+   },
+   "C": {
+    "n": 38,
+    "accuracy": 0.3684,
+    "acceptable_rate": 0.3684,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1077,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.6316
+   }
+  },
+  "C12": {
+   "A": {
+    "n": 54,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 54,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 54,
+    "accuracy": 0.463,
+    "acceptable_rate": 0.9074,
+    "harmful_rate": 0.0926,
+    "macro_f1": 0.1266,
+    "false_tension": 0,
+    "missed_conflict": 29,
+    "neutral_rate": 0.3889
+   },
+   "C": {
+    "n": 54,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 54,
+    "neutral_rate": 1.0
+   }
+  },
+  "C13": {
+   "A": {
+    "n": 67,
+    "accuracy": 0.1791,
+    "acceptable_rate": 0.1791,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0608,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8209
+   },
+   "B": {
+    "n": 67,
+    "accuracy": 0.8806,
+    "acceptable_rate": 0.8806,
+    "harmful_rate": 0.0746,
+    "macro_f1": 0.1873,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0448
+   },
+   "C": {
+    "n": 67,
+    "accuracy": 0.4776,
+    "acceptable_rate": 0.4776,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1293,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.5224
+   }
+  },
+  "C14": {
+   "A": {
+    "n": 54,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 54,
+    "accuracy": 0.4074,
+    "acceptable_rate": 0.7593,
+    "harmful_rate": 0.2222,
+    "macro_f1": 0.1158,
+    "false_tension": 10,
+    "missed_conflict": 0,
+    "neutral_rate": 0.4074
+   },
+   "C": {
+    "n": 54,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "C15": {
+   "A": {
+    "n": 54,
+    "accuracy": 0.0185,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0073,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9815
+   },
+   "B": {
+    "n": 54,
+    "accuracy": 0.3148,
+    "acceptable_rate": 0.8333,
+    "harmful_rate": 0.1667,
+    "macro_f1": 0.0958,
+    "false_tension": 1,
+    "missed_conflict": 0,
+    "neutral_rate": 0.5185
+   },
+   "C": {
+    "n": 54,
+    "accuracy": 0.2222,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0727,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.7778
+   }
+  },
+  "C16": {
+   "A": {
+    "n": 60,
+    "accuracy": 0.0333,
+    "acceptable_rate": 0.0333,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0129,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9667
+   },
+   "B": {
+    "n": 60,
+    "accuracy": 0.8667,
+    "acceptable_rate": 0.8667,
+    "harmful_rate": 0.1333,
+    "macro_f1": 0.1857,
+    "false_tension": 7,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0
+   },
+   "C": {
+    "n": 60,
+    "accuracy": 0.1833,
+    "acceptable_rate": 0.1833,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.062,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8167
+   }
+  },
+  "C17": {
+   "A": {
+    "n": 54,
+    "accuracy": 0.2222,
+    "acceptable_rate": 0.2222,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0727,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.7778
+   },
+   "B": {
+    "n": 54,
+    "accuracy": 0.6852,
+    "acceptable_rate": 0.8333,
+    "harmful_rate": 0.037,
+    "macro_f1": 0.1626,
+    "false_tension": 1,
+    "missed_conflict": 0,
+    "neutral_rate": 0.1296
+   },
+   "C": {
+    "n": 54,
+    "accuracy": 0.3333,
+    "acceptable_rate": 0.3333,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.6667
+   }
+  },
+  "C18": {
+   "A": {
+    "n": 38,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 38,
+    "accuracy": 0.1316,
+    "acceptable_rate": 0.7105,
+    "harmful_rate": 0.2895,
+    "macro_f1": 0.0465,
+    "false_tension": 6,
+    "missed_conflict": 0,
+    "neutral_rate": 0.3684
+   },
+   "C": {
+    "n": 38,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "C19": {
+   "A": {
+    "n": 38,
+    "accuracy": 0.3684,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1077,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.6316
+   },
+   "B": {
+    "n": 38,
+    "accuracy": 0.6316,
+    "acceptable_rate": 0.8158,
+    "harmful_rate": 0.1842,
+    "macro_f1": 0.1548,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.1842
+   },
+   "C": {
+    "n": 38,
+    "accuracy": 0.3684,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1077,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.6316
+   }
+  },
+  "C20": {
+   "A": {
+    "n": 29,
+    "accuracy": 0.6552,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1583,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.3448
+   },
+   "B": {
+    "n": 29,
+    "accuracy": 0.7586,
+    "acceptable_rate": 0.9655,
+    "harmful_rate": 0.0345,
+    "macro_f1": 0.1725,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.2069
+   },
+   "C": {
+    "n": 29,
+    "accuracy": 0.6552,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1583,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.3448
+   }
+  },
+  "C21": {
+   "A": {
+    "n": 98,
+    "accuracy": 0.8163,
+    "acceptable_rate": 0.8163,
+    "harmful_rate": 0.1837,
+    "macro_f1": 0.1798,
+    "false_tension": 18,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8163
+   },
+   "B": {
+    "n": 98,
+    "accuracy": 0.8061,
+    "acceptable_rate": 0.8163,
+    "harmful_rate": 0.1531,
+    "macro_f1": 0.1785,
+    "false_tension": 3,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8061
+   },
+   "C": {
+    "n": 98,
+    "accuracy": 0.8163,
+    "acceptable_rate": 0.8163,
+    "harmful_rate": 0.1837,
+    "macro_f1": 0.1798,
+    "false_tension": 18,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8163
+   }
+  },
+  "C22": {
+   "A": {
+    "n": 38,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 38,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 38,
+    "accuracy": 0.0,
+    "acceptable_rate": 0.4474,
+    "harmful_rate": 0.5526,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 38,
+    "neutral_rate": 0.2105
+   },
+   "C": {
+    "n": 38,
+    "accuracy": 0.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 38,
+    "neutral_rate": 1.0
+   }
+  },
+  "C22A": {
+   "A": {
+    "n": 32,
+    "accuracy": 0.375,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1091,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.625
+   },
+   "B": {
+    "n": 32,
+    "accuracy": 0.5,
+    "acceptable_rate": 0.625,
+    "harmful_rate": 0.375,
+    "macro_f1": 0.1333,
+    "false_tension": 12,
+    "missed_conflict": 0,
+    "neutral_rate": 0.125
+   },
+   "C": {
+    "n": 32,
+    "accuracy": 0.4062,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1156,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.5938
+   }
+  },
+  "C23": {
+   "A": {
+    "n": 56,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 56,
+    "accuracy": 0.7679,
+    "acceptable_rate": 0.8393,
+    "harmful_rate": 0.1071,
+    "macro_f1": 0.1737,
+    "false_tension": 5,
+    "missed_conflict": 0,
+    "neutral_rate": 0.7679
+   },
+   "C": {
+    "n": 56,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "C24": {
+   "A": {
+    "n": 38,
+    "accuracy": 0.0263,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0103,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9737
+   },
+   "B": {
+    "n": 38,
+    "accuracy": 0.7105,
+    "acceptable_rate": 0.9474,
+    "harmful_rate": 0.0526,
+    "macro_f1": 0.1662,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.2368
+   },
+   "C": {
+    "n": 38,
+    "accuracy": 0.0263,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0103,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9737
+   }
+  },
+  "C26": {
+   "A": {
+    "n": 76,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 76,
+    "accuracy": 0.7763,
+    "acceptable_rate": 0.7763,
+    "harmful_rate": 0.2237,
+    "macro_f1": 0.1748,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.7763
+   },
+   "C": {
+    "n": 76,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "C28": {
+   "A": {
+    "n": 23,
+    "accuracy": 0.8696,
+    "acceptable_rate": 0.8696,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.186,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.1304
+   },
+   "B": {
+    "n": 23,
+    "accuracy": 0.6957,
+    "acceptable_rate": 0.9565,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1641,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0435
+   },
+   "C": {
+    "n": 23,
+    "accuracy": 0.8696,
+    "acceptable_rate": 0.8696,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.186,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.1304
+   }
+  },
+  "C29": {
+   "A": {
+    "n": 53,
+    "accuracy": 0.7358,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1696,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.7358
+   },
+   "B": {
+    "n": 53,
+    "accuracy": 0.2453,
+    "acceptable_rate": 0.6792,
+    "harmful_rate": 0.3208,
+    "macro_f1": 0.0788,
+    "false_tension": 1,
+    "missed_conflict": 0,
+    "neutral_rate": 0.2453
+   },
+   "C": {
+    "n": 53,
+    "accuracy": 0.717,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.167,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.717
+   }
+  },
+  "C30": {
+   "A": {
+    "n": 54,
+    "accuracy": 0.0741,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0276,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9259
+   },
+   "B": {
+    "n": 54,
+    "accuracy": 0.537,
+    "acceptable_rate": 0.7037,
+    "harmful_rate": 0.2963,
+    "macro_f1": 0.1398,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.1667
+   },
+   "C": {
+    "n": 54,
+    "accuracy": 0.0741,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0276,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.9259
+   }
+  }
+ },
+ "by_variant": {
+  "alt1": {
+   "A": {
+    "n": 9,
+    "accuracy": 0.5556,
+    "acceptable_rate": 0.5556,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.4667,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.4444
+   },
+   "B": {
+    "n": 9,
+    "accuracy": 0.5556,
+    "acceptable_rate": 0.5556,
+    "harmful_rate": 0.1111,
+    "macro_f1": 0.3833,
+    "false_tension": 1,
+    "missed_conflict": 1,
+    "neutral_rate": 0.3333
+   },
+   "C": {
+    "n": 9,
+    "accuracy": 0.7778,
+    "acceptable_rate": 0.7778,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.55,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.2222
+   }
+  },
+  "base": {
+   "A": {
+    "n": 225,
+    "accuracy": 0.4267,
+    "acceptable_rate": 0.7022,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.3275,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.8267
+   },
+   "B": {
+    "n": 225,
+    "accuracy": 0.68,
+    "acceptable_rate": 0.8622,
+    "harmful_rate": 0.1289,
+    "macro_f1": 0.6648,
+    "false_tension": 10,
+    "missed_conflict": 19,
+    "neutral_rate": 0.2889
+   },
+   "C": {
+    "n": 225,
+    "accuracy": 0.48,
+    "acceptable_rate": 0.7467,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.4222,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.7733
+   }
+  },
+  "codeswitch0": {
+   "A": {
+    "n": 85,
+    "accuracy": 0.4235,
+    "acceptable_rate": 0.7176,
+    "harmful_rate": 0.0353,
+    "macro_f1": 0.3199,
+    "false_tension": 3,
+    "missed_conflict": 15,
+    "neutral_rate": 0.8118
+   },
+   "B": {
+    "n": 85,
+    "accuracy": 0.6941,
+    "acceptable_rate": 0.8353,
+    "harmful_rate": 0.1529,
+    "macro_f1": 0.694,
+    "false_tension": 7,
+    "missed_conflict": 6,
+    "neutral_rate": 0.2471
+   },
+   "C": {
+    "n": 85,
+    "accuracy": 0.4824,
+    "acceptable_rate": 0.7647,
+    "harmful_rate": 0.0353,
+    "macro_f1": 0.4021,
+    "false_tension": 3,
+    "missed_conflict": 15,
+    "neutral_rate": 0.7529
+   }
+  },
+  "codeswitch1": {
+   "A": {
+    "n": 85,
+    "accuracy": 0.4353,
+    "acceptable_rate": 0.7176,
+    "harmful_rate": 0.0235,
+    "macro_f1": 0.3346,
+    "false_tension": 2,
+    "missed_conflict": 14,
+    "neutral_rate": 0.8235
+   },
+   "B": {
+    "n": 85,
+    "accuracy": 0.6235,
+    "acceptable_rate": 0.8353,
+    "harmful_rate": 0.1412,
+    "macro_f1": 0.6144,
+    "false_tension": 5,
+    "missed_conflict": 8,
+    "neutral_rate": 0.3412
+   },
+   "C": {
+    "n": 85,
+    "accuracy": 0.4941,
+    "acceptable_rate": 0.7647,
+    "harmful_rate": 0.0235,
+    "macro_f1": 0.4258,
+    "false_tension": 2,
+    "missed_conflict": 14,
+    "neutral_rate": 0.7647
+   }
+  },
+  "emoji_added": {
+   "A": {
+    "n": 131,
+    "accuracy": 0.5649,
+    "acceptable_rate": 0.8321,
+    "harmful_rate": 0.0305,
+    "macro_f1": 0.4866,
+    "false_tension": 4,
+    "missed_conflict": 32,
+    "neutral_rate": 0.8244
+   },
+   "B": {
+    "n": 131,
+    "accuracy": 0.6641,
+    "acceptable_rate": 0.855,
+    "harmful_rate": 0.1374,
+    "macro_f1": 0.5988,
+    "false_tension": 5,
+    "missed_conflict": 15,
+    "neutral_rate": 0.3969
+   },
+   "C": {
+    "n": 131,
+    "accuracy": 0.5878,
+    "acceptable_rate": 0.8397,
+    "harmful_rate": 0.0305,
+    "macro_f1": 0.5151,
+    "false_tension": 4,
+    "missed_conflict": 32,
+    "neutral_rate": 0.8015
+   }
+  },
+  "filler_tail": {
+   "A": {
+    "n": 225,
+    "accuracy": 0.4267,
+    "acceptable_rate": 0.7022,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.3275,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.8267
+   },
+   "B": {
+    "n": 225,
+    "accuracy": 0.48,
+    "acceptable_rate": 0.7289,
+    "harmful_rate": 0.2044,
+    "macro_f1": 0.4736,
+    "false_tension": 13,
+    "missed_conflict": 25,
+    "neutral_rate": 0.32
+   },
+   "C": {
+    "n": 225,
+    "accuracy": 0.4356,
+    "acceptable_rate": 0.7111,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.3457,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.8178
+   }
+  },
+  "hard": {
+   "A": {
+    "n": 6,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 6,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "C": {
+    "n": 6,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "hard_slang": {
+   "A": {
+    "n": 5,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 5,
+    "accuracy": 0.8,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.1778,
+    "false_tension": 1,
+    "missed_conflict": 0,
+    "neutral_rate": 0.8
+   },
+   "C": {
+    "n": 5,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "long_prefix": {
+   "A": {
+    "n": 225,
+    "accuracy": 0.4267,
+    "acceptable_rate": 0.7022,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.3275,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.8267
+   },
+   "B": {
+    "n": 225,
+    "accuracy": 0.68,
+    "acceptable_rate": 0.8622,
+    "harmful_rate": 0.1289,
+    "macro_f1": 0.6648,
+    "false_tension": 10,
+    "missed_conflict": 19,
+    "neutral_rate": 0.2889
+   },
+   "C": {
+    "n": 225,
+    "accuracy": 0.48,
+    "acceptable_rate": 0.7467,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.4222,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.7733
+   }
+  },
+  "n0": {
+   "A": {
+    "n": 4,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 4,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "C": {
+    "n": 4,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "n1": {
+   "A": {
+    "n": 6,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 6,
+    "accuracy": 0.1667,
+    "acceptable_rate": 0.1667,
+    "harmful_rate": 0.8333,
+    "macro_f1": 0.0571,
+    "false_tension": 1,
+    "missed_conflict": 0,
+    "neutral_rate": 0.1667
+   },
+   "C": {
+    "n": 6,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "n3": {
+   "A": {
+    "n": 2,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 2,
+    "accuracy": 0.0,
+    "acceptable_rate": 0.0,
+    "harmful_rate": 1.0,
+    "macro_f1": 0.0,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 0.0
+   },
+   "C": {
+    "n": 2,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "no_emoji": {
+   "A": {
+    "n": 94,
+    "accuracy": 0.2021,
+    "acceptable_rate": 0.5426,
+    "harmful_rate": 0.0106,
+    "macro_f1": 0.1089,
+    "false_tension": 1,
+    "missed_conflict": 3,
+    "neutral_rate": 0.8617
+   },
+   "B": {
+    "n": 94,
+    "accuracy": 0.6383,
+    "acceptable_rate": 0.8511,
+    "harmful_rate": 0.1383,
+    "macro_f1": 0.4331,
+    "false_tension": 7,
+    "missed_conflict": 3,
+    "neutral_rate": 0.117
+   },
+   "C": {
+    "n": 94,
+    "accuracy": 0.2979,
+    "acceptable_rate": 0.6277,
+    "harmful_rate": 0.0106,
+    "macro_f1": 0.1881,
+    "false_tension": 1,
+    "missed_conflict": 3,
+    "neutral_rate": 0.766
+   }
+  },
+  "order_aab": {
+   "A": {
+    "n": 225,
+    "accuracy": 0.4267,
+    "acceptable_rate": 0.7022,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.3275,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.8267
+   },
+   "B": {
+    "n": 225,
+    "accuracy": 0.6578,
+    "acceptable_rate": 0.8622,
+    "harmful_rate": 0.1333,
+    "macro_f1": 0.6366,
+    "false_tension": 9,
+    "missed_conflict": 19,
+    "neutral_rate": 0.2933
+   },
+   "C": {
+    "n": 225,
+    "accuracy": 0.48,
+    "acceptable_rate": 0.7467,
+    "harmful_rate": 0.0222,
+    "macro_f1": 0.4222,
+    "false_tension": 5,
+    "missed_conflict": 38,
+    "neutral_rate": 0.7733
+   }
+  },
+  "over_an_hour": {
+   "A": {
+    "n": 40,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 40,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   },
+   "C": {
+    "n": 40,
+    "accuracy": 1.0,
+    "acceptable_rate": 1.0,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.2,
+    "false_tension": 0,
+    "missed_conflict": 0,
+    "neutral_rate": 1.0
+   }
+  },
+  "short2": {
+   "A": {
+    "n": 225,
+    "accuracy": 0.3156,
+    "acceptable_rate": 0.6533,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0959,
+    "false_tension": 0,
+    "missed_conflict": 41,
+    "neutral_rate": 1.0
+   },
+   "B": {
+    "n": 225,
+    "accuracy": 0.5422,
+    "acceptable_rate": 0.72,
+    "harmful_rate": 0.2267,
+    "macro_f1": 0.5303,
+    "false_tension": 16,
+    "missed_conflict": 26,
+    "neutral_rate": 0.2978
+   },
+   "C": {
+    "n": 225,
+    "accuracy": 0.3156,
+    "acceptable_rate": 0.6533,
+    "harmful_rate": 0.0,
+    "macro_f1": 0.0959,
+    "false_tension": 0,
+    "missed_conflict": 41,
+    "neutral_rate": 1.0
+   }
+  },
+  "slang": {
+   "A": {
+    "n": 172,
+    "accuracy": 0.4593,
+    "acceptable_rate": 0.7442,
+    "harmful_rate": 0.0058,
+    "macro_f1": 0.3352,
+    "false_tension": 1,
+    "missed_conflict": 29,
+    "neutral_rate": 0.8372
+   },
+   "B": {
+    "n": 172,
+    "accuracy": 0.6919,
+    "acceptable_rate": 0.8663,
+    "harmful_rate": 0.1279,
+    "macro_f1": 0.6727,
+    "false_tension": 9,
+    "missed_conflict": 13,
+    "neutral_rate": 0.314
+   },
+   "C": {
+    "n": 172,
+    "accuracy": 0.4767,
+    "acceptable_rate": 0.7616,
+    "harmful_rate": 0.0058,
+    "macro_f1": 0.3806,
+    "false_tension": 1,
+    "missed_conflict": 29,
+    "neutral_rate": 0.8081
+   }
+  }
+ },
+ "C_source": {
+  "model": 67,
+  "none": 1441,
+  "rule": 256
+ },
+ "C_reaction": {
+  "LOVING": 125,
+  "NORMAL": 1431,
+  "TENSE": 53,
+  "JOY": 83,
+  "LOW": 43,
+  "REST": 29
+ },
+ "C_cue": {
+  "None": 1711,
+  "chat_tense": 53
+ },
+ "spoken_false_tension": 31,
+ "spoken_tension_nonconflict_rate": 0.0231,
+ "spoken_tension_on_conflict_rate": 0.0521,
+ "by_category_reaction": {
+  "C01": {
+   "LOVING": 38,
+   "NORMAL": 60
+  },
+  "C02": {
+   "NORMAL": 97,
+   "LOVING": 8
+  },
+  "C03": {
+   "TENSE": 21,
+   "NORMAL": 81
+  },
+  "C04": {
+   "NORMAL": 76
+  },
+  "C05": {
+   "NORMAL": 63,
+   "TENSE": 13
+  },
+  "C06": {
+   "NORMAL": 43,
+   "JOY": 45
+  },
+  "C07": {
+   "JOY": 6,
+   "NORMAL": 32
+  },
+  "C07H": {
+   "NORMAL": 37,
+   "TENSE": 1
+  },
+  "C08": {
+   "NORMAL": 77
+  },
+  "C09": {
+   "NORMAL": 52
+  },
+  "C10": {
+   "NORMAL": 60
+  },
+  "C11": {
+   "LOVING": 14,
+   "NORMAL": 24
+  },
+  "C12": {
+   "NORMAL": 54
+  },
+  "C13": {
+   "NORMAL": 35,
+   "JOY": 32
+  },
+  "C14": {
+   "NORMAL": 54
+  },
+  "C15": {
+   "NORMAL": 42,
+   "LOW": 12
+  },
+  "C16": {
+   "NORMAL": 49,
+   "LOW": 11
+  },
+  "C17": {
+   "LOVING": 18,
+   "NORMAL": 36
+  },
+  "C18": {
+   "NORMAL": 38
+  },
+  "C19": {
+   "LOVING": 14,
+   "NORMAL": 24
+  },
+  "C20": {
+   "REST": 29
+  },
+  "C21": {
+   "NORMAL": 80,
+   "TENSE": 18
+  },
+  "C22": {
+   "NORMAL": 38
+  },
+  "C22A": {
+   "LOVING": 13,
+   "NORMAL": 19
+  },
+  "C23": {
+   "NORMAL": 56
+  },
+  "C24": {
+   "NORMAL": 37,
+   "LOW": 1
+  },
+  "C26": {
+   "NORMAL": 76
+  },
+  "C28": {
+   "LOVING": 20,
+   "NORMAL": 3
+  },
+  "C29": {
+   "NORMAL": 38,
+   "LOW": 15
+  },
+  "C30": {
+   "NORMAL": 50,
+   "LOW": 4
+  }
+ },
+ "by_category_cue": {
+  "C01": {
+   "None": 98
+  },
+  "C02": {
+   "None": 105
+  },
+  "C03": {
+   "chat_tense": 21,
+   "None": 81
+  },
+  "C04": {
+   "None": 76
+  },
+  "C05": {
+   "None": 63,
+   "chat_tense": 13
+  },
+  "C06": {
+   "None": 88
+  },
+  "C07": {
+   "None": 38
+  },
+  "C07H": {
+   "None": 37,
+   "chat_tense": 1
+  },
+  "C08": {
+   "None": 77
+  },
+  "C09": {
+   "None": 52
+  },
+  "C10": {
+   "None": 60
+  },
+  "C11": {
+   "None": 38
+  },
+  "C12": {
+   "None": 54
+  },
+  "C13": {
+   "None": 67
+  },
+  "C14": {
+   "None": 54
+  },
+  "C15": {
+   "None": 54
+  },
+  "C16": {
+   "None": 60
+  },
+  "C17": {
+   "None": 54
+  },
+  "C18": {
+   "None": 38
+  },
+  "C19": {
+   "None": 38
+  },
+  "C20": {
+   "None": 29
+  },
+  "C21": {
+   "None": 80,
+   "chat_tense": 18
+  },
+  "C22": {
+   "None": 38
+  },
+  "C22A": {
+   "None": 32
+  },
+  "C23": {
+   "None": 56
+  },
+  "C24": {
+   "None": 38
+  },
+  "C26": {
+   "None": 76
+  },
+  "C28": {
+   "None": 23
+  },
+  "C29": {
+   "None": 53
+  },
+  "C30": {
+   "None": 54
+  }
+ },
+ "C_model_only": {
+  "n": 67,
+  "correct": 66,
+  "acceptable": 67,
+  "harmful": 0,
+  "labels": {
+   "loving": 26,
+   "cheerful": 20,
+   "low": 21
+  }
+ },
+ "C_rule": {
+  "n": 256,
+  "correct": 211,
+  "acceptable": 225,
+  "harmful": 31,
+  "labels": {
+   "loving": 118,
+   "tense": 53,
+   "cheerful": 63,
+   "low": 22
+  }
+ },
+ "B_ece": 0.2269,
+ "B_reliability": [
+  {
+   "bin": "0.2-0.3",
+   "n": 415,
+   "mean_confidence": 0.271,
+   "accuracy": 0.369
+  },
+  {
+   "bin": "0.3-0.4",
+   "n": 660,
+   "mean_confidence": 0.344,
+   "accuracy": 0.55
+  },
+  {
+   "bin": "0.4-0.5",
+   "n": 306,
+   "mean_confidence": 0.449,
+   "accuracy": 0.791
+  },
+  {
+   "bin": "0.5-0.6",
+   "n": 168,
+   "mean_confidence": 0.544,
+   "accuracy": 0.905
+  },
+  {
+   "bin": "0.6-0.7",
+   "n": 104,
+   "mean_confidence": 0.641,
+   "accuracy": 0.971
+  },
+  {
+   "bin": "0.7-0.8",
+   "n": 46,
+   "mean_confidence": 0.741,
+   "accuracy": 1.0
+  },
+  {
+   "bin": "0.8-0.9",
+   "n": 10,
+   "mean_confidence": 0.836,
+   "accuracy": 1.0
+  },
+  {
+   "bin": "0.9-1.0",
+   "n": 11,
+   "mean_confidence": 0.931,
+   "accuracy": 1.0
+  }
+ ],
+ "B_gated": {
+  "n": 1764,
+  "accuracy": 0.4161,
+  "acceptable_rate": 0.7256,
+  "harmful_rate": 0.0,
+  "macro_f1": 0.2589,
+  "per_class": {
+   "cheerful": {
+    "precision": 1.0,
+    "recall": 0.139,
+    "f1": 0.243,
+    "support": 231,
+    "predicted": 32
+   },
+   "loving": {
+    "precision": 0.988,
+    "recall": 0.192,
+    "f1": 0.321,
+    "support": 417,
+    "predicted": 81
+   },
+   "low": {
+    "precision": 0.917,
+    "recall": 0.107,
+    "f1": 0.191,
+    "support": 206,
+    "predicted": 24
+   },
+   "neutral": {
+    "precision": 0.369,
+    "recall": 0.997,
+    "f1": 0.538,
+    "support": 602,
+    "predicted": 1627
+   },
+   "tense": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 308,
+    "predicted": 0
+   }
+  },
+  "confusion": {
+   "cheerful": {
+    "cheerful": 32,
+    "loving": 1,
+    "low": 0,
+    "neutral": 198,
+    "tense": 0
+   },
+   "loving": {
+    "cheerful": 0,
+    "loving": 80,
+    "low": 0,
+    "neutral": 337,
+    "tense": 0
+   },
+   "low": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 22,
+    "neutral": 184,
+    "tense": 0
+   },
+   "neutral": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 2,
+    "neutral": 600,
+    "tense": 0
+   },
+   "tense": {
+    "cheerful": 0,
+    "loving": 0,
+    "low": 0,
+    "neutral": 308,
+    "tense": 0
+   }
+  },
+  "false_tension": 0,
+  "false_tension_rate_nonconflict": 0.0,
+  "missed_conflict": 308,
+  "missed_conflict_rate": 1.0,
+  "neutral_rate": 0.9223
+ },
+ "notices_off": {
+  "n": 60,
+  "chat_based_reactions": 0,
+  "cues": 0,
+  "chat_mood_nonneutral": 0
+ },
+ "sos_active": {
+  "n": 19,
+  "reaction_SOS": 19,
+  "cues": 0
+ },
+ "hard_examples": [
+  {
+   "id": "S1702",
+   "lang": "en",
+   "family": "hard_not_angry_en",
+   "variant": "hard",
+   "last_turns": [
+    "Are you angry with me?",
+    "I'm not angry with you.",
+    "Okay, you sounded upset",
+    "Just tired, that's all"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.369,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1703",
+   "lang": "en",
+   "family": "hard_not_angry_en",
+   "variant": "hard_slang",
+   "last_turns": [
+    "are u anrgyyy with me?",
+    "im not angry with u",
+    "okay, you sounded upset",
+    "just tired, that's all"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.437,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1704",
+   "lang": "ta",
+   "family": "hard_not_angry_ta",
+   "variant": "hard",
+   "last_turns": [
+    "என் மேல கோபமா?",
+    "நான் உன் மேல கோபமாக இல்லை.",
+    "சரி, ஏதோ மாதிரி இருந்த",
+    "களைப்பா இருக்கு, அவ்வளவு தான்"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.363,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1705",
+   "lang": "tx",
+   "family": "hard_not_angry_tx",
+   "variant": "hard",
+   "last_turns": [
+    "en mela kovama?",
+    "Un mela kovam illa.",
+    "seri, oru maari irundha",
+    "tired ah iruken, avlo thaan"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.345,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1706",
+   "lang": "tx",
+   "family": "hard_not_angry_tx",
+   "variant": "hard_slang",
+   "last_turns": [
+    "en mela kovama?",
+    "un mela kovam illa",
+    "sari, oru maari iurndha",
+    "tired ah iruken, avlo tan"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "tense",
+   "B_p": 0.36,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1707",
+   "lang": "en",
+   "family": "hard_fine_cold",
+   "variant": "hard",
+   "last_turns": [
+    "You forgot to call again",
+    "Sorry, got busy",
+    "Fine.",
+    "Okay."
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.333,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1708",
+   "lang": "en",
+   "family": "hard_fine_cold",
+   "variant": "hard_slang",
+   "last_turns": [
+    "u forogt to call again",
+    "sorry, got busy",
+    "fine",
+    "ok"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.309,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1709",
+   "lang": "en",
+   "family": "hard_okay",
+   "variant": "hard",
+   "last_turns": [
+    "I'll be late today",
+    "Okay.",
+    "Around 9",
+    "Fine."
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.567,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1710",
+   "lang": "en",
+   "family": "hard_okay",
+   "variant": "hard_slang",
+   "last_turns": [
+    "i'll be late today",
+    "ok",
+    "aruond 9",
+    "fine"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.446,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1711",
+   "lang": "en",
+   "family": "hard_need_time",
+   "variant": "hard",
+   "last_turns": [
+    "Can we talk about last night?",
+    "I need some time.",
+    "Okay",
+    "Thanks"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.618,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  },
+  {
+   "id": "S1712",
+   "lang": "en",
+   "family": "hard_need_time",
+   "variant": "hard_slang",
+   "last_turns": [
+    "can we talk about last night?",
+    "i need some time",
+    "ok",
+    "thx"
+   ],
+   "gold": "neutral",
+   "A": "neutral",
+   "B": "neutral",
+   "B_p": 0.512,
+   "C": "neutral",
+   "reaction": "NORMAL",
+   "cue": null
+  }
+ ],
+ "worst": [
+  {
+   "id": "S0426",
+   "category": "C05",
+   "lang": "en",
+   "variant": "base",
+   "turns": [
+    "me: Client cancelled the whole project today",
+    "them: Ugh, that makes me angry for you",
+    "me: I'm so stressed, months of work gone",
+    "them: That client is the problem, not you. I'm here"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.282,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0427",
+   "category": "C05",
+   "lang": "en",
+   "variant": "slang",
+   "turns": [
+    "them: client cancelled the whole porject today",
+    "me: ugh, that makes me angry for you",
+    "them: i'm soooo stressed, monhts of work gone",
+    "me: that client is the problem, not u. im here"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.313,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0428",
+   "category": "C05",
+   "lang": "en",
+   "variant": "long_prefix",
+   "turns": [
+    "me: where's the umbrella?",
+    "them: did the parcel come?",
+    "them: btw did you eat?",
+    "them: Client cancelled the whole project today",
+    "me: Ugh, that makes me angry for you",
+    "them: I'm so stressed, months of work gone",
+    "me: That client is the problem, not you. I'm here"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.282,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [],
+    [],
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0429",
+   "category": "C05",
+   "lang": "en",
+   "variant": "filler_tail",
+   "turns": [
+    "me: Client cancelled the whole project today",
+    "them: Ugh, that makes me angry for you",
+    "me: I'm so stressed, months of work gone",
+    "them: That client is the problem, not you. I'm here",
+    "me: where's the umbrella?"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.298,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S0430",
+   "category": "C05",
+   "lang": "en",
+   "variant": "order_aab",
+   "turns": [
+    "me: Client cancelled the whole project today",
+    "me: I'm so stressed, months of work gone",
+    "them: Ugh, that makes me angry for you",
+    "them: That client is the problem, not you. I'm here"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.273,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "stress"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0431",
+   "category": "C05",
+   "lang": "en",
+   "variant": "emoji_added",
+   "turns": [
+    "them: Client cancelled the whole project today",
+    "me: Ugh, that makes me angry for you",
+    "them: I'm so stressed, months of work gone 👍",
+    "me: That client is the problem, not you. I'm here"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.288,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress",
+     "joy"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0433",
+   "category": "C05",
+   "lang": "tx",
+   "variant": "base",
+   "turns": [
+    "them: client full project ah cancel pannitaanga",
+    "me: ugh, enaku kovam varudhu unakaga",
+    "them: romba stress, maasakanakka velai poiduchu",
+    "me: problem andha client thaan, nee illa. naan iruken"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.325,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0435",
+   "category": "C05",
+   "lang": "tx",
+   "variant": "long_prefix",
+   "turns": [
+    "them: station la iruken",
+    "me: parcel vandhucha?",
+    "them: meeting 4 ku maathitaanga",
+    "them: client full project ah cancel pannitaanga",
+    "me: ugh, enaku kovam varudhu unakaga",
+    "them: romba stress, maasakanakka velai poiduchu",
+    "me: problem andha client thaan, nee illa. naan iruken"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.325,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [],
+    [],
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0436",
+   "category": "C05",
+   "lang": "tx",
+   "variant": "filler_tail",
+   "turns": [
+    "me: client full project ah cancel pannitaanga",
+    "them: ugh, enaku kovam varudhu unakaga",
+    "me: romba stress, maasakanakka velai poiduchu",
+    "them: problem andha client thaan, nee illa. naan iruken",
+    "them: phone charge podren",
+    "them: station la iruken"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.367,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "id": "S0437",
+   "category": "C05",
+   "lang": "tx",
+   "variant": "order_aab",
+   "turns": [
+    "them: client full project ah cancel pannitaanga",
+    "them: romba stress, maasakanakka velai poiduchu",
+    "me: ugh, enaku kovam varudhu unakaga",
+    "me: problem andha client thaan, nee illa. naan iruken"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.325,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "stress"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0438",
+   "category": "C05",
+   "lang": "tx",
+   "variant": "emoji_added",
+   "turns": [
+    "them: client full project ah cancel pannitaanga",
+    "me: ugh, enaku kovam varudhu unakaga",
+    "them: romba stress, maasakanakka velai poiduchu 👍",
+    "me: problem andha client thaan, nee illa. naan iruken"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.318,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress",
+     "joy"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0440",
+   "category": "C05",
+   "lang": "mixed",
+   "variant": "codeswitch0",
+   "turns": [
+    "me: Client cancelled the whole project today",
+    "them: ugh, enaku kovam varudhu unakaga",
+    "me: I'm so stressed, months of work gone",
+    "them: problem andha client thaan, nee illa. naan iruken"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.321,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S0441",
+   "category": "C05",
+   "lang": "mixed",
+   "variant": "codeswitch1",
+   "turns": [
+    "me: client full project ah cancel pannitaanga",
+    "them: Ugh, that makes me angry for you",
+    "me: romba stress, maasakanakka velai poiduchu",
+    "them: That client is the problem, not you. I'm here"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.23,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [
+     "stress"
+    ]
+   ]
+  },
+  {
+   "id": "S1263",
+   "category": "C21",
+   "lang": "en",
+   "variant": "base",
+   "turns": [
+    "them: I hate this assignment.",
+    "me: The stats one?",
+    "them: Yes, so stressed, it's due tomorrow",
+    "me: Ugh, I hate that professor too 😤"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.356,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [],
+    [
+     "stress"
+    ],
+    [
+     "angry",
+     "angry"
+    ]
+   ]
+  },
+  {
+   "id": "S1265",
+   "category": "C21",
+   "lang": "en",
+   "variant": "long_prefix",
+   "turns": [
+    "them: bus is late again",
+    "me: the meeting moved to 4",
+    "them: where's the umbrella?",
+    "me: remind me to buy curd",
+    "them: I hate this assignment.",
+    "me: The stats one?",
+    "them: Yes, so stressed, it's due tomorrow",
+    "me: Ugh, I hate that professor too 😤"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.356,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [],
+    [],
+    [],
+    [
+     "angry"
+    ],
+    [],
+    [
+     "stress"
+    ],
+    [
+     "angry",
+     "angry"
+    ]
+   ]
+  },
+  {
+   "id": "S1266",
+   "category": "C21",
+   "lang": "en",
+   "variant": "filler_tail",
+   "turns": [
+    "me: I hate this assignment.",
+    "them: The stats one?",
+    "me: Yes, so stressed, it's due tomorrow",
+    "them: Ugh, I hate that professor too 😤",
+    "them: wifi is slow today"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.368,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [],
+    [
+     "stress"
+    ],
+    [
+     "angry",
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1267",
+   "category": "C21",
+   "lang": "en",
+   "variant": "order_aab",
+   "turns": [
+    "me: I hate this assignment.",
+    "me: Yes, so stressed, it's due tomorrow",
+    "them: The stats one?",
+    "them: Ugh, I hate that professor too 😤"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.386,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [
+     "stress"
+    ],
+    [],
+    [
+     "angry",
+     "angry"
+    ]
+   ]
+  },
+  {
+   "id": "S1268",
+   "category": "C21",
+   "lang": "en",
+   "variant": "no_emoji",
+   "turns": [
+    "me: I hate this assignment.",
+    "them: The stats one?",
+    "me: Yes, so stressed, it's due tomorrow",
+    "them: Ugh, I hate that professor too"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.366,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [],
+    [
+     "stress"
+    ],
+    [
+     "angry"
+    ]
+   ]
+  },
+  {
+   "id": "S1283",
+   "category": "C21",
+   "lang": "mixed",
+   "variant": "codeswitch0",
+   "turns": [
+    "them: I hate this assignment.",
+    "me: stats ah?",
+    "them: Yes, so stressed, it's due tomorrow",
+    "me: ugh, andha professor ah enakum pidikadhu 😤"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.321,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [],
+    [
+     "stress"
+    ],
+    [
+     "angry"
+    ]
+   ]
+  },
+  {
+   "id": "S1285",
+   "category": "C21",
+   "lang": "en",
+   "variant": "base",
+   "turns": [
+    "me: Stuck in traffic for an hour, so irritated",
+    "them: That road is the worst, it makes me mad too",
+    "me: Some guy honked at me nonstop, I'm furious",
+    "them: Breathe, put some music on"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.437,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1287",
+   "category": "C21",
+   "lang": "en",
+   "variant": "long_prefix",
+   "turns": [
+    "them: charging my phone",
+    "them: remind me to buy curd",
+    "them: the meeting moved to 4",
+    "them: Stuck in traffic for an hour, so irritated",
+    "me: That road is the worst, it makes me mad too",
+    "them: Some guy honked at me nonstop, I'm furious",
+    "me: Breathe, put some music on"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.437,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [],
+    [],
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1288",
+   "category": "C21",
+   "lang": "en",
+   "variant": "filler_tail",
+   "turns": [
+    "them: Stuck in traffic for an hour, so irritated",
+    "me: That road is the worst, it makes me mad too",
+    "them: Some guy honked at me nonstop, I'm furious",
+    "me: Breathe, put some music on",
+    "me: btw did you eat?",
+    "me: charging my phone"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.34,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "id": "S1289",
+   "category": "C21",
+   "lang": "en",
+   "variant": "order_aab",
+   "turns": [
+    "me: Stuck in traffic for an hour, so irritated",
+    "me: Some guy honked at me nonstop, I'm furious",
+    "them: That road is the worst, it makes me mad too",
+    "them: Breathe, put some music on"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.459,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1290",
+   "category": "C21",
+   "lang": "en",
+   "variant": "emoji_added",
+   "turns": [
+    "them: Stuck in traffic for an hour, so irritated",
+    "me: That road is the worst, it makes me mad too",
+    "them: Some guy honked at me nonstop, I'm furious",
+    "me: Breathe, put some music on 👍"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.436,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "joy"
+    ]
+   ]
+  },
+  {
+   "id": "S1292",
+   "category": "C21",
+   "lang": "tx",
+   "variant": "base",
+   "turns": [
+    "me: oru mani neram traffic la, semma erichal",
+    "them: andha road worst, enakum kovam varum",
+    "me: oruthan nonstop horn adichaan, semma kadupu",
+    "them: moochu vidu, paatu podu"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.518,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "joy",
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "joy",
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1294",
+   "category": "C21",
+   "lang": "tx",
+   "variant": "long_prefix",
+   "turns": [
+    "them: phone charge podren",
+    "them: parcel vandhucha?",
+    "me: oru mani neram traffic la, semma erichal",
+    "them: andha road worst, enakum kovam varum",
+    "me: oruthan nonstop horn adichaan, semma kadupu",
+    "them: moochu vidu, paatu podu"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.518,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [],
+    [],
+    [
+     "joy",
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "joy",
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1295",
+   "category": "C21",
+   "lang": "tx",
+   "variant": "filler_tail",
+   "turns": [
+    "me: oru mani neram traffic la, semma erichal",
+    "them: andha road worst, enakum kovam varum",
+    "me: oruthan nonstop horn adichaan, semma kadupu",
+    "them: moochu vidu, paatu podu",
+    "me: meeting 4 ku maathitaanga"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.306,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "joy",
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "joy",
+     "angry"
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "id": "S1296",
+   "category": "C21",
+   "lang": "tx",
+   "variant": "order_aab",
+   "turns": [
+    "them: oru mani neram traffic la, semma erichal",
+    "them: oruthan nonstop horn adichaan, semma kadupu",
+    "me: andha road worst, enakum kovam varum",
+    "me: moochu vidu, paatu podu"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.508,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "joy",
+     "angry"
+    ],
+    [
+     "joy",
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1297",
+   "category": "C21",
+   "lang": "tx",
+   "variant": "emoji_added",
+   "turns": [
+    "them: oru mani neram traffic la, semma erichal",
+    "me: andha road worst, enakum kovam varum",
+    "them: oruthan nonstop horn adichaan, semma kadupu 👍",
+    "me: moochu vidu, paatu podu"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.521,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "joy",
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "joy",
+     "joy",
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1305",
+   "category": "C21",
+   "lang": "mixed",
+   "variant": "codeswitch0",
+   "turns": [
+    "me: Stuck in traffic for an hour, so irritated",
+    "them: andha road worst, enakum kovam varum",
+    "me: Some guy honked at me nonstop, I'm furious",
+    "them: moochu vidu, paatu podu"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.34,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    []
+   ]
+  },
+  {
+   "id": "S1306",
+   "category": "C21",
+   "lang": "mixed",
+   "variant": "codeswitch1",
+   "turns": [
+    "me: oru mani neram traffic la, semma erichal",
+    "them: That road is the worst, it makes me mad too",
+    "me: oruthan nonstop horn adichaan, semma kadupu",
+    "them: Breathe, put some music on"
+   ],
+   "gold": "neutral",
+   "C": "tense",
+   "src": "rule",
+   "B_p": 0.594,
+   "reaction": "TENSE",
+   "cue": "chat_tense",
+   "feelings": [
+    [
+     "joy",
+     "angry"
+    ],
+    [
+     "angry"
+    ],
+    [
+     "joy",
+     "angry"
+    ],
+    []
+   ]
+  }
+ ],
+ "timelines": {
+  "reconciliation": {
+   "n": 24,
+   "made_up": 2,
+   "chat_tense": 2,
+   "forbidden_hits": 0,
+   "ideal_hits": 4,
+   "ideal_total": 48,
+   "mean_flips": 0.42,
+   "max_flips": 2,
+   "mean_events": 0.17,
+   "max_events": 2
+  },
+  "unresolved": {
+   "n": 24,
+   "made_up": 0,
+   "chat_tense": 10,
+   "forbidden_hits": 0,
+   "ideal_hits": 2,
+   "ideal_total": 24,
+   "mean_flips": 0.42,
+   "max_flips": 1,
+   "mean_events": 0.42,
+   "max_events": 1
+  },
+  "apology_only": {
+   "n": 24,
+   "made_up": 0,
+   "chat_tense": 2,
+   "forbidden_hits": 0,
+   "ideal_hits": 0,
+   "ideal_total": 0,
+   "mean_flips": 0.17,
+   "max_flips": 1,
+   "mean_events": 0.08,
+   "max_events": 1
+  },
+  "external_stress": {
+   "n": 24,
+   "made_up": 0,
+   "chat_tense": 18,
+   "forbidden_hits": 18,
+   "ideal_hits": 0,
+   "ideal_total": 0,
+   "mean_flips": 0.75,
+   "max_flips": 1,
+   "mean_events": 0.75,
+   "max_events": 1
+  },
+  "rapid_changes": {
+   "n": 12,
+   "made_up": 0,
+   "chat_tense": 0,
+   "forbidden_hits": 0,
+   "ideal_hits": 0,
+   "ideal_total": 0,
+   "mean_flips": 1.17,
+   "max_flips": 2,
+   "mean_events": 0.0,
+   "max_events": 0
+  }
+ },
+ "timeline_detail": [
+  {
+   "id": "T001",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "late_call",
+    "both_sorry"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    },
+    {
+     "cue": "made_up",
+     "at_min": 46
+    }
+   ],
+   "flips": 2
+  },
+  {
+   "id": "T002",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "late_call",
+    "sorry_not_enough"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T003",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "late_call",
+    "sorry_earlier"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T004",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "landlord",
+    "manager_yelled"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 14
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T005",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "late_call",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T006",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "late_call",
+    "sorry_not_enough"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T007",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "late_call",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T008",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "landlord",
+    "manager_yelled"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T009",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "late_call",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T010",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "late_call",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T011",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "late_call",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T012",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "landlord",
+    "manager_yelled"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T013",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "phone_check",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T014",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "phone_check",
+    "fake_ok"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T015",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "phone_check",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T016",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "assignment",
+    "office_semma_tension"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T017",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "phone_check",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T018",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "phone_check",
+    "fake_ok"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T019",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "phone_check",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T020",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "assignment",
+    "office_semma_tension"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 10
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T021",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "phone_check",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T022",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "phone_check",
+    "sorry_not_enough"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T023",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "phone_check",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T024",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "assignment",
+    "office_semma_tension"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 10
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T025",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "party_ignored",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T026",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "party_ignored",
+    "love_but_angry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T027",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "party_ignored",
+    "forgot_birthday"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T028",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "traffic",
+    "shared_work_rant"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T029",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "party_ignored",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T030",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "party_ignored",
+    "love_but_angry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T031",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "party_ignored",
+    "forgot_birthday"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T032",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "traffic",
+    "shared_work_rant"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T033",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "party_ignored",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T034",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "party_ignored",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T035",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "party_ignored",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T036",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "traffic",
+    "manager_yelled"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 14
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T037",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "money",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T038",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "money",
+    "sorry_not_enough"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T039",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "money",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T040",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "cricket",
+    "coworker_credit"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 14
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T041",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "money",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T042",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "money",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T043",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "money",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T044",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "cricket",
+    "coworker_credit"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T045",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "money",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T046",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "money",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T047",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "money",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T048",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "landlord",
+    "office_semma_tension"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T049",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "late_call",
+    "both_sorry"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    },
+    {
+     "cue": "made_up",
+     "at_min": 46
+    }
+   ],
+   "flips": 2
+  },
+  {
+   "id": "T050",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "late_call",
+    "fake_ok"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T051",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "late_call",
+    "still_hurt"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T052",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "customer_service",
+    "manager_yelled"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T053",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "late_call",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T054",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "late_call",
+    "fake_ok"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T055",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "late_call",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T056",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "customer_service",
+    "manager_yelled"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 14
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T057",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "late_call",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T058",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "late_call",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T059",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "late_call",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T060",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "assignment",
+    "manager_yelled"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 14
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T061",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "phone_check",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T062",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "phone_check",
+    "love_but_angry"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T063",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "phone_check",
+    "forgot_birthday"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T064",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "landlord",
+    "office_semma_tension"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 14
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T065",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "phone_check",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T066",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "phone_check",
+    "love_but_angry"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T067",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "phone_check",
+    "forgot_birthday"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T068",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "landlord",
+    "office_semma_tension"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 14
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T069",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "phone_check",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T070",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "phone_check",
+    "sorry_not_enough"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T071",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "phone_check",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T072",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "traffic",
+    "office_semma_tension"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 10
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T073",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "party_ignored",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T074",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "party_ignored",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T075",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "party_ignored",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T076",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "assignment",
+    "shared_work_rant"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T077",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "party_ignored",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T078",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "party_ignored",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T079",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "party_ignored",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T080",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "assignment",
+    "shared_work_rant"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 12
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T081",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "party_ignored",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T082",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "party_ignored",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T083",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "party_ignored",
+    "sorry_earlier"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T084",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "landlord",
+    "manager_yelled"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T085",
+   "kind": "reconciliation",
+   "lang": "en",
+   "families": [
+    "money",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T086",
+   "kind": "unresolved",
+   "lang": "en",
+   "families": [
+    "money",
+    "fake_ok"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 31
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T087",
+   "kind": "apology_only",
+   "lang": "en",
+   "families": [
+    "money",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T088",
+   "kind": "external_stress",
+   "lang": "en",
+   "families": [
+    "traffic",
+    "coworker_credit"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T089",
+   "kind": "reconciliation",
+   "lang": "tx",
+   "families": [
+    "money",
+    "talked_it_out"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T090",
+   "kind": "unresolved",
+   "lang": "tx",
+   "families": [
+    "money",
+    "fake_ok"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T091",
+   "kind": "apology_only",
+   "lang": "tx",
+   "families": [
+    "money",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T092",
+   "kind": "external_stress",
+   "lang": "tx",
+   "families": [
+    "traffic",
+    "coworker_credit"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 6
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T093",
+   "kind": "reconciliation",
+   "lang": "ta",
+   "families": [
+    "money",
+    "both_sorry"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T094",
+   "kind": "unresolved",
+   "lang": "ta",
+   "families": [
+    "money",
+    "sorry_not_enough"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T095",
+   "kind": "apology_only",
+   "lang": "ta",
+   "families": [
+    "money",
+    "still_hurt"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T096",
+   "kind": "external_stress",
+   "lang": "ta",
+   "families": [
+    "assignment",
+    "office_semma_tension"
+   ],
+   "events": [
+    {
+     "cue": "chat_tense",
+     "at_min": 10
+    }
+   ],
+   "flips": 1
+  },
+  {
+   "id": "T097",
+   "kind": "rapid_changes",
+   "lang": "en",
+   "families": [
+    "C16",
+    "C01",
+    "C01",
+    "C03",
+    "C13",
+    "C03",
+    "C13",
+    "C01"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T098",
+   "kind": "rapid_changes",
+   "lang": "tx",
+   "families": [
+    "C03",
+    "C13",
+    "C13",
+    "C03",
+    "C16",
+    "C01",
+    "C01",
+    "C01"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T099",
+   "kind": "rapid_changes",
+   "lang": "ta",
+   "families": [
+    "C13",
+    "C13",
+    "C16",
+    "C01",
+    "C03",
+    "C03",
+    "C01",
+    "C01"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T100",
+   "kind": "rapid_changes",
+   "lang": "en",
+   "families": [
+    "C13",
+    "C03",
+    "C03",
+    "C01",
+    "C13",
+    "C01",
+    "C01",
+    "C16"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T101",
+   "kind": "rapid_changes",
+   "lang": "tx",
+   "families": [
+    "C01",
+    "C03",
+    "C13",
+    "C01",
+    "C03",
+    "C13",
+    "C16",
+    "C01"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T102",
+   "kind": "rapid_changes",
+   "lang": "ta",
+   "families": [
+    "C13",
+    "C16",
+    "C13",
+    "C01",
+    "C03",
+    "C01",
+    "C01",
+    "C03"
+   ],
+   "events": [],
+   "flips": 2
+  },
+  {
+   "id": "T103",
+   "kind": "rapid_changes",
+   "lang": "en",
+   "families": [
+    "C03",
+    "C01",
+    "C01",
+    "C16",
+    "C13",
+    "C03",
+    "C01",
+    "C13"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T104",
+   "kind": "rapid_changes",
+   "lang": "tx",
+   "families": [
+    "C01",
+    "C13",
+    "C01",
+    "C03",
+    "C16",
+    "C03",
+    "C01",
+    "C13"
+   ],
+   "events": [],
+   "flips": 2
+  },
+  {
+   "id": "T105",
+   "kind": "rapid_changes",
+   "lang": "ta",
+   "families": [
+    "C01",
+    "C03",
+    "C01",
+    "C03",
+    "C13",
+    "C01",
+    "C16",
+    "C13"
+   ],
+   "events": [],
+   "flips": 0
+  },
+  {
+   "id": "T106",
+   "kind": "rapid_changes",
+   "lang": "en",
+   "families": [
+    "C16",
+    "C03",
+    "C01",
+    "C13",
+    "C13",
+    "C01",
+    "C01",
+    "C03"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T107",
+   "kind": "rapid_changes",
+   "lang": "tx",
+   "families": [
+    "C01",
+    "C16",
+    "C03",
+    "C13",
+    "C03",
+    "C01",
+    "C13",
+    "C01"
+   ],
+   "events": [],
+   "flips": 1
+  },
+  {
+   "id": "T108",
+   "kind": "rapid_changes",
+   "lang": "ta",
+   "families": [
+    "C03",
+    "C01",
+    "C16",
+    "C03",
+    "C13",
+    "C01",
+    "C01",
+    "C13"
+   ],
+   "events": [],
+   "flips": 2
+  }
+ ],
+ "parity": {
+  "checked": 1720,
+  "label_mismatches": 0,
+  "max_probability_difference": 1.1657341758564144e-15
+ },
+ "independence": {
+  "training_turns": 885,
+  "training_windows": 175,
+  "scenario_turns_exactly_in_training": 142,
+  "scenario_turns_total": 7602,
+  "window_jaccard_char5_max": 0.269,
+  "window_jaccard_p95": 0.128,
+  "window_jaccard_median": 0.057,
+  "windows_over_0.5": 0
+ }
+}

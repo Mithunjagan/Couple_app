@@ -1,0 +1,55 @@
+{
+  "sha256": "73010718142532707d6fe4f421035ff13883bb32161f98ab8ef7a61414e4712a",
+  "groups": 161,
+  "matched_inputs": 700,
+  "metric_sets_checked": 52,
+  "runtime": {
+    "colab": {
+      "numpy": "2.4.6",
+      "scikit-learn": "1.6.1",
+      "onnxruntime": "1.23.2",
+      "tokenizers": "0.23.3"
+    },
+    "local": {
+      "numpy": "2.3.5",
+      "scikit-learn": "1.6.1",
+      "onnxruntime": "1.23.2",
+      "tokenizers": "0.22.2"
+    }
+  },
+  "max_absolute_deltas": {
+    "character_coefficients": 1.2421730311018564e-12,
+    "character_intercept": 1.8201273821460973e-12,
+    "character_idf": 0.0,
+    "minilm_coefficients": 0.17555705436315872,
+    "minilm_intercept": 0.05535802253339617
+  },
+  "changes": {
+    "pilot": 0,
+    "character": 0,
+    "minilm": 11,
+    "average": 2
+  },
+  "reaction_simulation": {
+    "pilot": {
+      "correct": 32,
+      "nonstill_during_conflict": 1,
+      "unwanted_festive": 1
+    },
+    "character": {
+      "correct": 44,
+      "nonstill_during_conflict": 1,
+      "unwanted_festive": 4
+    },
+    "minilm": {
+      "correct": 41,
+      "nonstill_during_conflict": 0,
+      "unwanted_festive": 3
+    },
+    "average": {
+      "correct": 43,
+      "nonstill_during_conflict": 0,
+      "unwanted_festive": 3
+    }
+  }
+}

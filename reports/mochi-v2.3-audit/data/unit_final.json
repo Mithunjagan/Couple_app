@@ -1,0 +1,276 @@
+{
+ "suites": 51,
+ "tests": 321,
+ "failures": 0,
+ "errors": 0,
+ "skipped": 10,
+ "skipped_tests": [
+  "BigBrainTrial.twentyMoments",
+  "MochiAnimationAudit.decisions",
+  "MochiAnimationAudit.dynamics",
+  "MochiAuditEval.timing",
+  "MochiAuditEval.timelines",
+  "MochiAuditEval.scenarios",
+  "MochiAuditRegressionTest.ventingTogetherAboutWorkIsNotTension",
+  "MochiPersonalitySim.thirtyDays",
+  "MochiVoiceEval.voice",
+  "PetTrainingSet.build"
+ ],
+ "per_suite": {
+  "DirectPathTest": [
+   3,
+   0,
+   0
+  ],
+  "ProtocolTest": [
+   8,
+   0,
+   0
+  ],
+  "QueuesTest": [
+   5,
+   0,
+   0
+  ],
+  "VanishTest": [
+   9,
+   0,
+   0
+  ],
+  "CryptoTest": [
+   8,
+   0,
+   0
+  ],
+  "GuardsTest": [
+   3,
+   0,
+   0
+  ],
+  "PeekAndPutDownTest": [
+   10,
+   0,
+   0
+  ],
+  "VaultTest": [
+   7,
+   0,
+   0
+  ],
+  "CalculatorTest": [
+   5,
+   0,
+   0
+  ],
+  "SecretCodeTest": [
+   3,
+   0,
+   0
+  ],
+  "ParsersTest": [
+   9,
+   0,
+   0
+  ],
+  "AsciiClipTest": [
+   3,
+   0,
+   0
+  ],
+  "AsciiTextTest": [
+   3,
+   0,
+   0
+  ],
+  "ClipBuilderTest": [
+   10,
+   0,
+   0
+  ],
+  "DefaultWelcomeTest": [
+   4,
+   0,
+   0
+  ],
+  "SosSmsTest": [
+   2,
+   0,
+   0
+  ],
+  "MapInkTest": [
+   6,
+   0,
+   0
+  ],
+  "WaveformTest": [
+   3,
+   0,
+   0
+  ],
+  "InviteTest": [
+   5,
+   0,
+   0
+  ],
+  "PairRequestTest": [
+   9,
+   0,
+   0
+  ],
+  "BigBrainTrial": [
+   1,
+   0,
+   1
+  ],
+  "BundledVoiceTest": [
+   3,
+   0,
+   0
+  ],
+  "BunnyMotionTest": [
+   17,
+   0,
+   0
+  ],
+  "ChatMoodTest": [
+   7,
+   0,
+   0
+  ],
+  "ChatReactionTest": [
+   4,
+   0,
+   0
+  ],
+  "CoresTest": [
+   1,
+   0,
+   0
+  ],
+  "LocalToneTest": [
+   4,
+   0,
+   0
+  ],
+  "MochiAnimationAudit": [
+   2,
+   0,
+   2
+  ],
+  "MochiAuditEval": [
+   3,
+   0,
+   3
+  ],
+  "MochiAuditRegressionTest": [
+   8,
+   0,
+   1
+  ],
+  "MochiPersonalitySim": [
+   1,
+   0,
+   1
+  ],
+  "MochiVoiceEval": [
+   1,
+   0,
+   1
+  ],
+  "PetKeeperTest": [
+   13,
+   0,
+   0
+  ],
+  "PetLogicTest": [
+   11,
+   0,
+   0
+  ],
+  "PetModelDownloadTest": [
+   14,
+   0,
+   0
+  ],
+  "PetNotesTest": [
+   11,
+   0,
+   0
+  ],
+  "PetSpeakerTest": [
+   40,
+   0,
+   0
+  ],
+  "PetTextTest": [
+   3,
+   0,
+   0
+  ],
+  "PetTrainingSet": [
+   1,
+   0,
+   1
+  ],
+  "PetWhimsTest": [
+   13,
+   0,
+   0
+  ],
+  "SosCalmTest": [
+   2,
+   0,
+   0
+  ],
+  "MochiClipTest": [
+   1,
+   0,
+   0
+  ],
+  "MochiPhysicsTest": [
+   12,
+   0,
+   0
+  ],
+  "InsightsTest": [
+   3,
+   0,
+   0
+  ],
+  "TogetherTest": [
+   5,
+   0,
+   0
+  ],
+  "WordMagicTest": [
+   2,
+   0,
+   0
+  ],
+  "PeerAuthTest": [
+   5,
+   0,
+   0
+  ],
+  "ChatFormatTest": [
+   4,
+   0,
+   0
+  ],
+  "PetToysTest": [
+   3,
+   0,
+   0
+  ],
+  "PhysicsTest": [
+   6,
+   0,
+   0
+  ],
+  "WobbleTest": [
+   5,
+   0,
+   0
+  ]
+ }
+}

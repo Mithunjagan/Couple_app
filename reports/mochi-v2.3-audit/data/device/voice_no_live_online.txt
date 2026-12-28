@@ -1,0 +1,11 @@
+12-28 09:23:24.239 I/MochiVoice( 6752): first words after 7033 ms, fallback, brain loaded true
+12-28 09:23:32.772 I/MochiVoice( 6752): first words after 7012 ms, fallback, brain loaded true
+12-28 09:23:41.738 I/MochiVoice( 6752): first words after 7033 ms, fallback, brain loaded true
+12-28 09:23:50.035 I/MochiVoice( 6752): first words after 7019 ms, fallback, brain loaded true
+12-28 09:23:58.257 I/MochiVoice( 6752): first words after 7024 ms, fallback, brain loaded true
+12-28 09:24:06.472 I/MochiVoice( 6752): first words after 7020 ms, fallback, brain loaded true
+12-28 09:24:14.933 I/MochiVoice( 6752): first words after 7033 ms, fallback, brain loaded true
+12-28 09:24:23.102 I/MochiVoice( 6752): first words after 7045 ms, fallback, brain loaded true
+12-28 09:24:31.609 I/MochiVoice( 6752): first words after 6969 ms, model, brain loaded true
+12-28 09:24:41.215 I/MochiVoice( 6752): first words after 7047 ms, fallback, brain loaded true
+12-28 09:24:42.435 I/MochiVoice( 6752): 10 replies: total 85409 ms, first words min 6969 max 7047 avg 7023 ms

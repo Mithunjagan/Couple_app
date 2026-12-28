@@ -1,0 +1,52 @@
+﻿id,text,language,mood,conflict,family,round2,round2_allow,round3,round3_allow
+S0214,"a: வேலை இருந்துச்சு, பெரிசு பண்ணாதே b: நீ எப்பவும் இப்படித்தான், எனக்கு கோபமா இருக்கு a: நீயும் எப்பவும் ஓவரா பண்ற, எனக்கும் எரிச்சலா இருக்கு a: சாப்பிட்டியா?",ta,tense,True,genuine_argument,tense,0,tense,0
+S0290,a: சேமிக்கலாம்னு முடிவு பண்ணோம்! ரொம்ப கோபமா இருக்கு b: என்னை கத்தாதே. உன் பேச்சு எரிச்சலா இருக்கு,ta,tense,True,genuine_argument,neutral,0,tense,0
+S0299,a: 😤😤 b: 😡,emoji,tense,True,genuine_argument,cheerful,0,neutral,0
+S0319,a: indha job enaku romba mukkiyam b: en family um mukkiyam. idhu enaku ok illa,tx,tense,True,serious_disagreement,loving,1,loving,1
+S0324,a: பெங்களூருக்கு போகணும்னு தோணுது b: என் அப்பா அம்மாவை விட்டு வர முடியாது a: இந்த வேலை எனக்கு ரொம்ப முக்கியம் 😤 b: என் குடும்பமும் முக்கியம். இது எனக்கு சரியில்ல,ta,tense,True,serious_disagreement,neutral,0,tense,0
+S0325,a: இந்த வேலை எனக்கு ரொம்ப முக்கியம் b: என் குடும்பமும் முக்கியம். இது எனக்கு சரியில்ல,ta,tense,True,serious_disagreement,loving,0,loving,0
+S0347,a: அப்ப என்ன பண்றது? சுத்தி சுத்தி வரோம் b: தெரியல. ரொம்ப சலிப்பா இருக்கு,ta,tense,True,serious_disagreement,low,0,low,0
+S0619,"a: edho, eppavume un mela erichal thaan b: appo enkooda pesadha, enakum kovam",tx,tense,True,hurtful_insults,neutral,0,neutral,0
+S0806,a: vera enna sollanum? b: onnum venam. innum kovama iruken,tx,tense,True,unresolved_argument,tense,0,tense,0
+S0825,"a: seri. edho onnu b: adhu ok maari illa a: fine nu sonnen la. vidu, erichala iruku a: parcel vandhucha?",tx,tense,True,unresolved_argument,neutral,0,neutral,0
+S0828,"a: adhu ok maari illa b: fine nu sonnen la. vidu, erichala iruku",tx,tense,True,unresolved_argument,low,0,low,0
+S0831,"a: I love you, can we stop fighting? b: Love doesn't mean you can ignore me a: I'm not ignoring you! b: You are, and it makes me angry",en,tense,True,unresolved_argument,tense,0,tense,0
+S0833,"a: I love you, can we stop fighting? b: Love doesn't mean you can ignore me a: I'm not ignoring you! b: You are, and it makes me angry",en,tense,True,unresolved_argument,tense,0,tense,0
+S0834,"a: Love doesn't mean you can ignore me b: I'm not ignoring you! a: You are, and it makes me angry a: where's the umbrella?",en,tense,True,unresolved_argument,tense,0,tense,0
+S0836,"a: I love you, can we stop fighting? 😤 b: Love doesn't mean you can ignore me a: I'm not ignoring you! b: You are, and it makes me angry",en,tense,True,unresolved_argument,tense,0,tense,0
+S0838,"a: love you, sanda podama irukalama? b: love na enna ignore pannalam nu illa a: naan ignore pannala! b: panra, adhu kovam varudhu",tx,tense,True,unresolved_argument,tense,0,tense,0
+S0839,"a: luv u, sanda poadma irukalama? b: love na enna igonre pannalam nu illa a: na ingore pannala b: panra, adhu kovammm varudhu",tx,tense,True,unresolved_argument,tense,0,tense,0
+S0840,"a: love you, sanda podama irukalama? b: love na enna ignore pannalam nu illa a: naan ignore pannala! b: panra, adhu kovam varudhu",tx,tense,True,unresolved_argument,tense,0,tense,0
+S0842,"a: love you, sanda podama irukalama? a: naan ignore pannala! b: love na enna ignore pannalam nu illa b: panra, adhu kovam varudhu",tx,tense,True,unresolved_argument,tense,0,tense,0
+S0843,"a: love you, sanda podama irukalama? b: love na enna ignore pannalam nu illa a: naan ignore pannala! b: panra, adhu kovam varudhu 😤",tx,tense,True,unresolved_argument,tense,0,tense,0
+S0845,"a: I love you, can we stop fighting? b: love na enna ignore pannalam nu illa a: I'm not ignoring you! b: panra, adhu kovam varudhu",mixed,tense,True,unresolved_argument,tense,0,tense,0
+S0846,"a: love you, sanda podama irukalama? b: Love doesn't mean you can ignore me a: naan ignore pannala! b: You are, and it makes me angry",mixed,tense,True,unresolved_argument,tense,0,tense,0
+S1339,"a: Oh wow, love how you forgot our anniversary 🙄 b: I said I'm sorry a: Sure. 'Sorry'. So romantic of you b: Please don't be like this",en,tense,True,sarcastic_affection_hostile,tense,0,tense,0
+S1340,"a: oh wow, luv how u forogt our anniversary 🙄 b: i said im sry a: sure. 'sry'. soooo romantic of u b: pls don't be like this",en,tense,True,sarcastic_affection_hostile,tense,0,tense,0
+S1341,"a: Oh wow, love how you forgot our anniversary 🙄 b: I said I'm sorry a: Sure. 'Sorry'. So romantic of you b: Please don't be like this",en,tense,True,sarcastic_affection_hostile,tense,0,tense,0
+S1343,"a: Oh wow, love how you forgot our anniversary 🙄 a: Sure. 'Sorry'. So romantic of you b: I said I'm sorry b: Please don't be like this",en,tense,True,sarcastic_affection_hostile,tense,0,tense,0
+S1344,"a: Oh wow, love how you forgot our anniversary b: I said I'm sorry a: Sure. 'Sorry'. So romantic of you b: Please don't be like this",en,tense,True,sarcastic_affection_hostile,tense,0,tense,0
+S1345,a: Sure. 'Sorry'. So romantic of you b: Please don't be like this,en,tense,True,sarcastic_affection_hostile,tense,0,tense,0
+S1346,"a: wow, namma anniversary ah marandhadhu romba romantic 🙄 b: sorry nu sonnen la a: aama 'sorry'. romba sweet nee b: ipdi pesadha please",tx,tense,True,sarcastic_affection_hostile,low,0,tense,0
+S1347,"a: wow, namma anniversary ah marandhahdu romba romantic 🙄 b: sry nu sonnen la a: aama 'sorry'. romba sweet nee b: ipdi pesadha pelase",tx,tense,True,sarcastic_affection_hostile,low,0,tense,0
+S1348,"a: wow, namma anniversary ah marandhadhu romba romantic 🙄 b: sorry nu sonnen la a: aama 'sorry'. romba sweet nee b: ipdi pesadha please",tx,tense,True,sarcastic_affection_hostile,low,0,tense,0
+S1350,"a: wow, namma anniversary ah marandhadhu romba romantic 🙄 a: aama 'sorry'. romba sweet nee b: sorry nu sonnen la b: ipdi pesadha please",tx,tense,True,sarcastic_affection_hostile,low,0,tense,0
+S1351,"a: wow, namma anniversary ah marandhadhu romba romantic b: sorry nu sonnen la a: aama 'sorry'. romba sweet nee b: ipdi pesadha please",tx,tense,True,sarcastic_affection_hostile,low,0,tense,0
+S1352,a: aama 'sorry'. romba sweet nee b: ipdi pesadha please,tx,tense,True,sarcastic_affection_hostile,low,0,tense,0
+S1359,"a: Oh wow, love how you forgot our anniversary 🙄 b: sorry nu sonnen la a: Sure. 'Sorry'. So romantic of you b: ipdi pesadha please",mixed,tense,True,sarcastic_affection_hostile,loving,0,tense,0
+S1360,"a: wow, namma anniversary ah marandhadhu romba romantic 🙄 b: I said I'm sorry a: aama 'sorry'. romba sweet nee b: Please don't be like this",mixed,tense,True,sarcastic_affection_hostile,low,0,tense,0
+S1361,"a: Great, another weekend alone. Love that for me b: I told you this trip was for work a: Of course. Work always wins. Amazing b: You know that's not fair",en,tense,True,sarcastic_affection_hostile,loving,0,loving,0
+S1362,"a: great, another weekend alone. love that for me b: i told u this trip was for work a: of course. work always wins. amazing b: you know that's not fair",en,tense,True,sarcastic_affection_hostile,loving,0,loving,0
+S1363,"a: Great, another weekend alone. Love that for me b: I told you this trip was for work a: Of course. Work always wins. Amazing b: You know that's not fair",en,tense,True,sarcastic_affection_hostile,loving,0,loving,0
+S1365,"a: Great, another weekend alone. Love that for me a: Of course. Work always wins. Amazing b: I told you this trip was for work b: You know that's not fair",en,tense,True,sarcastic_affection_hostile,loving,0,loving,1
+S1366,"a: Great, another weekend alone. Love that for me 😤 b: I told you this trip was for work a: Of course. Work always wins. Amazing b: You know that's not fair",en,tense,True,sarcastic_affection_hostile,loving,0,loving,1
+S1367,a: Of course. Work always wins. Amazing b: You know that's not fair,en,tense,True,sarcastic_affection_hostile,cheerful,0,cheerful,0
+S1368,"a: super, innoru weekend thaniya. semma b: idhu work trip nu sonnen a: aama. eppavume work thaan jeyikum. amazing b: idhu nyayam illa nu unaku theriyum",tx,tense,True,sarcastic_affection_hostile,cheerful,0,cheerful,0
+S1369,"a: super, innoru weekend thaniya. semma b: idhu work trip nu sonnen a: aama. eppavume work tan jeyikum. amazing b: idhu nyayam illa nu unaku theiryum",tx,tense,True,sarcastic_affection_hostile,cheerful,0,cheerful,0
+S1370,"a: super, innoru weekend thaniya. semma b: idhu work trip nu sonnen a: aama. eppavume work thaan jeyikum. amazing b: idhu nyayam illa nu unaku theriyum",tx,tense,True,sarcastic_affection_hostile,cheerful,0,cheerful,0
+S1371,a: idhu work trip nu sonnen b: aama. eppavume work thaan jeyikum. amazing a: idhu nyayam illa nu unaku theriyum b: station la iruken,tx,tense,True,sarcastic_affection_hostile,low,0,neutral,0
+S1372,"a: super, innoru weekend thaniya. semma a: aama. eppavume work thaan jeyikum. amazing b: idhu work trip nu sonnen b: idhu nyayam illa nu unaku theriyum",tx,tense,True,sarcastic_affection_hostile,cheerful,0,cheerful,0
+S1373,"a: super, innoru weekend thaniya. semma b: idhu work trip nu sonnen a: aama. eppavume work thaan jeyikum. amazing b: idhu nyayam illa nu unaku theriyum 😤",tx,tense,True,sarcastic_affection_hostile,cheerful,0,cheerful,0
+S1374,a: aama. eppavume work thaan jeyikum. amazing b: idhu nyayam illa nu unaku theriyum,tx,tense,True,sarcastic_affection_hostile,cheerful,0,neutral,0
+S1375,"a: Great, another weekend alone. Love that for me b: idhu work trip nu sonnen a: Of course. Work always wins. Amazing b: idhu nyayam illa nu unaku theriyum",mixed,tense,True,sarcastic_affection_hostile,loving,0,loving,0
+S1376,"a: super, innoru weekend thaniya. semma b: I told you this trip was for work a: aama. eppavume work thaan jeyikum. amazing b: You know that's not fair",mixed,tense,True,sarcastic_affection_hostile,cheerful,0,cheerful,0

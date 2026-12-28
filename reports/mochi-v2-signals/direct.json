@@ -1,0 +1,147 @@
+{
+  "English": {
+    "previous_english_only": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 6,
+      "tn": 7,
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "f1": 0.36363636363636365
+    },
+    "candidate": {
+      "tp": 8,
+      "fp": 2,
+      "fn": 0,
+      "tn": 6,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8888888888888888
+    }
+  },
+  "Hindi": {
+    "previous_english_only": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "tn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "candidate": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 2,
+      "tn": 7,
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1": 0.8
+    }
+  },
+  "Hinglish": {
+    "previous_english_only": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "tn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "candidate": {
+      "tp": 5,
+      "fp": 1,
+      "fn": 3,
+      "tn": 7,
+      "precision": 0.8333333333333334,
+      "recall": 0.625,
+      "f1": 0.7142857142857143
+    }
+  },
+  "Tamil": {
+    "previous_english_only": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "tn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "candidate": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "tn": 7,
+      "precision": 0.8,
+      "recall": 0.5,
+      "f1": 0.6153846153846154
+    }
+  },
+  "Tanglish": {
+    "previous_english_only": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "tn": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "candidate": {
+      "tp": 6,
+      "fp": 2,
+      "fn": 2,
+      "tn": 6,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75
+    }
+  },
+  "total": {
+    "previous_english_only": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 38,
+      "tn": 39,
+      "precision": 0.6666666666666666,
+      "recall": 0.05,
+      "f1": 0.09302325581395349
+    },
+    "candidate": {
+      "tp": 29,
+      "fp": 7,
+      "fn": 11,
+      "tn": 33,
+      "precision": 0.8055555555555556,
+      "recall": 0.725,
+      "f1": 0.7631578947368421
+    }
+  },
+  "threshold": 0,
+  "dev_f1_and_scale": [
+    [
+      0.85,
+      0
+    ],
+    [
+      0.9473684210526315,
+      1
+    ],
+    [
+      0.9743589743589743,
+      2
+    ],
+    [
+      0.9743589743589743,
+      3
+    ],
+    [
+      0.9743589743589743,
+      5
+    ]
+  ],
+  "training": 160,
+  "dev": 40
+}

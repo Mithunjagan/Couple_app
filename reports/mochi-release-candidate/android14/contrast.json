@@ -1,0 +1,68 @@
+{
+  "pairs": 10,
+  "quiet": 10,
+  "warmAllowed": 10,
+  "warmExplicit": 10,
+  "results": [
+    {
+      "language": "English",
+      "family": "library",
+      "quiet": "PAUSE",
+      "warm": "LOVING"
+    },
+    {
+      "language": "English",
+      "family": "duet",
+      "quiet": "PAUSE",
+      "warm": "JOY"
+    },
+    {
+      "language": "Hindi",
+      "family": "diary",
+      "quiet": "PAUSE",
+      "warm": "LOVING"
+    },
+    {
+      "language": "Hindi",
+      "family": "quiz",
+      "quiet": "PAUSE",
+      "warm": "JOY"
+    },
+    {
+      "language": "Hinglish",
+      "family": "postcard",
+      "quiet": "PAUSE",
+      "warm": "LOVING"
+    },
+    {
+      "language": "Hinglish",
+      "family": "kite",
+      "quiet": "PAUSE",
+      "warm": "JOY"
+    },
+    {
+      "language": "Tamil",
+      "family": "flower",
+      "quiet": "PAUSE",
+      "warm": "LOVING"
+    },
+    {
+      "language": "Tamil",
+      "family": "puzzle",
+      "quiet": "PAUSE",
+      "warm": "JOY"
+    },
+    {
+      "language": "Tanglish",
+      "family": "photo",
+      "quiet": "PAUSE",
+      "warm": "LOVING"
+    },
+    {
+      "language": "Tanglish",
+      "family": "chess",
+      "quiet": "PAUSE",
+      "warm": "JOY"
+    }
+  ]
+}

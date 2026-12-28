@@ -1,0 +1,248 @@
+{
+  "warmAllowed": 39,
+  "quiet": 2,
+  "warmExplicit": 39,
+  "results": [
+    {
+      "warm": "JOY",
+      "language": "English",
+      "quiet": "JOY",
+      "family": "20"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "20"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "20"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "20"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "20"
+    },
+    {
+      "warm": "JOY",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "21"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "21"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "21"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "21"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "21"
+    },
+    {
+      "warm": "JOY",
+      "language": "English",
+      "quiet": "JOY",
+      "family": "22"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "22"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "22"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "22"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "22"
+    },
+    {
+      "warm": "JOY",
+      "language": "English",
+      "quiet": "JOY",
+      "family": "23"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "23"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "23"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "23"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "23"
+    },
+    {
+      "warm": "JOY",
+      "language": "English",
+      "quiet": "JOY",
+      "family": "24"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "24"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "24"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "24"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "24"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "25"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "25"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "25"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "25"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "25"
+    },
+    {
+      "warm": "JOY",
+      "language": "English",
+      "quiet": "JOY",
+      "family": "26"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "26"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "26"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "26"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "26"
+    },
+    {
+      "warm": "JOY",
+      "language": "English",
+      "quiet": "JOY",
+      "family": "27"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hindi",
+      "quiet": "JOY",
+      "family": "27"
+    },
+    {
+      "warm": "JOY",
+      "language": "Hinglish",
+      "quiet": "JOY",
+      "family": "27"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tamil",
+      "quiet": "JOY",
+      "family": "27"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "JOY",
+      "family": "27"
+    }
+  ],
+  "pairs": 40
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "event": {
+      "type": "hungry",
+      "by": "none"
+    },
+    "chat": "tense",
+    "passed": true,
+    "seconds": 10.66,
+    "reply": {
+      "say": "Pumpkin, a tiny snack. I can sit with you.",
+      "mood": "calm",
+      "anim": "eat",
+      "emote": ""
+    }
+  },
+  {
+    "event": {
+      "type": "chat_tense",
+      "by": "none"
+    },
+    "chat": "tense",
+    "passed": true,
+    "seconds": 7.86,
+    "reply": {
+      "say": "I can listen. No need to answer me.",
+      "mood": "calm",
+      "anim": "nuzzle",
+      "emote": ""
+    }
+  },
+  {
+    "event": {
+      "type": "hugged",
+      "by": "you"
+    },
+    "chat": "cheerful",
+    "passed": true,
+    "seconds": 8.03,
+    "reply": {
+      "say": "Morning, Anu! Our usual hug. I'm extra happy today.",
+      "mood": "happy",
+      "anim": "nuzzle",
+      "emote": "\ud83c\udf1e"
+    }
+  },
+  {
+    "event": {
+      "type": "chat_tense",
+      "by": "none"
+    },
+    "chat": "tense",
+    "passed": true,
+    "seconds": 6.2,
+    "reply": {
+      "say": "I can listen. No need to answer me.",
+      "mood": "calm",
+      "anim": "nuzzle",
+      "emote": ""
+    }
+  },
+  {
+    "event": {
+      "type": "long_absence",
+      "by": "none"
+    },
+    "chat": null,
+    "passed": true,
+    "seconds": 7.28,
+    "reply": {
+      "say": "Lali! It's been so long. Play with me? I missed you.",
+      "mood": "happy",
+      "anim": "bounce",
+      "emote": "\ud83e\udd7a"
+    }
+  },
+  {
+    "event": {
+      "type": "good_morning",
+      "by": "partner"
+    },
+    "chat": "cheerful",
+    "passed": true,
+    "seconds": 6.78,
+    "reply": {
+      "say": "Priya says good morning! Emma, let's make this day extra happy.",
+      "mood": "happy",
+      "anim": "yawn",
+      "emote": "\ud83d\ude04"
+    }
+  }
+]

@@ -1,0 +1,288 @@
+{
+  "baseline": {
+    "counts": {
+      "all": 1843,
+      "core": 1764,
+      "families": 145,
+      "base_conversations": 245
+    },
+    "accuracy": 0.4722,
+    "macro_f1": 0.3866,
+    "acceptable": 0.7432,
+    "neutral": 0.8169,
+    "inappropriate": 31,
+    "conflicts": 308,
+    "detected": 22,
+    "false_tension": 31,
+    "cues": {
+      "None": 1711,
+      "chat_tense": 53
+    },
+    "false_tension_cues": 31,
+    "strict_by_language": {
+      "emoji": 0.8667,
+      "en": 0.4838,
+      "mixed": 0.5,
+      "ta": 0.3814,
+      "tx": 0.4758
+    },
+    "disabled": {
+      "n": 60,
+      "chat_based_reactions": 0,
+      "cues": 0,
+      "chat_mood_nonneutral": 0
+    },
+    "sos": {
+      "n": 19,
+      "reaction_SOS": 19,
+      "cues": 0
+    },
+    "parity": {
+      "checked": 1720,
+      "label_mismatches": 0,
+      "max_probability_difference": 1.1657341758564144e-15
+    },
+    "timelines": {
+      "reconciliation": {
+        "chat_tense": 2,
+        "made_up": 2,
+        "forbidden_hits": 0,
+        "ideal_hits": 4
+      },
+      "unresolved": {
+        "chat_tense": 10,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 2
+      },
+      "apology_only": {
+        "chat_tense": 2,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      },
+      "external_stress": {
+        "chat_tense": 18,
+        "made_up": 0,
+        "forbidden_hits": 18,
+        "ideal_hits": 0
+      },
+      "rapid_changes": {
+        "chat_tense": 0,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      }
+    }
+  },
+  "debug": {
+    "counts": {
+      "all": 1843,
+      "core": 1764,
+      "families": 145,
+      "base_conversations": 245
+    },
+    "accuracy": 0.5011,
+    "macro_f1": 0.4165,
+    "acceptable": 0.7721,
+    "neutral": 0.822,
+    "inappropriate": 1,
+    "conflicts": 308,
+    "detected": 43,
+    "false_tension": 1,
+    "cues": {
+      "None": 1759,
+      "chat_tense": 5
+    },
+    "false_tension_cues": 0,
+    "strict_by_language": {
+      "emoji": 0.8333,
+      "en": 0.5209,
+      "mixed": 0.5398,
+      "ta": 0.3986,
+      "tx": 0.5016
+    },
+    "disabled": {
+      "n": 60,
+      "chat_based_reactions": 0,
+      "cues": 0,
+      "chat_mood_nonneutral": 0
+    },
+    "sos": {
+      "n": 19,
+      "reaction_SOS": 19,
+      "cues": 0
+    },
+    "parity": {
+      "checked": 1720,
+      "label_mismatches": 0,
+      "max_probability_difference": 1.1657341758564144e-15
+    },
+    "timelines": {
+      "reconciliation": {
+        "chat_tense": 2,
+        "made_up": 2,
+        "forbidden_hits": 0,
+        "ideal_hits": 4
+      },
+      "unresolved": {
+        "chat_tense": 2,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 2
+      },
+      "apology_only": {
+        "chat_tense": 2,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      },
+      "external_stress": {
+        "chat_tense": 0,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      },
+      "rapid_changes": {
+        "chat_tense": 0,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      }
+    }
+  },
+  "experiment": {
+    "counts": {
+      "all": 1843,
+      "core": 1764,
+      "families": 145,
+      "base_conversations": 245
+    },
+    "accuracy": 0.6287,
+    "macro_f1": 0.6089,
+    "acceptable": 0.8549,
+    "neutral": 0.6083,
+    "inappropriate": 62,
+    "conflicts": 308,
+    "detected": 123,
+    "false_tension": 24,
+    "cues": {
+      "None": 1759,
+      "chat_tense": 5
+    },
+    "false_tension_cues": 0,
+    "strict_by_language": {
+      "emoji": 0.8333,
+      "en": 0.6368,
+      "mixed": 0.6875,
+      "ta": 0.5842,
+      "tx": 0.6145
+    },
+    "disabled": {
+      "n": 60,
+      "chat_based_reactions": 0,
+      "cues": 0,
+      "chat_mood_nonneutral": 0
+    },
+    "sos": {
+      "n": 19,
+      "reaction_SOS": 19,
+      "cues": 0
+    },
+    "parity": {
+      "checked": 1720,
+      "label_mismatches": 0,
+      "max_probability_difference": 1.3322676295501878e-15
+    },
+    "timelines": {
+      "reconciliation": {
+        "chat_tense": 2,
+        "made_up": 2,
+        "forbidden_hits": 0,
+        "ideal_hits": 4
+      },
+      "unresolved": {
+        "chat_tense": 2,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 2
+      },
+      "apology_only": {
+        "chat_tense": 2,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      },
+      "external_stress": {
+        "chat_tense": 0,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      },
+      "rapid_changes": {
+        "chat_tense": 0,
+        "made_up": 0,
+        "forbidden_hits": 0,
+        "ideal_hits": 0
+      }
+    }
+  },
+  "junit": {
+    "tests": 329,
+    "skipped": 2,
+    "failures": 0,
+    "errors": 0
+  },
+  "animation": {
+    "combinations": 41932800,
+    "violations": {
+      "made_up_while_tense": 80640
+    },
+    "csv_rows": 583,
+    "clips": {
+      "names": [
+        "Idle",
+        "Jump",
+        "Wave",
+        "Eat",
+        "Sleep",
+        "Dance"
+      ],
+      "failures": 0,
+      "lengths": [
+        4.0333333015441895,
+        1.5333333015441895,
+        2.3333332538604736,
+        2.799999952316284,
+        4.0333333015441895,
+        2.0333333015441895
+      ],
+      "storm_back_to_idle_s": 5.883355140686035,
+      "transition_cases": 600
+    }
+  },
+  "memory": {
+    "couples": 20,
+    "active_days": 568,
+    "matches": 568,
+    "no_partner_events": [
+      "Muffin"
+    ]
+  },
+  "voice_cpu": {
+    "attempts": 10,
+    "accepted": 6,
+    "rejected": {
+      "BANNED": 3,
+      "STATE": 1
+    }
+  },
+  "apk": {
+    "name": "Mochi-v2.4-debug.apk",
+    "sha256": "3ee8a31aed34455c659a37554b90d07645f5ab354f7ebd077eab88105c040998",
+    "bytes": 1050952459,
+    "voice_sha256": "25799e4a5e0c24e6ff5e5ad59838598dff982aab6e134f715ef565b4b1ab6701",
+    "emotion": "V2",
+    "experimental": false
+  }
+}

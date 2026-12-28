@@ -1,0 +1,44 @@
+{
+  "task": "civil",
+  "counts": {
+    "test": 96629,
+    "dev": 95970,
+    "train": 49651
+  },
+  "removed": {
+    "empty_or_overlap": 2780
+  },
+  "dev": {
+    "macro_f1": 0.2898032200357782,
+    "micro_f1": 0.2898032200357782,
+    "labels": {
+      "threat": {
+        "n": 95970,
+        "positive": 222,
+        "flagged": 337,
+        "tp": 81,
+        "precision": 0.2403560830860534,
+        "recall": 0.36486486486486486,
+        "f1": 0.2898032200357782,
+        "average_precision": 0.19666398376561584
+      }
+    }
+  },
+  "test": {
+    "macro_f1": 0.2774774774774775,
+    "micro_f1": 0.2774774774774775,
+    "labels": {
+      "threat": {
+        "n": 96629,
+        "positive": 219,
+        "flagged": 336,
+        "tp": 77,
+        "precision": 0.22916666666666666,
+        "recall": 0.3515981735159817,
+        "f1": 0.2774774774774775,
+        "average_precision": 0.21554126314030453
+      }
+    }
+  },
+  "sha256": "ba50da6d5aff842a8411cc2b36cd82212ea1b146f1047c7b62de7914d68ccc84"
+}

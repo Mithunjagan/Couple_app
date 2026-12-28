@@ -1,0 +1,73 @@
+{
+  "source": "https://huggingface.co/datasets/Horizon-Labs/go-emotions-multilingual/resolve/cc727546c7745d874677b0f1f303f78f68536a2b/train.parquet",
+  "sha256": "a09334a96aece4736053fe218eabd50a68ff0d52fcc96264c98f0bb38f191716",
+  "counts": {
+    "brighter_hin": 2551,
+    "brighter_eng": 2756,
+    "hinemo": 1493,
+    "go_hindi": 1892,
+    "go_original": 1889,
+    "fictional": 115,
+    "anchors": 278
+  },
+  "benchmark": {
+    "English": {
+      "n": 240,
+      "candidate": {
+        "micro": 0.5419847328244275,
+        "macro": 0.5532160076790883,
+        "exact": 82
+      },
+      "existing_task": "brighter_eng",
+      "existing": {
+        "micro": 0.29936305732484075,
+        "macro": 0.282073390438828,
+        "exact": 20
+      }
+    },
+    "Hindi": {
+      "n": 120,
+      "candidate": {
+        "micro": 0.5692883895131086,
+        "macro": 0.5770343102641239,
+        "exact": 45
+      },
+      "existing_task": "brighter_hin",
+      "existing": {
+        "micro": 0.582010582010582,
+        "macro": 0.554020921869892,
+        "exact": 65
+      }
+    },
+    "Hinglish": {
+      "n": 120,
+      "candidate": {
+        "micro": 0.3389830508474576,
+        "macro": 0.318465523367325,
+        "exact": 16
+      },
+      "existing_task": "hinemo",
+      "existing": {
+        "micro": 0.36283185840707965,
+        "macro": 0.28809043712047466,
+        "exact": 31
+      }
+    },
+    "Tamil": {
+      "n": 120,
+      "candidate": {
+        "micro": 0.35514018691588783,
+        "macro": 0.33134267580437354,
+        "exact": 16
+      }
+    },
+    "Tanglish": {
+      "n": 120,
+      "candidate": {
+        "micro": 0.3525423728813559,
+        "macro": 0.34094219505984213,
+        "exact": 19
+      }
+    }
+  }
+}

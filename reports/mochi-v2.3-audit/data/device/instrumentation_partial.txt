@@ -1,0 +1,6 @@
+INSTRUMENTATION_STATUS: offline=airplane=false active_network=true
+INSTRUMENTATION_STATUS: tone_load_ms=2597
+INSTRUMENTATION_STATUS: tone_predict_ms=16 (low)
+INSTRUMENTATION_STATUS: candidate_ms=10
+INSTRUMENTATION_STATUS: candidate=mochi-v23.gguf 986054688 B, stamp 25799e4a5e0c…
+INSTRUMENTATION_STATUS: pss_before_mb=141

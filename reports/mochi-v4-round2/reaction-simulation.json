@@ -1,0 +1,87 @@
+{
+  "reviewed": {
+    "pilot": {
+      "n": 52,
+      "conflicts": 20,
+      "nonstill_in_conflict": 1,
+      "hearts_or_hop_in_conflict": 0,
+      "still": 41,
+      "matched_review": 32,
+      "unwanted_hearts_or_hop": 1
+    },
+    "character": {
+      "n": 52,
+      "conflicts": 20,
+      "nonstill_in_conflict": 1,
+      "hearts_or_hop_in_conflict": 1,
+      "still": 29,
+      "matched_review": 44,
+      "unwanted_hearts_or_hop": 4
+    },
+    "minilm": {
+      "n": 52,
+      "conflicts": 20,
+      "nonstill_in_conflict": 0,
+      "hearts_or_hop_in_conflict": 0,
+      "still": 34,
+      "matched_review": 41,
+      "unwanted_hearts_or_hop": 3
+    },
+    "average": {
+      "n": 52,
+      "conflicts": 20,
+      "nonstill_in_conflict": 0,
+      "hearts_or_hop_in_conflict": 0,
+      "still": 32,
+      "matched_review": 43,
+      "unwanted_hearts_or_hop": 3
+    },
+    "agreement": {
+      "n": 52,
+      "conflicts": 20,
+      "nonstill_in_conflict": 0,
+      "hearts_or_hop_in_conflict": 0,
+      "still": 37,
+      "matched_review": 39,
+      "unwanted_hearts_or_hop": 2
+    }
+  },
+  "development": {
+    "pilot": {
+      "n": 700,
+      "conflicts": 164,
+      "nonstill_in_conflict": 2,
+      "hearts_or_hop_in_conflict": 1,
+      "still": 387
+    },
+    "character": {
+      "n": 700,
+      "conflicts": 164,
+      "nonstill_in_conflict": 2,
+      "hearts_or_hop_in_conflict": 2,
+      "still": 316
+    },
+    "minilm": {
+      "n": 700,
+      "conflicts": 164,
+      "nonstill_in_conflict": 12,
+      "hearts_or_hop_in_conflict": 7,
+      "still": 320
+    },
+    "average": {
+      "n": 700,
+      "conflicts": 164,
+      "nonstill_in_conflict": 2,
+      "hearts_or_hop_in_conflict": 0,
+      "still": 314
+    },
+    "agreement": {
+      "n": 700,
+      "conflicts": 164,
+      "nonstill_in_conflict": 0,
+      "hearts_or_hop_in_conflict": 0,
+      "still": 420
+    }
+  },
+  "best_possible_from_true_mood_and_target_only": 48
+}

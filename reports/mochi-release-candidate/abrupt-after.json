@@ -1,0 +1,248 @@
+{
+  "warmAllowed": 0,
+  "quiet": 40,
+  "warmExplicit": 0,
+  "results": [
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "20"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "20"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "20"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "20"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "20"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "21"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "21"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "21"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "21"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "21"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "22"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "22"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "22"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "22"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "22"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "23"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "23"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "23"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "23"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "23"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "24"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "24"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "24"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "24"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "24"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "25"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "25"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "25"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "25"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "25"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "26"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "26"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "26"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "26"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "26"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "27"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "27"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "27"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "27"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "27"
+    }
+  ],
+  "pairs": 40
+}

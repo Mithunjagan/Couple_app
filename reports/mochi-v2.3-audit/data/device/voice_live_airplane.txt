@@ -1,0 +1,12 @@
+--------- beginning of main
+12-28 10:27:28.406 I/MochiVoice(21487): first words after 5971 ms, model, brain loaded true, whole line after 8850 ms, live
+12-28 10:27:37.366 I/MochiVoice(21487): first words after 3746 ms, model, brain loaded true, whole line after 6378 ms, live
+12-28 10:27:46.567 I/MochiVoice(21487): first words after 4048 ms, model, brain loaded true, whole line after 6839 ms, live
+12-28 10:27:54.791 I/MochiVoice(21487): first words after 4185 ms, model, brain loaded true, whole line after 6467 ms, live
+12-28 10:28:02.790 I/MochiVoice(21487): first words after 4252 ms, model, brain loaded true, whole line after 6442 ms, live
+12-28 10:28:11.147 I/MochiVoice(21487): first words after 4020 ms, model, brain loaded true, whole line after 6719 ms, live
+12-28 10:28:19.554 I/MochiVoice(21487): first words after 4037 ms, model, brain loaded true, whole line after 6473 ms, live
+12-28 10:28:28.380 I/MochiVoice(21487): first words after 3802 ms, model, brain loaded true, whole line after 6575 ms, live
+12-28 10:28:38.527 I/MochiVoice(21487): first words after 4234 ms, model, brain loaded true, whole line after 7580 ms, live
+12-28 10:28:48.170 I/MochiVoice(21487): first words after 7126 ms, fallback, brain loaded true, whole line after 7126 ms, live
+12-28 10:28:49.733 I/MochiVoice(21487): 10 replies: total 90205 ms, first words min 3746 max 7126 avg 4542 ms

@@ -1,0 +1,20 @@
+{
+  "expression_thresholds": {
+    "cheerful": 0.35,
+    "loving": 0.39,
+    "low": 0.35,
+    "tense": 0.38
+  },
+  "labels": {
+    "neutral": 66,
+    "loving": 57,
+    "cheerful": 57,
+    "low": 60,
+    "tense": 78
+  },
+  "n": 318,
+  "families": 106,
+  "grouped_cv_macro_f1": 0.8489003628505942,
+  "grouped_cv_correct": 272,
+  "sha256": "0bc73fcf7783ba3adfc0c162abbc3e158f5079fccfb94e5f53fa51a7c1a7f35f"
+}

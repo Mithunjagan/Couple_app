@@ -1,0 +1,17 @@
+{
+  "training": 1420,
+  "dev": 300,
+  "dev_pause": 166,
+  "dev_warm": 107,
+  "expression_cut": 0.7,
+  "dev_expression": 33,
+  "dev_errors": 0,
+  "chosen": {
+    "cut": 0.6,
+    "tp": 129,
+    "fp": 10,
+    "warm_block": 3
+  },
+  "sha256": "7be4dc43cc005fbc2af6490a994be485279ad6c27d8c2625931ed33dd7daf385",
+  "features": 18000
+}

@@ -1,0 +1,46 @@
+{
+  "task": "tamil_offensive",
+  "counts": {
+    "train": 33263,
+    "dev": 4139,
+    "test": 4142
+  },
+  "removed": {
+    "repeat": 308,
+    "conflict_or_cross_split": 140,
+    "empty_short_or_reserved": 1
+  },
+  "dev": {
+    "macro_f1": 0.6759966072943172,
+    "micro_f1": 0.6759966072943172,
+    "labels": {
+      "offensive": {
+        "n": 4139,
+        "positive": 1010,
+        "flagged": 1348,
+        "tp": 797,
+        "precision": 0.591246290801187,
+        "recall": 0.7891089108910891,
+        "f1": 0.6759966072943172,
+        "average_precision": 0.6989290320227706
+      }
+    }
+  },
+  "test": {
+    "macro_f1": 0.6702568351284176,
+    "micro_f1": 0.6702568351284176,
+    "labels": {
+      "offensive": {
+        "n": 4142,
+        "positive": 1026,
+        "flagged": 1388,
+        "tp": 809,
+        "precision": 0.5828530259365994,
+        "recall": 0.7884990253411306,
+        "f1": 0.6702568351284176,
+        "average_precision": 0.7211248174652468
+      }
+    }
+  },
+  "sha256": "2a3f4d792ed70e963e9bcc04f806d7b416d30038dd3ccbb13644f3ad6d24ec18"
+}

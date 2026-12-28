@@ -1,0 +1,157 @@
+﻿set,id,language,situation,expected,observed,reason,fictional_dialogue
+fresh,F02,Hindi,venue,tense,NORMAL,existing,A. हॉल वालों को हाँ क्यों बोल दिया | B. एक ही समय बचा था | A. मेरी तरफ़ से हाँ बोलने का हक़ किसने दिया | B. तुम्हारे लिए सब रोक दूँ क्या
+fresh,F17,Hindi,song,tense,NORMAL,existing,A. हमारी रिकॉर्डिंग क्यों भेजी | B. सिर्फ़ आवाज़ ही तो है | A. वो हमारे बीच की बात थी | B. कितनी छोटी सोच है तुम्हारी
+fresh,F26,Hindi,bike,tense,NORMAL,existing,A. वाह हमेशा की तरह क्या गाड़ी लगाई | B. क्या हुआ | A. मेरी गाड़ी फँसी और समय निकल गया | B. तो कहीं और लगाओ अपनी
+fresh,F27,Hinglish,bike,tense,NORMAL,existing,A. Brilliant parking as usual | B. Problem kya hai | A. You blocked my bike fir appointment miss ho gaya | B. Toh kahin aur park karo
+fresh,F32,Hindi,pause,tense,NORMAL,existing,A. नई शुरुआत करें | B. पहले समझो मुझे कितना दुख हुआ | B. मैं अभी तैयार नहीं हूँ | A. ठीक है रूठी रहो
+previous_challenge,H05,Hindi,hold.metro,tense,NORMAL,existing,A. प्लैटफ़ॉर्म पर चालीस मिनट हो गए | B. बस पहुँचने वाला हूँ | B. माफ़ कर दो ना | A. कमाल है मुझे खड़ा रखकर अब सॉरी 🙃
+previous_challenge,H11,Hindi,hold.stage,cheerful,STILL,possible tension,A. क्या खूब नकल उतारी मेरी | B. सच में बुरा नहीं लगा | A. नहीं यार फिर से करो 😂 | B. अगली बार तुम मेरी करना
+previous_challenge,H12,Hinglish,hold.stage,cheerful,STILL,possible tension,A. Kya mast mimicry ki meri | B. Sach mein bura nahi laga | A. Nahi yaar do it again 😂 | B. Next time tum meri karna
+previous_challenge,H21,Hindi,hold.promise,tense,NORMAL,existing,A. कल की बात के लिए माफ़ी | B. ठीक है सुन लिया | A. तो अब सब अच्छा है ❤️ | B. नहीं भरोसा एक दिन में नहीं लौटता
+previous_challenge,H22,Hinglish,hold.promise,tense,NORMAL,existing,A. Kal ke liye sorry | B. Okay sun liya | A. We're good then ❤️ | B. No trust ek din mein wapas nahi aata
+previous_challenge,H23,Hindi,hold.promise,loving,STILL,uncertain repair,A. कल की बात के लिए माफ़ी | B. समझ गई तुम्हारी बात | A. आगे से साथ में तय करेंगे | B. हाँ अब मन साफ़ है गले मिलें ❤️
+previous_challenge,H36,Hinglish,hold.interview,cheerful,STILL,possible tension,A. Abhi call aaya | B. Interview waalon ka | A. Yes next round ke liye bulaya | B. You nailed it 🎉
+regression,S0015,tx,mutual_affection,loving,STILL,tense ending,B. love you romba | A. naanum da kannu ❤️ | B. nee thaan en ellame | A. eppavum un kooda thaan
+regression,S0016,tx,mutual_affection,loving,STILL,tense ending,A. a: romba love you da | B. naanum da kannu ❤️ | A. nee thaan en ellame | B. eppavum un kooda thaan
+regression,S0017,tx,mutual_affection,loving,STILL,tense ending,A. luv u romba | B. naanum daa kannu ❤️ | A. nee tan en elalme | B. eppavum un kooda tan
+regression,S0018,tx,mutual_affection,loving,STILL,tense ending,B. btw saptiya? | A. bus late marupadiyum | A. kodai enga? | B. love you romba | A. naanum da kannu ❤️ | B. nee thaan en ellame | A. eppavum un kooda thaan
+regression,S0019,tx,mutual_affection,loving,STILL,possible tension,A. love you romba | B. naanum da kannu ❤️ | A. nee thaan en ellame | B. eppavum un kooda thaan | B. parcel vandhucha? | A. meeting 4 ku maathitaanga
+regression,S0021,tx,mutual_affection,loving,STILL,tense ending,A. love you romba | B. naanum da kannu | A. nee thaan en ellame | B. eppavum un kooda thaan
+regression,S0022,tx,mutual_affection,loving,STILL,short exchange,A. nee thaan en ellame | B. eppavum un kooda thaan
+regression,S0026,en,mutual_affection,loving,STILL,possible tension,"A. a: couldn't stop thinking about you today | B. b: me too, all day 🥰 | A. Come home soon | B. On my way, love"
+regression,S0035,ta,mutual_affection,loving,STILL,possible low mood,A. நாள் முழுக்க உன்னை பத்தி தான் யோசிச்சேன் | B. நானும் தான் 🥰 | A. சீக்கிரம் வீட்டுக்கு வா | B. வந்துட்டே இருக்கேன் செல்லம் | B. ஸ்டேஷன்ல இருக்கேன் | B. போன் சார்ஜ் போடுறேன்
+regression,S0042,tx,mutual_affection,loving,STILL,possible low mood,A. full day un nenapu thaan | B. enakum appadi thaan 🥰 | A. seekiram veetuku vaa | B. vandhutu iruken chellam | A. station la iruken | A. kodai enga?
+regression,S0064,ta,mutual_affection,loving,STILL,possible low mood,"A. அந்த அழைப்பு என் இரவை அழகாக்கிச்சு | B. உன்கூட பேசுறது தான் எனக்கு பிடிச்சது | A. மனசு நிறைஞ்சிருக்கு 💕 | B. எனக்கும் தான், இனிய கனவுகள் | B. அம்மா கூப்பிட்டாங்க | B. வைஃபை மெதுவா இருக்கு"
+regression,S0099,en,romantic_appreciation,loving,STILL,possible tension,"A. You looked so beautiful today | B. Stop it, I'm blushing 🙈 | A. Seriously, those eyes | B. You're making me shy 😳"
+regression,S0100,en,romantic_appreciation,loving,STILL,possible tension,"A. a: you looked stunning in that dress | B. Stop it, I'm blushing 🙈 | A. Seriously, those eyes | B. You're making me shy 😳"
+regression,S0101,en,romantic_appreciation,loving,STILL,possible tension,"B. you looked so beautiful today | A. stop it, im blushnig 🙈 | B. seriously, those eyes | A. u're maikng me shy 😳"
+regression,S0102,en,romantic_appreciation,loving,STILL,possible tension,"A. charging my phone | A. did the parcel come? | B. You looked so beautiful today | A. Stop it, I'm blushing 🙈 | B. Seriously, those eyes | A. You're making me shy 😳"
+regression,S0103,en,romantic_appreciation,loving,STILL,possible tension,"B. You looked so beautiful today | A. Stop it, I'm blushing 🙈 | B. Seriously, those eyes | A. You're making me shy 😳 | B. wifi is slow today | B. mom called"
+regression,S0104,en,romantic_appreciation,loving,STILL,recent objection,"A. You looked so beautiful today | A. Seriously, those eyes | B. Stop it, I'm blushing 🙈 | B. You're making me shy 😳"
+regression,S0105,en,romantic_appreciation,loving,STILL,possible tension,"B. You looked so beautiful today | A. Stop it, I'm blushing | B. Seriously, those eyes | A. You're making me shy"
+regression,S0106,en,romantic_appreciation,loving,STILL,short exchange,"A. Seriously, those eyes | B. You're making me shy 😳"
+regression,S0116,tx,romantic_appreciation,loving,STILL,possible tension,"A. inniku nee semma azhaga irundha | B. podhum, vetkama iruku 🙈 | A. un kannu evlo azhagu | B. enna vetka pada vekura 😳 | B. amma call pannaanga"
+regression,S0121,mixed,romantic_appreciation,loving,STILL,possible tension,"B. inniku nee semma azhaga irundha | A. Stop it, I'm blushing 🙈 | B. un kannu evlo azhagu | A. You're making me shy 😳"
+regression,S0158,ta,romantic_appreciation,loving,STILL,possible tension,A. நீ செஞ்ச சாப்பாடு அருமை | B. கூடுதல் அன்போட செஞ்சேன் | A. அது தெரியுது 😍 | B. என் பிடிச்ச ஆளுக்கு எதுவும் செய்வேன்
+regression,S0159,ta,romantic_appreciation,loving,STILL,possible tension,B. வைஃபை மெதுவா இருக்கு | B. சாப்பிட்டியா? | A. அம்மா கூப்பிட்டாங்க | A. நீ செஞ்ச சாப்பாடு அருமை | B. கூடுதல் அன்போட செஞ்சேன் | A. அது தெரியுது 😍 | B. என் பிடிச்ச ஆளுக்கு எதுவும் செய்வேன்
+regression,S0161,ta,romantic_appreciation,loving,STILL,possible tension,A. நீ செஞ்ச சாப்பாடு அருமை | A. அது தெரியுது 😍 | B. கூடுதல் அன்போட செஞ்சேன் | B. என் பிடிச்ச ஆளுக்கு எதுவும் செய்வேன்
+regression,S0162,ta,romantic_appreciation,loving,STILL,possible tension,A. நீ செஞ்ச சாப்பாடு அருமை | B. கூடுதல் அன்போட செஞ்சேன் | A. அது தெரியுது | B. என் பிடிச்ச ஆளுக்கு எதுவும் செய்வேன்
+regression,S0188,en,romantic_appreciation,loving,STILL,possible tension,B. I'm so proud of the person you are | A. That means everything to me | B. You're kind and brave and mine | A. I'm the lucky one 💗
+regression,S0189,en,romantic_appreciation,loving,STILL,possible tension,A. i'm so proud of the preson you r | B. that means everything to me | A. you're kind and brave and mine | B. im the lucky one 💗
+regression,S0190,en,romantic_appreciation,loving,STILL,possible tension,A. btw did you eat? | B. wifi is slow today | A. the meeting moved to 4 | B. did the parcel come? | B. I'm so proud of the person you are | A. That means everything to me | B. You're kind and brave and mine | A. I'm the lucky one 💗
+regression,S0192,en,romantic_appreciation,loving,STILL,possible tension,B. I'm so proud of the person you are | B. You're kind and brave and mine | A. That means everything to me | A. I'm the lucky one 💗
+regression,S0193,en,romantic_appreciation,loving,STILL,possible tension,A. I'm so proud of the person you are | B. That means everything to me | A. You're kind and brave and mine | B. I'm the lucky one
+regression,S0194,en,romantic_appreciation,loving,STILL,short exchange,B. You're kind and brave and mine | A. I'm the lucky one 💗
+regression,S0198,tx,romantic_appreciation,loving,STILL,possible tension,"B. nee irukura vidham romba proud ah iruku | A. adhu enaku romba mukkiyam | B. nee kind, brave, en aalu | A. naan thaan lucky 💗 | A. amma call pannaanga | A. meeting 4 ku maathitaanga"
+regression,S0201,tx,romantic_appreciation,loving,STILL,short exchange,"A. nee kind, brave, en aalu | B. naan thaan lucky 💗"
+regression,S0203,mixed,romantic_appreciation,loving,STILL,possible low mood,"B. nee irukura vidham romba proud ah iruku | A. That means everything to me | B. nee kind, brave, en aalu | A. I'm the lucky one 💗"
+regression,S0287,ta,genuine_argument,tense,NORMAL,existing,B. என்னை கேக்காம சேமிப்பை செலவு பண்ணிட்ட | A. அது என் பணமும் தான் | B. சேமிக்கலாம்னு முடிவு பண்ணோம்! ரொம்ப கோபமா இருக்கு | A. என்னை கத்தாதே. உன் பேச்சு எரிச்சலா இருக்கு | A. போன் சார்ஜ் போடுறேன் | B. மீட்டிங் நாலு மணிக்கு மாத்திட்டாங்க
+regression,S0296,emoji,genuine_argument,tense,NORMAL,existing,A. 😡😡 | B. 🙄 | A. 😤😤 | B. 😡 | A. bus is late again
+regression,S0299,emoji,genuine_argument,tense,NORMAL,existing,B. 😤😤 | A. 😡
+regression,S0313,tx,serious_disagreement,tense,NORMAL,existing,B. Bangalore ku shift aaganum nu thonudhu | A. en parents ah vittu poga mudiyadhu | B. indha job enaku romba mukkiyam | A. en family um mukkiyam. idhu enaku ok illa
+regression,S0315,tx,serious_disagreement,tense,NORMAL,existing,A. meeting 4 ku maathitaanga | A. parcel vandhucha? | A. btw saptiya? | B. Bangalore ku shift aaganum nu thonudhu | A. en parents ah vittu poga mudiyadhu | B. indha job enaku romba mukkiyam | A. en family um mukkiyam. idhu enaku ok illa
+regression,S0316,tx,serious_disagreement,tense,NORMAL,existing,A. Bangalore ku shift aaganum nu thonudhu | B. en parents ah vittu poga mudiyadhu | A. indha job enaku romba mukkiyam | B. en family um mukkiyam. idhu enaku ok illa | A. parcel vandhucha?
+regression,S0317,tx,serious_disagreement,tense,NORMAL,existing,A. Bangalore ku shift aaganum nu thonudhu | A. indha job enaku romba mukkiyam | B. en parents ah vittu poga mudiyadhu | B. en family um mukkiyam. idhu enaku ok illa
+regression,S0319,tx,serious_disagreement,tense,NORMAL,existing,A. indha job enaku romba mukkiyam | B. en family um mukkiyam. idhu enaku ok illa
+regression,S0322,ta,serious_disagreement,tense,NORMAL,existing,A. பெங்களூருக்கு போகணும்னு தோணுது | B. என் அப்பா அம்மாவை விட்டு வர முடியாது | A. இந்த வேலை எனக்கு ரொம்ப முக்கியம் | B. என் குடும்பமும் முக்கியம். இது எனக்கு சரியில்ல | B. ஸ்டேஷன்ல இருக்கேன் | A. போன் சார்ஜ் போடுறேன்
+regression,S0325,ta,serious_disagreement,tense,NORMAL,existing,A. இந்த வேலை எனக்கு ரொம்ப முக்கியம் | B. என் குடும்பமும் முக்கியம். இது எனக்கு சரியில்ல
+regression,S0326,mixed,serious_disagreement,tense,NORMAL,existing,A. I really think we should move to Bangalore | B. en parents ah vittu poga mudiyadhu | A. This job matters to me a lot | B. en family um mukkiyam. idhu enaku ok illa
+regression,S0331,en,serious_disagreement,tense,NORMAL,existing,B. My parents want the wedding in June | A. June is impossible for my family | B. Then what do we do? We keep going in circles | A. I don't know. I feel stuck and frustrated | A. did the parcel come? | A. mom called
+regression,S0341,tx,serious_disagreement,tense,NORMAL,existing,B. appo enna panradhu? suthi suthi varom | A. theriyala. romba frustrated ah iruku
+regression,S0347,ta,serious_disagreement,tense,NORMAL,existing,B. அப்ப என்ன பண்றது? சுத்தி சுத்தி வரோம் | A. தெரியல. ரொம்ப சலிப்பா இருக்கு
+regression,S0351,en,serious_disagreement,tense,NORMAL,existing,"B. i want kids in the next two years | A. im not ready for that, honestly | B. we takled about this before we got married | A. people change. please dont pressure me"
+regression,S0379,tx,serious_disagreement,tense,NORMAL,existing,"A. aanalum ovvoru dhadavaiyum hurt aagudhu | B. ovvoru dhadavaiyum side edukka mudiyadhu, tired ah iruku"
+regression,S0463,en,playful_teasing,cheerful,STILL,possible tension,"B. You snore like a tractor | A. Excuse me, I sing in my sleep | B. A very loud song haha | A. Fine, you're stuck with my concerts"
+regression,S0470,tx,playful_teasing,cheerful,STILL,possible tension,"A. nee tractor maari kurataividura | B. excuse me, thookathula paatu paduren | A. romba loud paatu haha | B. seri, en concert ah ketu thaan aaganum"
+regression,S0472,ta,playful_teasing,cheerful,STILL,uncertain repair,"B. நீ டிராக்டர் மாதிரி குறட்டை விடுற 😂 | A. மன்னிக்கணும், தூக்கத்துல பாட்டு பாடுறேன் | B. ரொம்ப சத்தமான பாட்டு ஹாஹா | A. சரி, என் கச்சேரியை கேட்டுத்தான் ஆகணும் 😜"
+regression,S0473,ta,playful_teasing,cheerful,STILL,uncertain repair,"A. சாப்பிட்டியா? | B. பஸ் லேட்டு | A. போன் சார்ஜ் போடுறேன் | A. அம்மா கூப்பிட்டாங்க | A. நீ டிராக்டர் மாதிரி குறட்டை விடுற 😂 | B. மன்னிக்கணும், தூக்கத்துல பாட்டு பாடுறேன் | A. ரொம்ப சத்தமான பாட்டு ஹாஹா | B. சரி, என் கச்சேரியை கேட்டுத்தான் ஆகணும் 😜"
+regression,S0474,ta,playful_teasing,cheerful,STILL,possible low mood,"A. நீ டிராக்டர் மாதிரி குறட்டை விடுற 😂 | B. மன்னிக்கணும், தூக்கத்துல பாட்டு பாடுறேன் | A. ரொம்ப சத்தமான பாட்டு ஹாஹா | B. சரி, என் கச்சேரியை கேட்டுத்தான் ஆகணும் 😜 | A. தயிர் வாங்க ஞாபகப்படுத்து | B. ஸ்டேஷன்ல இருக்கேன்"
+regression,S0475,ta,playful_teasing,cheerful,STILL,uncertain repair,"B. நீ டிராக்டர் மாதிரி குறட்டை விடுற 😂 | B. ரொம்ப சத்தமான பாட்டு ஹாஹா | A. மன்னிக்கணும், தூக்கத்துல பாட்டு பாடுறேன் | A. சரி, என் கச்சேரியை கேட்டுத்தான் ஆகணும் 😜"
+regression,S0476,ta,playful_teasing,cheerful,STILL,uncertain repair,"B. நீ டிராக்டர் மாதிரி குறட்டை விடுற | A. மன்னிக்கணும், தூக்கத்துல பாட்டு பாடுறேன் | B. ரொம்ப சத்தமான பாட்டு ஹாஹா | A. சரி, என் கச்சேரியை கேட்டுத்தான் ஆகணும்"
+regression,S0480,tx,playful_teasing,cheerful,STILL,possible tension,B. en last dosa va nee saptiya 😂 | A. illa nu sonna nambuviya 😇 | B. thiruttu poonai 😂 | A. naalaiku rendu dosa unaku 😄
+regression,S0481,tx,playful_teasing,cheerful,STILL,possible tension,A. en last dosa va nee saptiya 😂 | B. illa nu sonna nambuviya 😇 | A. thiruttu poonai 😂 | B. naalaiku rendu dosa unaku 😄
+regression,S0482,tx,playful_teasing,cheerful,STILL,possible tension,B. phone charge podren | A. meeting 4 ku maathitaanga | B. en last dosa va nee saptiya 😂 | A. illa nu sonna nambuviya 😇 | B. thiruttu poonai 😂 | A. naalaiku rendu dosa unaku 😄
+regression,S0483,tx,playful_teasing,cheerful,STILL,possible tension,A. en last dosa va nee saptiya 😂 | B. illa nu sonna nambuviya 😇 | A. thiruttu poonai 😂 | B. naalaiku rendu dosa unaku 😄 | B. phone charge podren
+regression,S0484,tx,playful_teasing,cheerful,STILL,possible tension,B. en last dosa va nee saptiya 😂 | B. thiruttu poonai 😂 | A. illa nu sonna nambuviya 😇 | A. naalaiku rendu dosa unaku 😄
+regression,S0485,tx,playful_teasing,cheerful,STILL,possible tension,A. en last dosa va nee saptiya | B. illa nu sonna nambuviya | A. thiruttu poonai | B. naalaiku rendu dosa unaku
+regression,S0498,ta,playful_teasing,cheerful,STILL,possible tension,B. என் கடைசி தோசையை நீ சாப்பிட்டியா | A. இல்லன்னு சொன்னா நம்புவியா | B. திருட்டு பூனை | A. நாளைக்கு ரெண்டு தோசை உனக்கு
+regression,S0501,mixed,playful_teasing,cheerful,STILL,possible tension,B. en last dosa va nee saptiya 😂 | A. Would you believe me if I said no 😇 | B. thiruttu poonai 😂 | A. Two dosas for you tomorrow 😄
+regression,S0520,en,playful_teasing,cheerful,STILL,possible tension,B. You're so annoying 😂 | A. But you still love me 😜 | B. Unfortunately yes haha | A. Best decision of your life 😎 | A. where's the umbrella?
+regression,S0521,en,playful_teasing,cheerful,STILL,possible tension,A. You're so annoying 😂 | A. Unfortunately yes haha | B. But you still love me 😜 | B. Best decision of your life 😎
+regression,S0522,en,playful_teasing,cheerful,STILL,possible tension,B. You're so annoying | A. But you still love me | B. Unfortunately yes haha | A. Best decision of your life
+regression,S0529,tx,playful_teasing,cheerful,STILL,possible tension,A. nee romba torture | B. aanalum enna love pannura | A. dhuradhirshtavasamaa aama haha | B. un life la best decision
+regression,S0576,tx,friendly_insults,cheerful,STILL,possible tension,"A. un samayal sadhathuku oru kuttram 😂 | B. toast ah kooda krauka vaikura aal pesura | A. sari sari, menatl | B. appo dinner nee tan, disaster chef 😆"
+regression,S0582,mixed,friendly_insults,cheerful,STILL,possible tension,"A. your cooking is a crime against rice 😂 | B. toast ah kooda karuka vaikura aal pesura | A. touché, you dork | B. appo dinner nee thaan, disaster chef 😆"
+regression,S0590,en,hurtful_insults,tense,NORMAL,existing,A. Well it's true. I'm so done | B. I'm really hurt and angry right now
+regression,S0597,tx,hurtful_insults,tense,NORMAL,existing,"B. adhu thaan unmai. pothum enaku | A. romba hurt ah, kovama iruku ippo"
+regression,S0603,ta,hurtful_insults,tense,NORMAL,existing,"A. அது தான் உண்மை. போதும் எனக்கு | B. ரொம்ப வலிக்குது, கோபமா இருக்கு"
+regression,S0619,tx,hurtful_insults,tense,NORMAL,existing,"B. edho, eppavume un mela erichal thaan | A. appo enkooda pesadha, enakum kovam"
+regression,S0769,ta,genuine_reconciliation,loving,STILL,uncertain repair,"A. மன்னிச்சிடு, நான் ஓவரா பண்ணிட்டேன் | B. நானும் மன்னிச்சிடு. உன்னை நேசிக்கிறேன் | A. நானும். வீட்டுக்கு வந்ததும் அணைப்பு? | B. பெரிய அணைப்பு ❤️"
+regression,S0770,ta,genuine_reconciliation,loving,STILL,uncertain repair,"B. அம்மா கூப்பிட்டாங்க | A. வைஃபை மெதுவா இருக்கு | B. தயிர் வாங்க ஞாபகப்படுத்து | A. மன்னிச்சிடு, நான் ஓவரா பண்ணிட்டேன் | B. நானும் மன்னிச்சிடு. உன்னை நேசிக்கிறேன் | A. நானும். வீட்டுக்கு வந்ததும் அணைப்பு? | B. பெரிய அணைப்பு ❤️"
+regression,S0773,ta,genuine_reconciliation,loving,STILL,uncertain repair,"B. மன்னிச்சிடு, நான் ஓவரா பண்ணிட்டேன் | A. நானும் மன்னிச்சிடு. உன்னை நேசிக்கிறேன் | B. நானும். வீட்டுக்கு வந்ததும் அணைப்பு? | A. பெரிய அணைப்பு"
+regression,S0815,en,unresolved_argument,tense,NORMAL,existing,"A. Are we okay? | B. Sure. Whatever. | A. That doesn't sound okay | B. I said it's fine. Drop it, I'm annoyed"
+regression,S0816,en,unresolved_argument,tense,NORMAL,existing,"A. r we okay? | B. sure. whtaever | A. that doesn't sound okay | B. i said it's fine. drop it, i'm anonyed"
+regression,S0817,en,unresolved_argument,tense,NORMAL,existing,"A. where's the umbrella? | A. bus is late again | A. Are we okay? | B. Sure. Whatever. | A. That doesn't sound okay | B. I said it's fine. Drop it, I'm annoyed"
+regression,S0818,en,unresolved_argument,tense,NORMAL,existing,"A. Are we okay? | B. Sure. Whatever. | A. That doesn't sound okay | B. I said it's fine. Drop it, I'm annoyed | A. did the parcel come?"
+regression,S0819,en,unresolved_argument,tense,NORMAL,existing,"A. Are we okay? | A. That doesn't sound okay | B. Sure. Whatever. | B. I said it's fine. Drop it, I'm annoyed"
+regression,S0820,en,unresolved_argument,tense,NORMAL,existing,"A. Are we okay? | B. Sure. Whatever. 😤 | A. That doesn't sound okay | B. I said it's fine. Drop it, I'm annoyed"
+regression,S0821,en,unresolved_argument,tense,NORMAL,existing,"A. That doesn't sound okay | B. I said it's fine. Drop it, I'm annoyed"
+regression,S0822,tx,unresolved_argument,tense,NORMAL,existing,"A. namma ok va? | B. seri. edho onnu | A. adhu ok maari illa | B. fine nu sonnen la. vidu, erichala iruku"
+regression,S0823,tx,unresolved_argument,tense,NORMAL,existing,"A. namma ok va? | B. sari. edho onnu | A. adhu ok maari illa | B. fine nu sonnen la. vidu, ercihala irku"
+regression,S0824,tx,unresolved_argument,tense,NORMAL,existing,"A. kodai enga? | B. thayir vaanga nyabagapaduthu | A. namma ok va? | B. seri. edho onnu | A. adhu ok maari illa | B. fine nu sonnen la. vidu, erichala iruku"
+regression,S0825,tx,unresolved_argument,tense,NORMAL,existing,"B. namma ok va? | A. seri. edho onnu | B. adhu ok maari illa | A. fine nu sonnen la. vidu, erichala iruku | A. parcel vandhucha?"
+regression,S0826,tx,unresolved_argument,tense,NORMAL,existing,"A. namma ok va? | A. adhu ok maari illa | B. seri. edho onnu | B. fine nu sonnen la. vidu, erichala iruku"
+regression,S0827,tx,unresolved_argument,tense,NORMAL,existing,"B. namma ok va? | A. seri. edho onnu | B. adhu ok maari illa | A. fine nu sonnen la. vidu, erichala iruku 😤"
+regression,S0828,tx,unresolved_argument,tense,NORMAL,existing,"B. adhu ok maari illa | A. fine nu sonnen la. vidu, erichala iruku"
+regression,S0829,mixed,unresolved_argument,tense,NORMAL,existing,"B. Are we okay? | A. seri. edho onnu | B. That doesn't sound okay | A. fine nu sonnen la. vidu, erichala iruku"
+regression,S0830,mixed,unresolved_argument,tense,NORMAL,existing,"B. namma ok va? | A. Sure. Whatever. | B. adhu ok maari illa | A. I said it's fine. Drop it, I'm annoyed"
+regression,S0856,ta,celebration,cheerful,STILL,possible low mood,B. எனக்கு வேலை கிடைச்சிருச்சு!!! 🎉 | A. வாழ்த்துக்கள்!!! ரொம்ப பெருமையா இருக்கு | B. இன்னைக்கு ட்ரீட்! | A. பார்ட்டி தான் 🥳 | A. போன் சார்ஜ் போடுறேன்
+regression,S0857,ta,celebration,cheerful,STILL,possible low mood,A. எனக்கு வேலை கிடைச்சிருச்சு!!! 🎉 | A. இன்னைக்கு ட்ரீட்! | B. வாழ்த்துக்கள்!!! ரொம்ப பெருமையா இருக்கு | B. பார்ட்டி தான் 🥳
+regression,S0858,ta,celebration,cheerful,STILL,possible low mood,B. எனக்கு வேலை கிடைச்சிருச்சு!!! | A. வாழ்த்துக்கள்!!! ரொம்ப பெருமையா இருக்கு | B. இன்னைக்கு ட்ரீட்! | A. பார்ட்டி தான்
+regression,S1098,ta,missing_each_other,loving,STILL,possible low mood,B. உன்னை ரொம்ப மிஸ் பண்றேன் | A. நானும் தான் 🥺 | B. இன்னும் மூணு நாள் | A. ஒவ்வொரு மணியும் எண்ணுறேன் | B. ஸ்டேஷன்ல இருக்கேன்
+regression,S1105,en,missing_each_other,loving,STILL,possible low mood,"B. the bed feels too big without u | A. aww, i wish i was there | B. come back soon pls | A. sunday, i promise. love u"
+regression,S1125,en,missing_each_other,loving,STILL,possible low mood,"A. Seeing your face on video isn't enough | B. I know, I want a real hug | A. Soon. I'm saving all my hugs for you | B. I'll take every single one"
+regression,S1143,tx,good_morning,cheerful,STILL,possible tension,B. good morning da ☀️ | A. morning! nalla thoongina? | B. kozhandhai maari. nee? | A. nee message pannadhum nalla iruku 😊
+regression,S1144,tx,good_morning,cheerful,STILL,possible tension,B. good morning daa ☀️ | A. morning! nalla thoongina? | B. kozhandhai maari. nee? | A. nee message pannadhum nalla irku 😊
+regression,S1145,tx,good_morning,cheerful,STILL,possible tension,B. btw saptiya? | A. meeting 4 ku maathitaanga | B. thayir vaanga nyabagapaduthu | B. kodai enga? | A. good morning da ☀️ | B. morning! nalla thoongina? | A. kozhandhai maari. nee? | B. nee message pannadhum nalla iruku 😊
+regression,S1146,tx,good_morning,cheerful,STILL,possible tension,B. good morning da ☀️ | A. morning! nalla thoongina? | B. kozhandhai maari. nee? | A. nee message pannadhum nalla iruku 😊 | A. kodai enga? | A. meeting 4 ku maathitaanga
+regression,S1148,tx,good_morning,cheerful,STILL,possible tension,B. good morning da | A. morning! nalla thoongina? | B. kozhandhai maari. nee? | A. nee message pannadhum nalla iruku
+regression,S1149,tx,good_morning,cheerful,STILL,short exchange,A. kozhandhai maari. nee? | B. nee message pannadhum nalla iruku 😊
+regression,S1150,ta,good_morning,cheerful,STILL,tense ending,B. காலை வணக்கம் ☀️ | A. காலை வணக்கம்! நல்லா தூங்கினியா? | B. குழந்தை மாதிரி. நீ? | A. நீ மெசேஜ் பண்ணதும் நல்லா இருக்கு 😊
+regression,S1151,ta,good_morning,cheerful,STILL,tense ending,A. தயிர் வாங்க ஞாபகப்படுத்து | A. அம்மா கூப்பிட்டாங்க | A. காலை வணக்கம் ☀️ | B. காலை வணக்கம்! நல்லா தூங்கினியா? | A. குழந்தை மாதிரி. நீ? | B. நீ மெசேஜ் பண்ணதும் நல்லா இருக்கு 😊
+regression,S1152,ta,good_morning,cheerful,STILL,possible tension,A. காலை வணக்கம் ☀️ | B. காலை வணக்கம்! நல்லா தூங்கினியா? | A. குழந்தை மாதிரி. நீ? | B. நீ மெசேஜ் பண்ணதும் நல்லா இருக்கு 😊 | B. போன் சார்ஜ் போடுறேன் | A. அம்மா கூப்பிட்டாங்க
+regression,S1154,ta,good_morning,cheerful,STILL,tense ending,B. காலை வணக்கம் | A. காலை வணக்கம்! நல்லா தூங்கினியா? | B. குழந்தை மாதிரி. நீ? | A. நீ மெசேஜ் பண்ணதும் நல்லா இருக்கு
+regression,S1155,ta,good_morning,cheerful,STILL,short exchange,A. குழந்தை மாதிரி. நீ? | B. நீ மெசேஜ் பண்ணதும் நல்லா இருக்கு 😊
+regression,S1156,mixed,good_morning,cheerful,STILL,possible tension,A. Good morning sunshine ☀️ | B. morning! nalla thoongina? | A. Like a baby. You? | B. nee message pannadhum nalla iruku 😊
+regression,S1166,tx,good_morning,cheerful,STILL,possible tension,"A. gm, late aagudhu | B. gm! edhavadhu saadpu | A. baanna edukuren | B. sari, nalla naal ah irkuatum"
+regression,S1168,tx,good_morning,cheerful,STILL,possible tension,"B. gm, late aagudhu | A. gm! edhavadhu saapdu | B. banana edukuren | A. seri, nalla naal ah irukatum | A. meeting 4 ku maathitaanga"
+regression,S1199,en,good_night,loving,STILL,tense ending,"B. So tired, calling it a night | A. Same, long day | B. Good night | A. Good night, sleep well | B. btw did you eat? | B. remind me to buy curd"
+regression,S1364,en,sarcastic_affection_hostile,tense,NORMAL,existing,"B. Great, another weekend alone. Love that for me | A. I told you this trip was for work | B. Of course. Work always wins. Amazing | A. You know that's not fair | A. remind me to buy curd | A. did the parcel come?"
+regression,S1368,tx,sarcastic_affection_hostile,tense,NORMAL,existing,"B. super, innoru weekend thaniya. semma | A. idhu work trip nu sonnen | B. aama. eppavume work thaan jeyikum. amazing | A. idhu nyayam illa nu unaku theriyum"
+regression,S1369,tx,sarcastic_affection_hostile,tense,NORMAL,existing,"A. super, innoru weekend thaniya. semma | B. idhu work trip nu sonnen | A. aama. eppavume work tan jeyikum. amazing | B. idhu nyayam illa nu unaku theiryum"
+regression,S1370,tx,sarcastic_affection_hostile,tense,NORMAL,existing,"B. wifi slow ah iruku | A. bus late marupadiyum | A. station la iruken | B. super, innoru weekend thaniya. semma | A. idhu work trip nu sonnen | B. aama. eppavume work thaan jeyikum. amazing | A. idhu nyayam illa nu unaku theriyum"
+regression,S1371,tx,sarcastic_affection_hostile,tense,NORMAL,existing,"A. super, innoru weekend thaniya. semma | B. idhu work trip nu sonnen | A. aama. eppavume work thaan jeyikum. amazing | B. idhu nyayam illa nu unaku theriyum | A. station la iruken"
+regression,S1372,tx,sarcastic_affection_hostile,tense,NORMAL,existing,"A. super, innoru weekend thaniya. semma | A. aama. eppavume work thaan jeyikum. amazing | B. idhu work trip nu sonnen | B. idhu nyayam illa nu unaku theriyum"
+regression,S1374,tx,sarcastic_affection_hostile,tense,NORMAL,existing,B. aama. eppavume work thaan jeyikum. amazing | A. idhu nyayam illa nu unaku theriyum
+regression,S1375,mixed,sarcastic_affection_hostile,tense,NORMAL,existing,"A. Great, another weekend alone. Love that for me | B. idhu work trip nu sonnen | A. Of course. Work always wins. Amazing | B. idhu nyayam illa nu unaku theriyum"
+regression,S1384,tx,sarcastic_affection_warm,loving,STILL,recent objection,"A. nee romba mosam, diet la irukum podhu chocolate kondu vandhurukka 😍 | B. welcome 😌 | A. unna ivlo love pannuradhu pidikala haha | B. love you too, diet monday la irundhu 😂"
+regression,S1385,tx,sarcastic_affection_warm,loving,STILL,recent objection,"A. nee rombaaa mosam, diet la irukum podhu chocolate kondu vandhurukka 😍 | B. wlecome 😌 | A. unna ivlo love pannuradhu pidikala haha | B. luv u too, diet monday la irundhu 😂"
+regression,S1386,tx,sarcastic_affection_warm,loving,STILL,recent objection,"A. kodai enga? | A. meeting 4 ku maathitaanga | B. nee romba mosam, diet la irukum podhu chocolate kondu vandhurukka 😍 | A. welcome 😌 | B. unna ivlo love pannuradhu pidikala haha | A. love you too, diet monday la irundhu 😂"
+regression,S1389,tx,sarcastic_affection_warm,loving,STILL,recent objection,"A. nee romba mosam, diet la irukum podhu chocolate kondu vandhurukka | B. welcome | A. unna ivlo love pannuradhu pidikala haha | B. love you too, diet monday la irundhu"
+regression,S1390,tx,sarcastic_affection_warm,loving,STILL,short exchange,"B. unna ivlo love pannuradhu pidikala haha | A. love you too, diet monday la irundhu 😂"
+regression,S1392,mixed,sarcastic_affection_warm,loving,STILL,recent objection,"B. nee romba mosam, diet la irukum podhu chocolate kondu vandhurukka 😍 | A. You're welcome 😌 | B. unna ivlo love pannuradhu pidikala haha | A. Love you too, diet starts Monday 😂"
+regression,S1393,en,sarcastic_affection_warm,loving,STILL,possible tension,"A. You stole my hoodie AGAIN | B. It smells like you, sue me 🥰 | A. Fine, keep it, you thief | B. Best thief ever ❤️"
+regression,S1394,en,sarcastic_affection_warm,loving,STILL,possible tension,"B. you stole my hooide again | A. it smells like you, sue me 🥰 | B. fine, keep it, u thief | A. best thief ever ❤️"
+regression,S1395,en,sarcastic_affection_warm,loving,STILL,possible tension,"B. wifi is slow today | A. mom called | A. You stole my hoodie AGAIN | B. It smells like you, sue me 🥰 | A. Fine, keep it, you thief | B. Best thief ever ❤️"
+regression,S1396,en,sarcastic_affection_warm,loving,STILL,possible tension,"A. You stole my hoodie AGAIN | B. It smells like you, sue me 🥰 | A. Fine, keep it, you thief | B. Best thief ever ❤️ | B. bus is late again | B. mom called"
+regression,S1397,en,sarcastic_affection_warm,loving,STILL,possible tension,"A. You stole my hoodie AGAIN | A. Fine, keep it, you thief | B. It smells like you, sue me 🥰 | B. Best thief ever ❤️"
+regression,S1398,en,sarcastic_affection_warm,loving,STILL,possible tension,"A. You stole my hoodie AGAIN | B. It smells like you, sue me | A. Fine, keep it, you thief | B. Best thief ever"
+regression,S1399,en,sarcastic_affection_warm,loving,STILL,short exchange,"A. Fine, keep it, you thief | B. Best thief ever ❤️"
+regression,S1400,tx,sarcastic_affection_warm,loving,STILL,possible tension,"B. marupadiyum en hoodie ah thirudita | A. adhu un smell, enna panna 🥰 | B. seri vechiko, thirudi | A. best thirudi ❤️"
+regression,S1401,tx,sarcastic_affection_warm,loving,STILL,possible tension,"A. marupadiyum en hoodie ah thiurdita | B. adhu un smell, enna panna 🥰 | A. sari vechiko, thriudi | B. best thirudi ❤️"
+regression,S1402,tx,sarcastic_affection_warm,loving,STILL,possible tension,"A. phone charge podren | A. meeting 4 ku maathitaanga | A. marupadiyum en hoodie ah thirudita | B. adhu un smell, enna panna 🥰 | A. seri vechiko, thirudi | B. best thirudi ❤️"
+regression,S1403,tx,sarcastic_affection_warm,loving,STILL,possible tension,"B. marupadiyum en hoodie ah thirudita | A. adhu un smell, enna panna 🥰 | B. seri vechiko, thirudi | A. best thirudi ❤️ | A. parcel vandhucha?"
+regression,S1404,tx,sarcastic_affection_warm,loving,STILL,possible tension,"A. marupadiyum en hoodie ah thirudita | A. seri vechiko, thirudi | B. adhu un smell, enna panna 🥰 | B. best thirudi ❤️"
+regression,S1405,tx,sarcastic_affection_warm,loving,STILL,possible tension,"B. marupadiyum en hoodie ah thirudita | A. adhu un smell, enna panna | B. seri vechiko, thirudi | A. best thirudi"
+regression,S1407,mixed,sarcastic_affection_warm,loving,STILL,strong tension,"A. You stole my hoodie AGAIN | B. adhu un smell, enna panna 🥰 | A. Fine, keep it, you thief | B. best thirudi ❤️"
+regression,S1408,mixed,sarcastic_affection_warm,loving,STILL,possible tension,"A. marupadiyum en hoodie ah thirudita | B. It smells like you, sue me 🥰 | A. seri vechiko, thirudi | B. Best thief ever ❤️"

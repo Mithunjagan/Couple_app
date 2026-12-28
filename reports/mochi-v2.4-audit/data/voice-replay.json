@@ -1,0 +1,142 @@
+{
+  "rejected": [
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Your partner's first good morning! Happy bear day, right on time.\",\"mood\":\"happy\",\"anim\":\"yawn\",\"emote\":\"🌞\"}",
+      "id": "V02-01"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Your partner's first message! Read it! I'll keep an ear out.\",\"mood\":\"calm\",\"anim\":\"nuzzle\",\"emote\":\"💌\"}",
+      "id": "V02-04"
+    },
+    {
+      "reason": "STATE",
+      "raw": "{\"say\":\"You're here! Breakfast, snack, anything. I'm hungry and thirsty.\",\"mood\":\"happy\",\"anim\":\"wave\",\"emote\":\"🐻\"}",
+      "id": "V02-06"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Riya's afternoon message, as usual! Sam, read it!\",\"mood\":\"excited\",\"anim\":\"look_around\",\"emote\":\"💌\"}",
+      "id": "V03-05"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Sam! It's been a while. Mango snacks? I'm a bit shy today.\",\"mood\":\"happy\",\"anim\":\"wave\",\"emote\":\"👋\"}",
+      "id": "V03-06"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Vikram! It's been a while since the mango. Warm and loving here.\",\"mood\":\"loving\",\"anim\":\"wave\",\"emote\":\"🦊\"}",
+      "id": "V04-02"
+    },
+    {
+      "reason": "STATE",
+      "raw": "{\"say\":\"Your partner's first message! Vikram, open it! I'm a bit sleepy.\",\"mood\":\"happy\",\"anim\":\"jump\",\"emote\":\"💌\"}",
+      "id": "V04-07"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Karthik's hug! Yesterday's food, today's hug. Best of both!\",\"mood\":\"loving\",\"anim\":\"nuzzle\",\"emote\":\"😄\"}",
+      "id": "V06-07"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Anu wrote to you! Read it, I'll be right here.\",\"mood\":\"loving\",\"anim\":\"nuzzle\",\"emote\":\"💌\"}",
+      "id": "V07-08"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Tara's online! Ishaan, read it! Then breakfast? I'm so hungry.\",\"mood\":\"happy\",\"anim\":\"bounce\",\"emote\":\"💌\"}",
+      "id": "V09-02"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Ishaan, pets! It's been a while. I missed this.\",\"mood\":\"loving\",\"anim\":\"nuzzle\",\"emote\":\"🤗\"}",
+      "id": "V09-03"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Tara's online! Read it, Ishaan. I'll keep the rain in.\",\"mood\":\"happy\",\"anim\":\"look_around\",\"emote\":\"💌\"}",
+      "id": "V09-07"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Ashwin hugged me! Usually Ashwin gives the hugs. This was nice too.\",\"mood\":\"loving\",\"anim\":\"heart_eyes\",\"emote\":\"🦊\"}",
+      "id": "V10-06"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Nithya, a poke! Usually I'm the one doing the poking. Wink!\",\"mood\":\"loving\",\"anim\":\"nuzzle\",\"emote\":\"🦊\"}",
+      "id": "V10-07"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Your partner hugged me! Usually it's me who hugs you.\",\"mood\":\"loving\",\"anim\":\"nuzzle\",\"emote\":\"🐻\"}",
+      "id": "V13-05"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Riya's afternoon message, as usual! Read it, Sam!\",\"mood\":\"excited\",\"anim\":\"jump\",\"emote\":\"💌\"}",
+      "id": "V14-05"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Vikram! It's been ages. Came here right on time.\",\"mood\":\"loving\",\"anim\":\"nuzzle\",\"emote\":\"🥺\"}",
+      "id": "V15-08"
+    },
+    {
+      "reason": "STATE",
+      "raw": "{\"say\":\"Late night, both online? Let's chat, then bed. I'm a bit hungry too.\",\"mood\":\"calm\",\"anim\":\"yawn\",\"emote\":\"🌙\"}",
+      "id": "V18-06"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Anu's late message! Read it, then nap, it's late.\",\"mood\":\"calm\",\"anim\":\"nuzzle\",\"emote\":\"💌\"}",
+      "id": "V18-08"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"3 days in a row, Divya and Rahul! 55 days in a row, I'm retired!\",\"mood\":\"excited\",\"anim\":\"dance\",\"emote\":\"🏆\"}",
+      "id": "V19-01"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Rahul sent you this sweet message. Divya, read it!\",\"mood\":\"happy\",\"anim\":\"look_around\",\"emote\":\"💌\"}",
+      "id": "V19-04"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Divya fed me so late! Usually you're the one bringing food. Tummy happy!\",\"mood\":\"happy\",\"anim\":\"eat\",\"emote\":\"🍯\"}",
+      "id": "V19-07"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Tara's afternoon love note. Ishaan, write back?\",\"mood\":\"loving\",\"anim\":\"nuzzle\",\"emote\":\"💌\"}",
+      "id": "V20-02"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Ishaan, that tickles! Yesterday's hugs feel so nice today.\",\"mood\":\"happy\",\"anim\":\"wiggle\",\"emote\":\"😆\"}",
+      "id": "V20-08"
+    },
+    {
+      "reason": "GROUNDED",
+      "raw": "{\"say\":\"Ashwin's afternoon game, as usual! Run and hide, Nithya.\",\"mood\":\"playful\",\"anim\":\"jump\",\"emote\":\"🦊\"}",
+      "id": "V21-01"
+    },
+    {
+      "reason": "BANNED",
+      "raw": "{\"say\":\"Ashwin sent you a message! Read it, Nithya. I'll keep this fox cozy.\",\"mood\":\"happy\",\"anim\":\"look_around\",\"emote\":\"💌\"}",
+      "id": "V21-02"
+    }
+  ],
+  "counts": {
+    "GROUNDED": 13,
+    "BANNED": 10,
+    "accepted": 194,
+    "STATE": 3
+  },
+  "scope": "Recorded first attempts, text checks only. No history, disliked lines, animation checks, retries or fallback.",
+  "n": 220
+}

@@ -1,0 +1,299 @@
+{
+  "dev_weights_scores": [
+    [
+      0,
+      0.8640142918387661
+    ],
+    [
+      0.1,
+      0.8706108444130699
+    ],
+    [
+      0.2,
+      0.8823241758017745
+    ],
+    [
+      0.3,
+      0.8816649691019021
+    ],
+    [
+      0.4,
+      0.8805466039957643
+    ],
+    [
+      0.5,
+      0.8504483299467138
+    ],
+    [
+      1,
+      0.5261659260928282
+    ]
+  ],
+  "chosen_weight": 0.2,
+  "labels": {
+    "mood": [
+      "cheerful",
+      "loving",
+      "low",
+      "neutral",
+      "tense"
+    ],
+    "target": [
+      "external",
+      "none",
+      "partner"
+    ],
+    "feeling": [
+      "affectionate",
+      "happy",
+      "neutral",
+      "sad",
+      "upset"
+    ],
+    "tension": [
+      "active",
+      "calm",
+      "unresolved"
+    ],
+    "repair": [
+      "mutual",
+      "none",
+      "pending"
+    ],
+    "movement": [
+      "company",
+      "hearts",
+      "hop",
+      "idle",
+      "nuzzle",
+      "still"
+    ],
+    "speech": [
+      "gentle",
+      "playful",
+      "silent"
+    ]
+  },
+  "affect": [
+    "go",
+    "xed",
+    "brighter_eng",
+    "brighter_hin",
+    "hinemo",
+    "tamil_sentiment",
+    "social"
+  ],
+  "training_hash": "d92166c782d3a564fcc3b82df4dec8c4824a9cd2839244f6f1abe3069bcfe127",
+  "baseline": "0a2f22ce9166aa64b48a03978fadc1ce47d3876ba0154d1a9523997f25ee0560",
+  "evaluation": {
+    "reserved": {
+      "prior": {
+        "rows": 90,
+        "correct": 83,
+        "recognized": 20,
+        "false_tense": 1,
+        "positive_on_tense": 0,
+        "warm": 26,
+        "each_head": {
+          "mood": 83,
+          "target": 79,
+          "feeling": 84,
+          "tension": 73,
+          "repair": 78,
+          "movement": 79,
+          "speech": 80
+        }
+      },
+      "selected": {
+        "rows": 90,
+        "correct": 84,
+        "recognized": 20,
+        "false_tense": 1,
+        "positive_on_tense": 0,
+        "warm": 27,
+        "each_head": {
+          "mood": 84,
+          "target": 76,
+          "feeling": 84,
+          "tension": 77,
+          "repair": 78,
+          "movement": 80,
+          "speech": 81
+        }
+      },
+      "diagnostic_20pct": {
+        "rows": 90,
+        "correct": 84,
+        "recognized": 20,
+        "false_tense": 1,
+        "positive_on_tense": 0,
+        "warm": 27,
+        "each_head": {
+          "mood": 84,
+          "target": 76,
+          "feeling": 84,
+          "tension": 77,
+          "repair": 78,
+          "movement": 80,
+          "speech": 81
+        }
+      }
+    },
+    "different_ending": {
+      "prior": {
+        "rows": 60,
+        "correct": 46,
+        "recognized": 24,
+        "false_tense": 5,
+        "positive_on_tense": 4,
+        "warm": 15
+      },
+      "selected": {
+        "rows": 60,
+        "correct": 46,
+        "recognized": 24,
+        "false_tense": 4,
+        "positive_on_tense": 4,
+        "warm": 15
+      },
+      "diagnostic_20pct": {
+        "rows": 60,
+        "correct": 46,
+        "recognized": 24,
+        "false_tense": 4,
+        "positive_on_tense": 4,
+        "warm": 15
+      }
+    },
+    "same_reply": {
+      "prior": {
+        "rows": 40,
+        "correct": 22,
+        "recognized": 15,
+        "false_tense": 8,
+        "positive_on_tense": 0,
+        "warm": 2
+      },
+      "selected": {
+        "rows": 40,
+        "correct": 22,
+        "recognized": 15,
+        "false_tense": 8,
+        "positive_on_tense": 0,
+        "warm": 2
+      },
+      "diagnostic_20pct": {
+        "rows": 40,
+        "correct": 22,
+        "recognized": 15,
+        "false_tense": 8,
+        "positive_on_tense": 0,
+        "warm": 2
+      }
+    },
+    "prior_hindi": {
+      "prior": {
+        "rows": 48,
+        "correct": 39,
+        "recognized": 13,
+        "false_tense": 3,
+        "positive_on_tense": 3,
+        "warm": 16
+      },
+      "selected": {
+        "rows": 48,
+        "correct": 40,
+        "recognized": 15,
+        "false_tense": 3,
+        "positive_on_tense": 1,
+        "warm": 15
+      },
+      "diagnostic_20pct": {
+        "rows": 48,
+        "correct": 40,
+        "recognized": 15,
+        "false_tense": 3,
+        "positive_on_tense": 1,
+        "warm": 15
+      }
+    },
+    "prior_pairs": {
+      "prior": {
+        "rows": 48,
+        "correct": 44,
+        "recognized": 14,
+        "false_tense": 1,
+        "positive_on_tense": 2,
+        "warm": 17
+      },
+      "selected": {
+        "rows": 48,
+        "correct": 44,
+        "recognized": 14,
+        "false_tense": 1,
+        "positive_on_tense": 1,
+        "warm": 17
+      },
+      "diagnostic_20pct": {
+        "rows": 48,
+        "correct": 44,
+        "recognized": 14,
+        "false_tense": 1,
+        "positive_on_tense": 1,
+        "warm": 17
+      }
+    },
+    "prior_fresh": {
+      "prior": {
+        "rows": 36,
+        "correct": 30,
+        "recognized": 10,
+        "false_tense": 1,
+        "positive_on_tense": 1,
+        "warm": 12
+      },
+      "selected": {
+        "rows": 36,
+        "correct": 27,
+        "recognized": 9,
+        "false_tense": 1,
+        "positive_on_tense": 1,
+        "warm": 10
+      },
+      "diagnostic_20pct": {
+        "rows": 36,
+        "correct": 27,
+        "recognized": 9,
+        "false_tense": 1,
+        "positive_on_tense": 1,
+        "warm": 10
+      }
+    },
+    "replay": {
+      "prior": {
+        "rows": 1764,
+        "correct": 1185,
+        "recognized": 231,
+        "false_tense": 145,
+        "positive_on_tense": 18,
+        "warm": 515
+      },
+      "selected": {
+        "rows": 1764,
+        "correct": 1210,
+        "recognized": 240,
+        "false_tense": 142,
+        "positive_on_tense": 13,
+        "warm": 520
+      },
+      "diagnostic_20pct": {
+        "rows": 1764,
+        "correct": 1210,
+        "recognized": 240,
+        "false_tense": 142,
+        "positive_on_tense": 13,
+        "warm": 520
+      }
+    }
+  }
+}

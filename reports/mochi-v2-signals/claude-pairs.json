@@ -1,0 +1,112 @@
+[
+  {
+    "language": "English",
+    "family": "grocery-run",
+    "common": [
+      "got the mango yogurt you like, also stole a cookie for us",
+      "you're the best, I'm making dinner tonight then",
+      "deal, I'll even put on your favorite playlist"
+    ],
+    "quiet": "please stop, I'm really upset about what you said earlier and I need space",
+    "warm": "best evening ever, you can steal cookies for us any day"
+  },
+  {
+    "language": "English",
+    "family": "rainy-walk",
+    "common": [
+      "this rain is awful but I'm happy walking with you",
+      "same, your soggy hair is kind of adorable",
+      "we should get hot chocolate after this"
+    ],
+    "quiet": "I'm not okay with how you spoke to me back there, please stop talking for now",
+    "warm": "hot chocolate and your soggy hair, I'm having so much fun with you"
+  },
+  {
+    "language": "Hindi",
+    "family": "chai-subah",
+    "common": [
+      "सुबह की चाय तैयार है, आ जाओ, तुम्हारे बिना मज़ा नहीं आता",
+      "आ रहा हूँ, तुम्हारे हाथ की चाय सबसे अच्छी लगती है",
+      "फिर आज शाम को साथ में घूमने चलेंगे"
+    ],
+    "quiet": "मुझे तुम्हारी बात से बहुत बुरा लगा है, अभी मुझसे बात मत करो",
+    "warm": "चाय भी तुम्हारी और शाम भी तुम्हारे साथ, मुझे बहुत खुशी है"
+  },
+  {
+    "language": "Hindi",
+    "family": "train-yatra",
+    "common": [
+      "टिकट बुक हो गए, हम सच में घूमने जा रहे हैं",
+      "वाह, मैं बहुत खुश हूँ, तुम्हारे साथ सफ़र मेरा सपना है",
+      "खिड़की वाली सीट तुम्हारी, खाना मेरी तरफ़ से"
+    ],
+    "quiet": "यह झगड़ा अब बंद करो, मैं बहुत नाराज़ हूँ और अभी कुछ नहीं सुनना चाहता",
+    "warm": "खिड़की तुम्हारी, खाना मेरा, और रास्ते भर हँसी हम दोनों की"
+  },
+  {
+    "language": "Hinglish",
+    "family": "movie-night",
+    "common": [
+      "aaj movie night pakki hai na, popcorn main laungi",
+      "haan yaar, tumhare saath movie dekhna best lagta hai",
+      "aur blanket bhi ek hi lenge, cute wala plan"
+    ],
+    "quiet": "mujhe tumhari baat se sach me hurt hua hai, please ab bas karo",
+    "warm": "ek blanket, ek popcorn bowl aur tum, aaj ka plan perfect hai"
+  },
+  {
+    "language": "Hinglish",
+    "family": "birthday-plan",
+    "common": [
+      "tumhare birthday ke liye surprise plan kar raha hoon",
+      "aww, tum kitne sweet ho, I'm so excited",
+      "bas tum pooch mat lena, secret rakhna hai"
+    ],
+    "quiet": "tumne meri baat ignore ki aur ab main bahut angry hoon, please stop",
+    "warm": "main kuch nahi pooch rahi, bas tumhe hug karna hai, you're too sweet"
+  },
+  {
+    "language": "Tamil",
+    "family": "kaalai-unavu",
+    "common": [
+      "இன்னைக்கு காலை உனக்கு பிடிச்ச இட்லி செஞ்சேன்",
+      "ஆஹா, நீ செய்யற இட்லி தான் எனக்கு ரொம்ப பிடிக்கும்",
+      "சீக்கிரம் வா, சேர்ந்து சாப்பிடலாம்"
+    ],
+    "quiet": "நீ சொன்னது எனக்கு ரொம்ப வலிக்குது, இப்போ என்கிட்ட பேசாதே",
+    "warm": "இட்லியும் நீயும் சேர்ந்தா என் காலை சந்தோஷமா இருக்கு"
+  },
+  {
+    "language": "Tamil",
+    "family": "kadarkarai-malai",
+    "common": [
+      "சாயங்காலம் கடற்கரைக்கு போகலாமா, உன்னோட நடக்க ஆசை",
+      "சரி, நானும் ரொம்ப சந்தோஷமா வரேன்",
+      "போற வழியில சுண்டல் வாங்கலாம்"
+    ],
+    "quiet": "இந்த சண்டை போதும், எனக்கு கோபமா இருக்கு, இப்போ நிறுத்து",
+    "warm": "சுண்டலும் அலையும் நீயும், இன்னைக்கு நமக்கு செம ஜாலி"
+  },
+  {
+    "language": "Tanglish",
+    "family": "office-lunch",
+    "common": [
+      "lunch ku unakku biryani order panniten, happy ah?",
+      "super da, nee illa na naan enna pannuven",
+      "sapdum bothu vera level gossip pesalam"
+    ],
+    "quiet": "nee pesunathu romba hurt aachu, please ippo konjam stop pannu",
+    "warm": "biryani um gossip um nee um, indha naal semma jolly ah irukku"
+  },
+  {
+    "language": "Tanglish",
+    "family": "bike-ride",
+    "common": [
+      "weekend bike la ECR pogalama, unnoda ride panna pidikkum",
+      "sure di, naan romba excited ah irukken",
+      "amma kitta sollitu, sunset paathutu varalam"
+    ],
+    "quiet": "enakku romba kovam, indha pechu inga nirutthu, ippo pesa vendam",
+    "warm": "bike, sunset, unnoda sirippu, idhu dhaan enakku best plan"
+  }
+]

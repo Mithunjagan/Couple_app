@@ -1,0 +1,2008 @@
+{
+  "reserved": {
+    "round3": {
+      "n": 90,
+      "correct": 65,
+      "macro_f1": 0.73528,
+      "conflicts": 20,
+      "detected": 18,
+      "false_tense": 10,
+      "positive_on_conflict": 0,
+      "warm": 30,
+      "warm_recognized": 21,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          13,
+          1,
+          1,
+          5
+        ],
+        [
+          0,
+          0,
+          8,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          6,
+          18,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          18
+        ]
+      ],
+      "groups_correct": 10,
+      "groups_total": 30
+    },
+    "context": {
+      "n": 90,
+      "correct": 49,
+      "macro_f1": 0.55289,
+      "conflicts": 20,
+      "detected": 13,
+      "false_tense": 15,
+      "positive_on_conflict": 2,
+      "warm": 30,
+      "warm_recognized": 18,
+      "confusion": [
+        [
+          7,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          2,
+          9
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          16,
+          6
+        ],
+        [
+          1,
+          1,
+          1,
+          4,
+          13
+        ]
+      ],
+      "groups_correct": 3,
+      "groups_total": 30
+    },
+    "new_char": {
+      "n": 90,
+      "correct": 77,
+      "macro_f1": 0.84127,
+      "conflicts": 20,
+      "detected": 20,
+      "false_tense": 3,
+      "positive_on_conflict": 0,
+      "warm": 30,
+      "warm_recognized": 23,
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          17,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          7,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          27,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "groups_correct": 17,
+      "groups_total": 30
+    },
+    "new_neural": {
+      "n": 90,
+      "correct": 70,
+      "macro_f1": 0.75726,
+      "conflicts": 20,
+      "detected": 19,
+      "false_tense": 7,
+      "positive_on_conflict": 0,
+      "warm": 30,
+      "warm_recognized": 23,
+      "confusion": [
+        [
+          8,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          4,
+          2
+        ],
+        [
+          0,
+          2,
+          4,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          25,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          19
+        ]
+      ],
+      "groups_correct": 16,
+      "groups_total": 30
+    },
+    "mood": {
+      "n": 90,
+      "correct": 83,
+      "macro_f1": 0.90684,
+      "conflicts": 20,
+      "detected": 20,
+      "false_tense": 1,
+      "positive_on_conflict": 0,
+      "warm": 30,
+      "warm_recognized": 26,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          18,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          7,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "groups_correct": 24,
+      "groups_total": 30
+    },
+    "movement": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 21
+    },
+    "gated": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 12
+    },
+    "task_scores": {
+      "mood": {
+        "correct": 83,
+        "macro_f1": 0.9068363805810004
+      },
+      "target": {
+        "correct": 79,
+        "macro_f1": 0.8805128205128204
+      },
+      "feeling": {
+        "correct": 84,
+        "macro_f1": 0.9232302143727047
+      },
+      "tension": {
+        "correct": 73,
+        "macro_f1": 0.7069985569985571
+      },
+      "repair": {
+        "correct": 78,
+        "macro_f1": 0.7775335775335775
+      },
+      "movement": {
+        "correct": 79,
+        "macro_f1": 0.8624338624338623
+      },
+      "speech": {
+        "correct": 80,
+        "macro_f1": 0.884934669417428
+      },
+      "gated": {
+        "correct": 70,
+        "macro_f1": 0.7043544690603514
+      },
+      "gated_speech": {
+        "correct": 70,
+        "macro_f1": 0.7001380262249827
+      }
+    },
+    "langs": {
+      "English": {
+        "round3": 11,
+        "context": 12,
+        "new_char": 13,
+        "new_neural": 18,
+        "mood": 18
+      },
+      "Hindi": {
+        "round3": 14,
+        "context": 11,
+        "new_char": 15,
+        "new_neural": 16,
+        "mood": 17
+      },
+      "Hinglish": {
+        "round3": 11,
+        "context": 8,
+        "new_char": 14,
+        "new_neural": 12,
+        "mood": 13
+      },
+      "Tamil": {
+        "round3": 14,
+        "context": 9,
+        "new_char": 18,
+        "new_neural": 11,
+        "mood": 18
+      },
+      "Tanglish": {
+        "round3": 15,
+        "context": 9,
+        "new_char": 17,
+        "new_neural": 13,
+        "mood": 17
+      }
+    }
+  },
+  "different_ending": {
+    "round3": {
+      "n": 60,
+      "correct": 43,
+      "macro_f1": 0.73249,
+      "conflicts": 30,
+      "detected": 19,
+      "false_tense": 4,
+      "positive_on_conflict": 5,
+      "warm": 15,
+      "warm_recognized": 15,
+      "confusion": [
+        [
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          4,
+          6,
+          0,
+          19
+        ]
+      ],
+      "groups_correct": 15,
+      "groups_total": 30
+    },
+    "context": {
+      "n": 60,
+      "correct": 44,
+      "macro_f1": 0.68428,
+      "conflicts": 30,
+      "detected": 26,
+      "false_tense": 9,
+      "positive_on_conflict": 2,
+      "warm": 15,
+      "warm_recognized": 11,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          7,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          4,
+          1,
+          5
+        ],
+        [
+          0,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          26
+        ]
+      ],
+      "groups_correct": 15,
+      "groups_total": 30
+    },
+    "new_char": {
+      "n": 60,
+      "correct": 41,
+      "macro_f1": 0.67586,
+      "conflicts": 30,
+      "detected": 19,
+      "false_tense": 5,
+      "positive_on_conflict": 6,
+      "warm": 15,
+      "warm_recognized": 15,
+      "confusion": [
+        [
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          2,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          19
+        ]
+      ],
+      "groups_correct": 13,
+      "groups_total": 30
+    },
+    "new_neural": {
+      "n": 60,
+      "correct": 43,
+      "macro_f1": 0.65169,
+      "conflicts": 30,
+      "detected": 24,
+      "false_tense": 5,
+      "positive_on_conflict": 2,
+      "warm": 15,
+      "warm_recognized": 14,
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          24
+        ]
+      ],
+      "groups_correct": 15,
+      "groups_total": 30
+    },
+    "mood": {
+      "n": 60,
+      "correct": 46,
+      "macro_f1": 0.72037,
+      "conflicts": 30,
+      "detected": 24,
+      "false_tense": 5,
+      "positive_on_conflict": 4,
+      "warm": 15,
+      "warm_recognized": 15,
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          5
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          1,
+          24
+        ]
+      ],
+      "groups_correct": 18,
+      "groups_total": 30
+    },
+    "movement": {
+      "positive_on_tense": 2,
+      "positive_on_warm": 15
+    },
+    "gated": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 13
+    }
+  },
+  "same_reply": {
+    "round3": {
+      "n": 40,
+      "correct": 20,
+      "macro_f1": 0.28889,
+      "conflicts": 20,
+      "detected": 15,
+      "false_tense": 10,
+      "positive_on_conflict": 0,
+      "warm": 10,
+      "warm_recognized": 1,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          15
+        ]
+      ],
+      "groups_correct": 3,
+      "groups_total": 20
+    },
+    "context": {
+      "n": 40,
+      "correct": 16,
+      "macro_f1": 0.39325,
+      "conflicts": 20,
+      "detected": 7,
+      "false_tense": 3,
+      "positive_on_conflict": 0,
+      "warm": 10,
+      "warm_recognized": 3,
+      "confusion": [
+        [
+          1,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          12,
+          7
+        ]
+      ],
+      "groups_correct": 2,
+      "groups_total": 20
+    },
+    "new_char": {
+      "n": 40,
+      "correct": 23,
+      "macro_f1": 0.36211,
+      "conflicts": 20,
+      "detected": 17,
+      "false_tense": 9,
+      "positive_on_conflict": 0,
+      "warm": 10,
+      "warm_recognized": 2,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          17
+        ]
+      ],
+      "groups_correct": 5,
+      "groups_total": 20
+    },
+    "new_neural": {
+      "n": 40,
+      "correct": 22,
+      "macro_f1": 0.40667,
+      "conflicts": 20,
+      "detected": 14,
+      "false_tense": 6,
+      "positive_on_conflict": 1,
+      "warm": 10,
+      "warm_recognized": 3,
+      "confusion": [
+        [
+          1,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          14
+        ]
+      ],
+      "groups_correct": 5,
+      "groups_total": 20
+    },
+    "mood": {
+      "n": 40,
+      "correct": 22,
+      "macro_f1": 0.35382,
+      "conflicts": 20,
+      "detected": 15,
+      "false_tense": 8,
+      "positive_on_conflict": 0,
+      "warm": 10,
+      "warm_recognized": 2,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          15
+        ]
+      ],
+      "groups_correct": 6,
+      "groups_total": 20
+    },
+    "movement": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 0
+    },
+    "gated": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 0
+    }
+  },
+  "prior_hindi": {
+    "round3": {
+      "n": 48,
+      "correct": 38,
+      "macro_f1": 0.78281,
+      "conflicts": 18,
+      "detected": 14,
+      "false_tense": 3,
+      "positive_on_conflict": 0,
+      "warm": 18,
+      "warm_recognized": 13,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          9,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          3,
+          14
+        ]
+      ]
+    },
+    "context": {
+      "n": 48,
+      "correct": 38,
+      "macro_f1": 0.79309,
+      "conflicts": 18,
+      "detected": 13,
+      "false_tense": 3,
+      "positive_on_conflict": 3,
+      "warm": 18,
+      "warm_recognized": 15,
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          2,
+          13
+        ]
+      ]
+    },
+    "new_char": {
+      "n": 48,
+      "correct": 37,
+      "macro_f1": 0.77432,
+      "conflicts": 18,
+      "detected": 12,
+      "false_tense": 2,
+      "positive_on_conflict": 1,
+      "warm": 18,
+      "warm_recognized": 15,
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          12
+        ]
+      ]
+    },
+    "new_neural": {
+      "n": 48,
+      "correct": 40,
+      "macro_f1": 0.84002,
+      "conflicts": 18,
+      "detected": 13,
+      "false_tense": 1,
+      "positive_on_conflict": 4,
+      "warm": 18,
+      "warm_recognized": 18,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          4,
+          0,
+          0,
+          1,
+          13
+        ]
+      ]
+    },
+    "mood": {
+      "n": 48,
+      "correct": 39,
+      "macro_f1": 0.81943,
+      "conflicts": 18,
+      "detected": 13,
+      "false_tense": 3,
+      "positive_on_conflict": 3,
+      "warm": 18,
+      "warm_recognized": 16,
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          13
+        ]
+      ]
+    },
+    "movement": {
+      "positive_on_tense": 3,
+      "positive_on_warm": 16
+    },
+    "gated": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 9
+    }
+  },
+  "prior_pairs": {
+    "round3": {
+      "n": 48,
+      "correct": 41,
+      "macro_f1": 0.84616,
+      "conflicts": 16,
+      "detected": 13,
+      "false_tense": 1,
+      "positive_on_conflict": 1,
+      "warm": 18,
+      "warm_recognized": 17,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          13
+        ]
+      ]
+    },
+    "context": {
+      "n": 48,
+      "correct": 41,
+      "macro_f1": 0.83186,
+      "conflicts": 16,
+      "detected": 14,
+      "false_tense": 0,
+      "positive_on_conflict": 2,
+      "warm": 18,
+      "warm_recognized": 17,
+      "confusion": [
+        [
+          5,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          14
+        ]
+      ]
+    },
+    "new_char": {
+      "n": 48,
+      "correct": 43,
+      "macro_f1": 0.91197,
+      "conflicts": 16,
+      "detected": 13,
+      "false_tense": 1,
+      "positive_on_conflict": 3,
+      "warm": 18,
+      "warm_recognized": 17,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    "new_neural": {
+      "n": 48,
+      "correct": 41,
+      "macro_f1": 0.85183,
+      "conflicts": 16,
+      "detected": 11,
+      "false_tense": 0,
+      "positive_on_conflict": 1,
+      "warm": 18,
+      "warm_recognized": 18,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          1,
+          11
+        ]
+      ]
+    },
+    "mood": {
+      "n": 48,
+      "correct": 44,
+      "macro_f1": 0.92707,
+      "conflicts": 16,
+      "detected": 14,
+      "false_tense": 1,
+      "positive_on_conflict": 2,
+      "warm": 18,
+      "warm_recognized": 17,
+      "confusion": [
+        [
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          14
+        ]
+      ]
+    },
+    "movement": {
+      "positive_on_tense": 1,
+      "positive_on_warm": 18
+    },
+    "gated": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 14
+    }
+  },
+  "prior_fresh": {
+    "round3": {
+      "n": 36,
+      "correct": 27,
+      "macro_f1": 0.74935,
+      "conflicts": 15,
+      "detected": 8,
+      "false_tense": 0,
+      "positive_on_conflict": 4,
+      "warm": 12,
+      "warm_recognized": 10,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          1,
+          8
+        ]
+      ]
+    },
+    "context": {
+      "n": 36,
+      "correct": 26,
+      "macro_f1": 0.72632,
+      "conflicts": 15,
+      "detected": 8,
+      "false_tense": 2,
+      "positive_on_conflict": 1,
+      "warm": 12,
+      "warm_recognized": 12,
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          4,
+          8
+        ]
+      ]
+    },
+    "new_char": {
+      "n": 36,
+      "correct": 27,
+      "macro_f1": 0.75253,
+      "conflicts": 15,
+      "detected": 8,
+      "false_tense": 0,
+      "positive_on_conflict": 5,
+      "warm": 12,
+      "warm_recognized": 10,
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          1,
+          1,
+          8
+        ]
+      ]
+    },
+    "new_neural": {
+      "n": 36,
+      "correct": 27,
+      "macro_f1": 0.77042,
+      "conflicts": 15,
+      "detected": 8,
+      "false_tense": 2,
+      "positive_on_conflict": 0,
+      "warm": 12,
+      "warm_recognized": 12,
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          5,
+          8
+        ]
+      ]
+    },
+    "mood": {
+      "n": 36,
+      "correct": 30,
+      "macro_f1": 0.83846,
+      "conflicts": 15,
+      "detected": 10,
+      "false_tense": 1,
+      "positive_on_conflict": 1,
+      "warm": 12,
+      "warm_recognized": 12,
+      "confusion": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          3,
+          10
+        ]
+      ]
+    },
+    "movement": {
+      "positive_on_tense": 1,
+      "positive_on_warm": 12
+    },
+    "gated": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 7
+    }
+  },
+  "replay": {
+    "round3": {
+      "n": 1764,
+      "correct": 1159,
+      "macro_f1": 0.64539,
+      "conflicts": 308,
+      "detected": 241,
+      "false_tense": 194,
+      "positive_on_conflict": 22,
+      "warm": 648,
+      "warm_recognized": 476,
+      "confusion": [
+        [
+          137,
+          25,
+          12,
+          30,
+          27
+        ],
+        [
+          9,
+          305,
+          18,
+          42,
+          43
+        ],
+        [
+          5,
+          3,
+          122,
+          35,
+          41
+        ],
+        [
+          27,
+          21,
+          117,
+          354,
+          83
+        ],
+        [
+          8,
+          14,
+          19,
+          26,
+          241
+        ]
+      ],
+      "nonconflict_false_tense": 150,
+      "external_false_tense": 50
+    },
+    "context": {
+      "n": 1764,
+      "correct": 1069,
+      "macro_f1": 0.58677,
+      "conflicts": 308,
+      "detected": 236,
+      "false_tense": 282,
+      "positive_on_conflict": 21,
+      "warm": 648,
+      "warm_recognized": 507,
+      "confusion": [
+        [
+          136,
+          48,
+          6,
+          17,
+          24
+        ],
+        [
+          10,
+          313,
+          8,
+          42,
+          44
+        ],
+        [
+          0,
+          10,
+          78,
+          40,
+          78
+        ],
+        [
+          34,
+          28,
+          98,
+          306,
+          136
+        ],
+        [
+          14,
+          7,
+          29,
+          22,
+          236
+        ]
+      ],
+      "nonconflict_false_tense": 215,
+      "external_false_tense": 68
+    },
+    "new_char": {
+      "n": 1764,
+      "correct": 1155,
+      "macro_f1": 0.64847,
+      "conflicts": 308,
+      "detected": 227,
+      "false_tense": 202,
+      "positive_on_conflict": 25,
+      "warm": 648,
+      "warm_recognized": 463,
+      "confusion": [
+        [
+          146,
+          21,
+          10,
+          39,
+          15
+        ],
+        [
+          3,
+          293,
+          23,
+          41,
+          57
+        ],
+        [
+          8,
+          0,
+          119,
+          41,
+          38
+        ],
+        [
+          17,
+          35,
+          88,
+          370,
+          92
+        ],
+        [
+          2,
+          23,
+          20,
+          36,
+          227
+        ]
+      ],
+      "nonconflict_false_tense": 156,
+      "external_false_tense": 61
+    },
+    "new_neural": {
+      "n": 1764,
+      "correct": 1114,
+      "macro_f1": 0.62075,
+      "conflicts": 308,
+      "detected": 238,
+      "false_tense": 232,
+      "positive_on_conflict": 23,
+      "warm": 648,
+      "warm_recognized": 530,
+      "confusion": [
+        [
+          183,
+          22,
+          9,
+          8,
+          9
+        ],
+        [
+          26,
+          299,
+          27,
+          28,
+          37
+        ],
+        [
+          15,
+          11,
+          99,
+          27,
+          54
+        ],
+        [
+          51,
+          18,
+          106,
+          295,
+          132
+        ],
+        [
+          12,
+          11,
+          40,
+          7,
+          238
+        ]
+      ],
+      "nonconflict_false_tense": 187,
+      "external_false_tense": 80
+    },
+    "mood": {
+      "n": 1764,
+      "correct": 1185,
+      "macro_f1": 0.66426,
+      "conflicts": 308,
+      "detected": 231,
+      "false_tense": 185,
+      "positive_on_conflict": 18,
+      "warm": 648,
+      "warm_recognized": 515,
+      "confusion": [
+        [
+          168,
+          30,
+          7,
+          14,
+          12
+        ],
+        [
+          10,
+          307,
+          21,
+          32,
+          47
+        ],
+        [
+          2,
+          1,
+          118,
+          42,
+          43
+        ],
+        [
+          23,
+          17,
+          118,
+          361,
+          83
+        ],
+        [
+          10,
+          8,
+          34,
+          25,
+          231
+        ]
+      ],
+      "nonconflict_false_tense": 145,
+      "external_false_tense": 52
+    },
+    "movement": {
+      "positive_on_tense": 10,
+      "positive_on_warm": 502
+    },
+    "gated": {
+      "positive_on_tense": 0,
+      "positive_on_warm": 318
+    },
+    "movement_by_family": {
+      "apology": {
+        "still": 54,
+        "idle": 1,
+        "company": 5
+      },
+      "breakup_discussion": {
+        "still": 48,
+        "company": 6
+      },
+      "celebration": {
+        "hop": 57,
+        "still": 10
+      },
+      "contradictory": {
+        "company": 22,
+        "still": 23,
+        "hearts": 7,
+        "idle": 1
+      },
+      "emergency": {
+        "company": 25,
+        "still": 13
+      },
+      "exam_stress": {
+        "still": 23,
+        "company": 31
+      },
+      "external_anger": {
+        "still": 84,
+        "company": 14
+      },
+      "friendly_insults": {
+        "still": 31,
+        "hearts": 3,
+        "hop": 4
+      },
+      "genuine_argument": {
+        "still": 100,
+        "idle": 2
+      },
+      "genuine_reconciliation": {
+        "hearts": 15,
+        "still": 14,
+        "idle": 1,
+        "nuzzle": 7,
+        "company": 1
+      },
+      "good_morning": {
+        "still": 28,
+        "idle": 3,
+        "hop": 1,
+        "company": 6
+      },
+      "good_night": {
+        "hearts": 21,
+        "still": 5,
+        "company": 9,
+        "idle": 3
+      },
+      "grief": {
+        "company": 43,
+        "still": 17
+      },
+      "hurtful_insults": {
+        "still": 33,
+        "company": 5
+      },
+      "late_night_affection": {
+        "still": 12,
+        "idle": 4,
+        "hearts": 13
+      },
+      "missing_each_other": {
+        "hearts": 6,
+        "company": 9,
+        "idle": 5,
+        "still": 34
+      },
+      "mutual_affection": {
+        "hearts": 67,
+        "still": 21,
+        "idle": 4,
+        "company": 6
+      },
+      "one_word_replies": {
+        "idle": 75,
+        "still": 2
+      },
+      "personal_space": {
+        "still": 56
+      },
+      "physical_illness": {
+        "company": 30,
+        "still": 22,
+        "idle": 2
+      },
+      "playful_teasing": {
+        "hop": 51,
+        "still": 35,
+        "idle": 2
+      },
+      "repeated_affection": {
+        "hearts": 17,
+        "still": 6
+      },
+      "romantic_appreciation": {
+        "still": 60,
+        "hearts": 42,
+        "idle": 3
+      },
+      "sarcastic_affection_hostile": {
+        "still": 38
+      },
+      "sarcastic_affection_warm": {
+        "hearts": 14,
+        "still": 18
+      },
+      "serious_disagreement": {
+        "still": 58,
+        "company": 18
+      },
+      "silence": {
+        "idle": 47,
+        "company": 2,
+        "still": 3
+      },
+      "unknown_context": {
+        "idle": 64,
+        "still": 10,
+        "company": 2
+      },
+      "unresolved_argument": {
+        "still": 54
+      },
+      "work_upset_one_partner": {
+        "still": 45,
+        "company": 30,
+        "idle": 1
+      }
+    }
+  }
+}

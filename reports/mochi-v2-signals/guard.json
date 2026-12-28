@@ -1,0 +1,14 @@
+{
+  "training": 1420,
+  "dev": 300,
+  "dev_pause": 166,
+  "dev_warm": 107,
+  "chosen": {
+    "cut": 0.6,
+    "tp": 129,
+    "fp": 10,
+    "warm_block": 3
+  },
+  "sha256": "f8cac6624c40ec27751edffedf88c08a8fb3e78672a6232cd30d5648b7dbbf05",
+  "features": 18000
+}

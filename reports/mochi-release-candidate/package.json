@@ -1,0 +1,48 @@
+{
+  "apk": "app-release.apk",
+  "bytes": 1021018819,
+  "sha256": "25c45e5f86fd07bf70c93d7d82a8e50a542b91015aa621bffe2ddebcc5387ecf",
+  "package": "package: name='app.pocketcalc' versionCode='3' versionName='0.3.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'",
+  "sameSigner": true,
+  "verifiedAssets": {
+    "assets/pet/emotion-v2.bin": "3b1bcecb402dca39fa5f58aebd992007bf69120c98c2f96a5a70c4e7b8a61e3e",
+    "assets/pet/play-guard.bin": "7be4dc43cc005fbc2af6490a994be485279ad6c27d8c2625931ed33dd7daf385",
+    "assets/pet/pet_prompt.json": "a1a3a4bb2cbe274b58e11d8de01098b158a74c1c1b57b103c43c6c0c2667f8a2",
+    "assets/pet/mochi.glb": "ed74c4a8c05d64f48d67b4c4f7f27882d24d94a55eb91a8a8ba1bcf80f00deee",
+    "assets/mochi-v23.gguf": "25799e4a5e0c24e6ff5e5ad59838598dff982aab6e134f715ef565b4b1ab6701"
+  },
+  "debugUnitTests": {
+    "tests": 337,
+    "skipped": 9,
+    "failures": 0,
+    "errors": 0,
+    "skippedCases": [
+      "app.pocketcalc.pet.BigBrainTrial.twentyMoments",
+      "app.pocketcalc.pet.MochiAnimationAudit.decisions",
+      "app.pocketcalc.pet.MochiAnimationAudit.dynamics",
+      "app.pocketcalc.pet.MochiAuditEval.timing",
+      "app.pocketcalc.pet.MochiAuditEval.timelines",
+      "app.pocketcalc.pet.MochiAuditEval.scenarios",
+      "app.pocketcalc.pet.MochiPersonalitySim.thirtyDays",
+      "app.pocketcalc.pet.MochiVoiceEval.voice",
+      "app.pocketcalc.pet.PetTrainingSet.build"
+    ]
+  },
+  "releaseUnitTests": {
+    "tests": 337,
+    "skipped": 9,
+    "failures": 0,
+    "errors": 0,
+    "skippedCases": [
+      "app.pocketcalc.pet.BigBrainTrial.twentyMoments",
+      "app.pocketcalc.pet.MochiAnimationAudit.decisions",
+      "app.pocketcalc.pet.MochiAnimationAudit.dynamics",
+      "app.pocketcalc.pet.MochiAuditEval.timing",
+      "app.pocketcalc.pet.MochiAuditEval.timelines",
+      "app.pocketcalc.pet.MochiAuditEval.scenarios",
+      "app.pocketcalc.pet.MochiPersonalitySim.thirtyDays",
+      "app.pocketcalc.pet.MochiVoiceEval.voice",
+      "app.pocketcalc.pet.PetTrainingSet.build"
+    ]
+  }
+}

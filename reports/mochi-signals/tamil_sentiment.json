@@ -1,0 +1,106 @@
+{
+  "task": "tamil_sentiment",
+  "counts": {
+    "train": 33082,
+    "dev": 4137,
+    "test": 4117
+  },
+  "removed": {
+    "repeat": 278,
+    "conflict_or_cross_split": 159,
+    "empty_short_or_reserved": 1
+  },
+  "dev": {
+    "macro_f1": 0.48186329486140145,
+    "micro_f1": 0.625090645395214,
+    "labels": {
+      "Positive": {
+        "n": 4137,
+        "positive": 2400,
+        "flagged": 2498,
+        "tp": 1917,
+        "precision": 0.767413931144916,
+        "recall": 0.79875,
+        "f1": 0.7827684769293589,
+        "average_precision": 0.8641058527539807
+      },
+      "Negative": {
+        "n": 4137,
+        "positive": 517,
+        "flagged": 552,
+        "tp": 225,
+        "precision": 0.4076086956521739,
+        "recall": 0.43520309477756286,
+        "f1": 0.42095416276894293,
+        "average_precision": 0.4090520889090176
+      },
+      "Mixed_feelings": {
+        "n": 4137,
+        "positive": 507,
+        "flagged": 386,
+        "tp": 116,
+        "precision": 0.3005181347150259,
+        "recall": 0.22879684418145957,
+        "f1": 0.2597984322508399,
+        "average_precision": 0.2416127201226475
+      },
+      "unknown_state": {
+        "n": 4137,
+        "positive": 713,
+        "flagged": 701,
+        "tp": 328,
+        "precision": 0.46790299572039945,
+        "recall": 0.4600280504908836,
+        "f1": 0.4639321074964639,
+        "average_precision": 0.513717927099824
+      }
+    }
+  },
+  "test": {
+    "macro_f1": 0.47682086838218696,
+    "micro_f1": 0.6303133349526354,
+    "labels": {
+      "Positive": {
+        "n": 4117,
+        "positive": 2454,
+        "flagged": 2547,
+        "tp": 1963,
+        "precision": 0.7707106399685905,
+        "recall": 0.799918500407498,
+        "f1": 0.7850429914017196,
+        "average_precision": 0.8681840826068614
+      },
+      "Negative": {
+        "n": 4117,
+        "positive": 544,
+        "flagged": 547,
+        "tp": 242,
+        "precision": 0.4424131627056673,
+        "recall": 0.44485294117647056,
+        "f1": 0.44362969752520626,
+        "average_precision": 0.43664488781975597
+      },
+      "Mixed_feelings": {
+        "n": 4117,
+        "positive": 501,
+        "flagged": 329,
+        "tp": 95,
+        "precision": 0.2887537993920973,
+        "recall": 0.18962075848303392,
+        "f1": 0.2289156626506024,
+        "average_precision": 0.23069092267630611
+      },
+      "unknown_state": {
+        "n": 4117,
+        "positive": 618,
+        "flagged": 694,
+        "tp": 295,
+        "precision": 0.4250720461095101,
+        "recall": 0.4773462783171521,
+        "f1": 0.4496951219512195,
+        "average_precision": 0.4438873544074638
+      }
+    }
+  },
+  "sha256": "7db7511696ce12e20c7194107ab5f288a39c028f367a754465b67f847a1cb4fd"
+}

@@ -1,0 +1,68 @@
+{
+  "warmAllowed": 8,
+  "quiet": 10,
+  "warmExplicit": 2,
+  "results": [
+    {
+      "warm": "LOVING",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "library"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "duet"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "diary"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "quiz"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "postcard"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "kite"
+    },
+    {
+      "warm": "LOVING",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "flower"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "puzzle"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "photo"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "chess"
+    }
+  ],
+  "pairs": 10
+}

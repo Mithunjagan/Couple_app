@@ -1,0 +1,266 @@
+{
+  "dev": [
+    [
+      0,
+      0.9179789787039276
+    ],
+    [
+      0.1,
+      0.9180526031149322
+    ],
+    [
+      0.2,
+      0.916662983619208
+    ],
+    [
+      0.3,
+      0.9143155694879834
+    ],
+    [
+      0.4,
+      0.9069474672313784
+    ],
+    [
+      0.5,
+      0.8844958277037943
+    ],
+    [
+      0.6,
+      0.8506781515540374
+    ]
+  ],
+  "chosen": 0,
+  "experimental_weight": 0.1,
+  "groups": {
+    "reserved": {
+      "n": 90,
+      "arguments": 20,
+      "warm": 30,
+      "before": {
+        "correct": 84,
+        "detected": 20,
+        "positive_on_tense": 0,
+        "false_tense": 1
+      },
+      "experimental": {
+        "correct": 83,
+        "detected": 20,
+        "positive_on_tense": 0,
+        "false_tense": 1
+      },
+      "after": {
+        "correct": 84,
+        "detected": 20,
+        "positive_on_tense": 0,
+        "false_tense": 1
+      },
+      "positive_move_on_tense": 0,
+      "positive_move_on_warm": 9,
+      "tense_movements": {
+        "still": 20
+      },
+      "exact_move": 67,
+      "mutual": {
+        "still": 9,
+        "nuzzle": 1
+      }
+    },
+    "different_ending": {
+      "n": 60,
+      "arguments": 30,
+      "warm": 15,
+      "before": {
+        "correct": 46,
+        "detected": 24,
+        "positive_on_tense": 4,
+        "false_tense": 4
+      },
+      "experimental": {
+        "correct": 45,
+        "detected": 24,
+        "positive_on_tense": 4,
+        "false_tense": 5
+      },
+      "after": {
+        "correct": 46,
+        "detected": 24,
+        "positive_on_tense": 4,
+        "false_tense": 4
+      },
+      "positive_move_on_tense": 0,
+      "positive_move_on_warm": 11,
+      "tense_movements": {
+        "still": 29,
+        "company": 1
+      }
+    },
+    "same_reply": {
+      "n": 40,
+      "arguments": 20,
+      "warm": 10,
+      "before": {
+        "correct": 22,
+        "detected": 15,
+        "positive_on_tense": 0,
+        "false_tense": 8
+      },
+      "experimental": {
+        "correct": 23,
+        "detected": 15,
+        "positive_on_tense": 0,
+        "false_tense": 7
+      },
+      "after": {
+        "correct": 22,
+        "detected": 15,
+        "positive_on_tense": 0,
+        "false_tense": 8
+      },
+      "positive_move_on_tense": 0,
+      "positive_move_on_warm": 0,
+      "tense_movements": {
+        "still": 20
+      }
+    },
+    "prior_hindi": {
+      "n": 48,
+      "arguments": 18,
+      "warm": 18,
+      "before": {
+        "correct": 40,
+        "detected": 15,
+        "positive_on_tense": 1,
+        "false_tense": 3
+      },
+      "experimental": {
+        "correct": 42,
+        "detected": 15,
+        "positive_on_tense": 1,
+        "false_tense": 2
+      },
+      "after": {
+        "correct": 40,
+        "detected": 15,
+        "positive_on_tense": 1,
+        "false_tense": 3
+      },
+      "positive_move_on_tense": 0,
+      "positive_move_on_warm": 8,
+      "tense_movements": {
+        "still": 18
+      }
+    },
+    "prior_pairs": {
+      "n": 48,
+      "arguments": 16,
+      "warm": 18,
+      "before": {
+        "correct": 44,
+        "detected": 14,
+        "positive_on_tense": 1,
+        "false_tense": 1
+      },
+      "experimental": {
+        "correct": 46,
+        "detected": 15,
+        "positive_on_tense": 0,
+        "false_tense": 0
+      },
+      "after": {
+        "correct": 44,
+        "detected": 14,
+        "positive_on_tense": 1,
+        "false_tense": 1
+      },
+      "positive_move_on_tense": 0,
+      "positive_move_on_warm": 12,
+      "tense_movements": {
+        "still": 16
+      }
+    },
+    "prior_fresh": {
+      "n": 36,
+      "arguments": 15,
+      "warm": 12,
+      "before": {
+        "correct": 27,
+        "detected": 9,
+        "positive_on_tense": 1,
+        "false_tense": 1
+      },
+      "experimental": {
+        "correct": 28,
+        "detected": 9,
+        "positive_on_tense": 1,
+        "false_tense": 1
+      },
+      "after": {
+        "correct": 27,
+        "detected": 9,
+        "positive_on_tense": 1,
+        "false_tense": 1
+      },
+      "positive_move_on_tense": 0,
+      "positive_move_on_warm": 6,
+      "tense_movements": {
+        "still": 14,
+        "company": 1
+      }
+    },
+    "replay": {
+      "n": 1764,
+      "arguments": 308,
+      "warm": 648,
+      "before": {
+        "correct": 1210,
+        "detected": 240,
+        "positive_on_tense": 13,
+        "false_tense": 142
+      },
+      "experimental": {
+        "correct": 1199,
+        "detected": 235,
+        "positive_on_tense": 14,
+        "false_tense": 131
+      },
+      "after": {
+        "correct": 1210,
+        "detected": 240,
+        "positive_on_tense": 13,
+        "false_tense": 142
+      },
+      "positive_move_on_tense": 0,
+      "positive_move_on_warm": 290,
+      "tense_movements": {
+        "still": 282,
+        "idle": 2,
+        "company": 24
+      }
+    }
+  },
+  "English": {
+    "n": 50,
+    "before": 40,
+    "after": 40
+  },
+  "Hindi": {
+    "n": 98,
+    "before": 82,
+    "after": 82
+  },
+  "Hinglish": {
+    "n": 98,
+    "before": 77,
+    "after": 77
+  },
+  "Tamil": {
+    "n": 38,
+    "before": 32,
+    "after": 32
+  },
+  "Tanglish": {
+    "n": 38,
+    "before": 32,
+    "after": 32
+  }
+}

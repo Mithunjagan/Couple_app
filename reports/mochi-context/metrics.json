@@ -1,0 +1,1112 @@
+{
+  "checkpoint": "16a472df602012314bece332ff0a391838d7db2cb5f8a3aad93167222e2bcf81",
+  "epoch": 5,
+  "archive": "60879e7cbb5188d9b724973d2ceb7faf91a0874802128eb9b99f82ff6bf23a47",
+  "train_targets": {
+    "partner": 16,
+    "external": 12,
+    "none": 12
+  },
+  "groups": {
+    "development": {
+      "matched_char": {
+        "n": 240,
+        "correct": 215,
+        "macro_f1": 0.89538,
+        "conflicts": 58,
+        "detected": 51,
+        "false_tense": 6,
+        "positive_on_conflict": 5,
+        "warm": 87,
+        "warm_recognized": 83,
+        "confusion": [
+          [
+            34,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            48,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            48,
+            1,
+            3
+          ],
+          [
+            1,
+            0,
+            2,
+            34,
+            2
+          ],
+          [
+            1,
+            4,
+            0,
+            2,
+            51
+          ]
+        ]
+      },
+      "context": {
+        "n": 240,
+        "correct": 205,
+        "macro_f1": 0.85657,
+        "conflicts": 58,
+        "detected": 46,
+        "false_tense": 12,
+        "positive_on_conflict": 5,
+        "warm": 87,
+        "warm_recognized": 81,
+        "confusion": [
+          [
+            34,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            46,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            49,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            4,
+            30,
+            5
+          ],
+          [
+            0,
+            5,
+            1,
+            6,
+            46
+          ]
+        ]
+      }
+    },
+    "different_ending": {
+      "matched_char": {
+        "n": 60,
+        "correct": 40,
+        "macro_f1": 0.66076,
+        "conflicts": 30,
+        "detected": 17,
+        "false_tense": 4,
+        "positive_on_conflict": 6,
+        "warm": 15,
+        "warm_recognized": 15,
+        "confusion": [
+          [
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            1,
+            3
+          ],
+          [
+            1,
+            0,
+            0,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            7,
+            0,
+            17
+          ]
+        ],
+        "both_correct": 12
+      },
+      "round3": {
+        "n": 60,
+        "correct": 43,
+        "macro_f1": 0.73249,
+        "conflicts": 30,
+        "detected": 19,
+        "false_tense": 4,
+        "positive_on_conflict": 5,
+        "warm": 15,
+        "warm_recognized": 15,
+        "confusion": [
+          [
+            4,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            6,
+            0,
+            19
+          ]
+        ],
+        "both_correct": 15
+      },
+      "context": {
+        "n": 60,
+        "correct": 44,
+        "macro_f1": 0.68428,
+        "conflicts": 30,
+        "detected": 26,
+        "false_tense": 9,
+        "positive_on_conflict": 2,
+        "warm": 15,
+        "warm_recognized": 11,
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            7,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            4,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            2,
+            3,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            1,
+            26
+          ]
+        ],
+        "both_correct": 15
+      },
+      "last_alone": {
+        "n": 60,
+        "correct": 41,
+        "macro_f1": 0.66412,
+        "conflicts": 30,
+        "detected": 18,
+        "false_tense": 0,
+        "positive_on_conflict": 6,
+        "warm": 15,
+        "warm_recognized": 14,
+        "confusion": [
+          [
+            3,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            5,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            5,
+            4,
+            2,
+            18
+          ]
+        ],
+        "both_correct": 14
+      }
+    },
+    "same_reply": {
+      "matched_char": {
+        "n": 40,
+        "correct": 19,
+        "macro_f1": 0.21932,
+        "conflicts": 20,
+        "detected": 15,
+        "false_tense": 11,
+        "positive_on_conflict": 0,
+        "warm": 10,
+        "warm_recognized": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            15
+          ]
+        ],
+        "both_correct": 2
+      },
+      "round3": {
+        "n": 40,
+        "correct": 20,
+        "macro_f1": 0.28889,
+        "conflicts": 20,
+        "detected": 15,
+        "false_tense": 10,
+        "positive_on_conflict": 0,
+        "warm": 10,
+        "warm_recognized": 1,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            15
+          ]
+        ],
+        "both_correct": 3
+      },
+      "context": {
+        "n": 40,
+        "correct": 16,
+        "macro_f1": 0.39325,
+        "conflicts": 20,
+        "detected": 7,
+        "false_tense": 3,
+        "positive_on_conflict": 0,
+        "warm": 10,
+        "warm_recognized": 3,
+        "confusion": [
+          [
+            1,
+            0,
+            1,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            12,
+            7
+          ]
+        ],
+        "both_correct": 2
+      },
+      "last_alone": {
+        "n": 40,
+        "correct": 10,
+        "macro_f1": 0.22381,
+        "conflicts": 20,
+        "detected": 2,
+        "false_tense": 2,
+        "positive_on_conflict": 4,
+        "warm": 10,
+        "warm_recognized": 4,
+        "confusion": [
+          [
+            1,
+            1,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            3,
+            0,
+            14,
+            2
+          ]
+        ],
+        "both_correct": 0
+      }
+    },
+    "prior_hindi": {
+      "matched_char": {
+        "n": 48,
+        "correct": 38,
+        "macro_f1": 0.79834,
+        "conflicts": 18,
+        "detected": 14,
+        "false_tense": 4,
+        "positive_on_conflict": 0,
+        "warm": 18,
+        "warm_recognized": 14,
+        "confusion": [
+          [
+            5,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            14
+          ]
+        ]
+      },
+      "round3": {
+        "n": 48,
+        "correct": 38,
+        "macro_f1": 0.78281,
+        "conflicts": 18,
+        "detected": 14,
+        "false_tense": 3,
+        "positive_on_conflict": 0,
+        "warm": 18,
+        "warm_recognized": 13,
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            9,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            3,
+            14
+          ]
+        ]
+      },
+      "context": {
+        "n": 48,
+        "correct": 38,
+        "macro_f1": 0.79309,
+        "conflicts": 18,
+        "detected": 13,
+        "false_tense": 3,
+        "positive_on_conflict": 3,
+        "warm": 18,
+        "warm_recognized": 15,
+        "confusion": [
+          [
+            5,
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            1
+          ],
+          [
+            3,
+            0,
+            0,
+            2,
+            13
+          ]
+        ]
+      }
+    },
+    "prior_pairs": {
+      "matched_char": {
+        "n": 48,
+        "correct": 42,
+        "macro_f1": 0.87556,
+        "conflicts": 16,
+        "detected": 13,
+        "false_tense": 1,
+        "positive_on_conflict": 1,
+        "warm": 18,
+        "warm_recognized": 17,
+        "confusion": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            13
+          ]
+        ]
+      },
+      "round3": {
+        "n": 48,
+        "correct": 41,
+        "macro_f1": 0.84616,
+        "conflicts": 16,
+        "detected": 13,
+        "false_tense": 1,
+        "positive_on_conflict": 1,
+        "warm": 18,
+        "warm_recognized": 17,
+        "confusion": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            13
+          ]
+        ]
+      },
+      "context": {
+        "n": 48,
+        "correct": 41,
+        "macro_f1": 0.83186,
+        "conflicts": 16,
+        "detected": 14,
+        "false_tense": 0,
+        "positive_on_conflict": 2,
+        "warm": 18,
+        "warm_recognized": 17,
+        "confusion": [
+          [
+            5,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            14
+          ]
+        ]
+      }
+    },
+    "prior_fresh": {
+      "matched_char": {
+        "n": 36,
+        "correct": 27,
+        "macro_f1": 0.74212,
+        "conflicts": 15,
+        "detected": 9,
+        "false_tense": 0,
+        "positive_on_conflict": 4,
+        "warm": 12,
+        "warm_recognized": 10,
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            1,
+            1,
+            9
+          ]
+        ]
+      },
+      "round3": {
+        "n": 36,
+        "correct": 27,
+        "macro_f1": 0.74935,
+        "conflicts": 15,
+        "detected": 8,
+        "false_tense": 0,
+        "positive_on_conflict": 4,
+        "warm": 12,
+        "warm_recognized": 10,
+        "confusion": [
+          [
+            4,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            2,
+            1,
+            8
+          ]
+        ]
+      },
+      "context": {
+        "n": 36,
+        "correct": 26,
+        "macro_f1": 0.72632,
+        "conflicts": 15,
+        "detected": 8,
+        "false_tense": 2,
+        "positive_on_conflict": 1,
+        "warm": 12,
+        "warm_recognized": 12,
+        "confusion": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        ]
+      }
+    },
+    "replay": {
+      "matched_char": {
+        "n": 1764,
+        "correct": 1113,
+        "macro_f1": 0.61847,
+        "conflicts": 308,
+        "detected": 233,
+        "false_tense": 179,
+        "positive_on_conflict": 28,
+        "warm": 648,
+        "warm_recognized": 457,
+        "confusion": [
+          [
+            131,
+            26,
+            13,
+            43,
+            18
+          ],
+          [
+            7,
+            293,
+            22,
+            49,
+            46
+          ],
+          [
+            11,
+            2,
+            113,
+            46,
+            34
+          ],
+          [
+            35,
+            27,
+            116,
+            343,
+            81
+          ],
+          [
+            8,
+            20,
+            20,
+            27,
+            233
+          ]
+        ],
+        "outside_stress": {
+          "n": 228,
+          "false_tense": 53
+        },
+        "nonconflict_false_tense": 135,
+        "all_conflict_positive": 39
+      },
+      "round3": {
+        "n": 1764,
+        "correct": 1159,
+        "macro_f1": 0.64539,
+        "conflicts": 308,
+        "detected": 241,
+        "false_tense": 194,
+        "positive_on_conflict": 22,
+        "warm": 648,
+        "warm_recognized": 476,
+        "confusion": [
+          [
+            137,
+            25,
+            12,
+            30,
+            27
+          ],
+          [
+            9,
+            305,
+            18,
+            42,
+            43
+          ],
+          [
+            5,
+            3,
+            122,
+            35,
+            41
+          ],
+          [
+            27,
+            21,
+            117,
+            354,
+            83
+          ],
+          [
+            8,
+            14,
+            19,
+            26,
+            241
+          ]
+        ],
+        "outside_stress": {
+          "n": 228,
+          "false_tense": 50
+        },
+        "nonconflict_false_tense": 150,
+        "all_conflict_positive": 29
+      },
+      "context": {
+        "n": 1764,
+        "correct": 1069,
+        "macro_f1": 0.58677,
+        "conflicts": 308,
+        "detected": 236,
+        "false_tense": 282,
+        "positive_on_conflict": 21,
+        "warm": 648,
+        "warm_recognized": 507,
+        "confusion": [
+          [
+            136,
+            48,
+            6,
+            17,
+            24
+          ],
+          [
+            10,
+            313,
+            8,
+            42,
+            44
+          ],
+          [
+            0,
+            10,
+            78,
+            40,
+            78
+          ],
+          [
+            34,
+            28,
+            98,
+            306,
+            136
+          ],
+          [
+            14,
+            7,
+            29,
+            22,
+            236
+          ]
+        ],
+        "outside_stress": {
+          "n": 228,
+          "false_tense": 68
+        },
+        "nonconflict_false_tense": 215,
+        "all_conflict_positive": 25
+      }
+    }
+  },
+  "development_target": {
+    "n": 12,
+    "correct": 10
+  }
+}

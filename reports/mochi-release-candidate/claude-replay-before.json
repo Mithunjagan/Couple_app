@@ -1,0 +1,68 @@
+{
+  "warmAllowed": 9,
+  "quiet": 10,
+  "warmExplicit": 1,
+  "results": [
+    {
+      "warm": "NORMAL",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "grocery-run"
+    },
+    {
+      "warm": "PAUSE",
+      "language": "English",
+      "quiet": "PAUSE",
+      "family": "rainy-walk"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "chai-subah"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Hindi",
+      "quiet": "PAUSE",
+      "family": "train-yatra"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "movie-night"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Hinglish",
+      "quiet": "PAUSE",
+      "family": "birthday-plan"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "kaalai-unavu"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Tamil",
+      "quiet": "PAUSE",
+      "family": "kadarkarai-malai"
+    },
+    {
+      "warm": "JOY",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "office-lunch"
+    },
+    {
+      "warm": "NORMAL",
+      "language": "Tanglish",
+      "quiet": "PAUSE",
+      "family": "bike-ride"
+    }
+  ],
+  "pairs": 10
+}

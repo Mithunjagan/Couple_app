@@ -1,0 +1,18 @@
+{
+  "wiki.csv": {
+    "url": "https://huggingface.co/datasets/thesofakillers/jigsaw-toxic-comment-classification-challenge/resolve/50f3c926ec8c07b440cb17b55d8cd80e8484497e/train.csv",
+    "sha256": "bd4084611bd27c939ba98e5e63bc3e5a2c1a4e99477dcba46c829e4c986c429d"
+  },
+  "go35.parquet": {
+    "url": "https://huggingface.co/datasets/Horizon-Labs/go-emotions-multilingual/resolve/cc727546c7745d874677b0f1f303f78f68536a2b/train.parquet",
+    "sha256": "a09334a96aece4736053fe218eabd50a68ff0d52fcc96264c98f0bb38f191716"
+  },
+  "indic-dev.jsonl": {
+    "url": "https://huggingface.co/datasets/CobuildX-AI/IndicEmotionDetX/resolve/b732ae891ba869c2587637744abd151064fd280c/data/dev.jsonl",
+    "sha256": "6a03ebbeeaa2efd4a28941c54d295542bad69217732c448ba9217dc9d2359232"
+  },
+  "indic-test.jsonl": {
+    "url": "https://huggingface.co/datasets/CobuildX-AI/IndicEmotionDetX/resolve/b732ae891ba869c2587637744abd151064fd280c/data/test.jsonl",
+    "sha256": "13d9564c9a6d4cf321b45004c665cb06de73bdefe0d865d5c133ffc40385c001"
+  }
+}

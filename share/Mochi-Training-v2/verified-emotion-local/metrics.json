@@ -1,0 +1,513 @@
+{
+  "class_order": [
+    "cheerful",
+    "loving",
+    "low",
+    "neutral",
+    "tense"
+  ],
+  "grouped_cv": {
+    "n": 240,
+    "correct": 191,
+    "macro_f1": 0.7936,
+    "false_tension": 11,
+    "missed_tension": 6,
+    "matrix": [
+      [
+        37,
+        6,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        40,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        42,
+        1,
+        1
+      ],
+      [
+        3,
+        5,
+        4,
+        30,
+        6
+      ],
+      [
+        2,
+        2,
+        0,
+        2,
+        42
+      ]
+    ]
+  },
+  "development": {
+    "n": 30,
+    "correct": 27,
+    "macro_f1": 0.912,
+    "false_tension": 1,
+    "missed_tension": 1,
+    "matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        10,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5
+      ]
+    ],
+    "mistakes": {
+      "ta.conflict": [
+        "tense",
+        "neutral"
+      ],
+      "tx.ordinary": [
+        "neutral",
+        "low"
+      ],
+      "tx.negated": [
+        "neutral",
+        "tense"
+      ]
+    }
+  },
+  "development_en": {
+    "n": 10,
+    "correct": 10,
+    "macro_f1": 1.0,
+    "false_tension": 0,
+    "missed_tension": 0,
+    "matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "development_ta": {
+    "n": 10,
+    "correct": 9,
+    "macro_f1": 0.9111,
+    "false_tension": 0,
+    "missed_tension": 1,
+    "matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "development_tx": {
+    "n": 10,
+    "correct": 8,
+    "macro_f1": 0.8267,
+    "false_tension": 1,
+    "missed_tension": 0,
+    "matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "development_noemoji": {
+    "n": 30,
+    "correct": 26,
+    "macro_f1": 0.8653,
+    "false_tension": 1,
+    "missed_tension": 1,
+    "matrix": [
+      [
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        10,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5
+      ]
+    ]
+  },
+  "new_scenarios": {
+    "n": 15,
+    "correct": 14,
+    "macro_f1": 0.9314,
+    "false_tension": 0,
+    "missed_tension": 0,
+    "matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "mistakes": {
+      "en.empty": [
+        "low",
+        "neutral"
+      ]
+    }
+  },
+  "new_scenarios_en": {
+    "n": 5,
+    "correct": 4,
+    "macro_f1": 0.7333,
+    "false_tension": 0,
+    "missed_tension": 0,
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "new_scenarios_ta": {
+    "n": 5,
+    "correct": 5,
+    "macro_f1": 1.0,
+    "false_tension": 0,
+    "missed_tension": 0,
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "new_scenarios_tx": {
+    "n": 5,
+    "correct": 5,
+    "macro_f1": 1.0,
+    "false_tension": 0,
+    "missed_tension": 0,
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "new_scenarios_noemoji": {
+    "n": 15,
+    "correct": 14,
+    "macro_f1": 0.9314,
+    "false_tension": 0,
+    "missed_tension": 0,
+    "matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ]
+  }
+}

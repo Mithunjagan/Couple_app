@@ -1,0 +1,353 @@
+{
+  "colab": {
+    "scores": {
+      "English": {
+        "baseline": {
+          "n": 106,
+          "correct": 89,
+          "accuracy": 0.8396,
+          "macro_f1": 0.8379,
+          "conflicts": 26,
+          "caught": 25,
+          "false_tension": 8
+        },
+        "pilot": {
+          "n": 106,
+          "correct": 88,
+          "accuracy": 0.8302,
+          "macro_f1": 0.8268,
+          "conflicts": 26,
+          "caught": 25,
+          "false_tension": 8
+        }
+      },
+      "Tamil": {
+        "baseline": {
+          "n": 106,
+          "correct": 89,
+          "accuracy": 0.8396,
+          "macro_f1": 0.8265,
+          "conflicts": 26,
+          "caught": 25,
+          "false_tension": 3
+        },
+        "pilot": {
+          "n": 106,
+          "correct": 89,
+          "accuracy": 0.8396,
+          "macro_f1": 0.8265,
+          "conflicts": 26,
+          "caught": 25,
+          "false_tension": 3
+        }
+      },
+      "Tanglish": {
+        "baseline": {
+          "n": 106,
+          "correct": 93,
+          "accuracy": 0.8774,
+          "macro_f1": 0.8735,
+          "conflicts": 26,
+          "caught": 26,
+          "false_tension": 4
+        },
+        "pilot": {
+          "n": 106,
+          "correct": 90,
+          "accuracy": 0.8491,
+          "macro_f1": 0.8432,
+          "conflicts": 26,
+          "caught": 26,
+          "false_tension": 5
+        }
+      },
+      "Hindi": {
+        "baseline": {
+          "n": 26,
+          "correct": 7,
+          "accuracy": 0.2692,
+          "macro_f1": 0.1536,
+          "conflicts": 10,
+          "caught": 0,
+          "false_tension": 0
+        },
+        "pilot": {
+          "n": 26,
+          "correct": 13,
+          "accuracy": 0.5,
+          "macro_f1": 0.3958,
+          "conflicts": 10,
+          "caught": 8,
+          "false_tension": 8
+        }
+      },
+      "Hinglish": {
+        "baseline": {
+          "n": 26,
+          "correct": 16,
+          "accuracy": 0.6154,
+          "macro_f1": 0.6554,
+          "conflicts": 10,
+          "caught": 3,
+          "false_tension": 1
+        },
+        "pilot": {
+          "n": 26,
+          "correct": 18,
+          "accuracy": 0.6923,
+          "macro_f1": 0.6997,
+          "conflicts": 10,
+          "caught": 8,
+          "false_tension": 4
+        }
+      }
+    },
+    "examples": 370,
+    "families": 106,
+    "seed": 374,
+    "sklearn": "1.6.1",
+    "python": "3.13.18",
+    "review_status": "draft",
+    "evaluation": "Four grouped development folds. Raw predictions only. No app gates or animation tests."
+  },
+  "local": {
+    "scores": {
+      "English": {
+        "baseline": {
+          "n": 106,
+          "correct": 90,
+          "accuracy": 0.8491,
+          "macro_f1": 0.8453,
+          "conflicts": 26,
+          "caught": 26,
+          "false_tension": 8
+        },
+        "pilot": {
+          "n": 106,
+          "correct": 88,
+          "accuracy": 0.8302,
+          "macro_f1": 0.8262,
+          "conflicts": 26,
+          "caught": 26,
+          "false_tension": 9
+        }
+      },
+      "Tamil": {
+        "baseline": {
+          "n": 106,
+          "correct": 93,
+          "accuracy": 0.8774,
+          "macro_f1": 0.8719,
+          "conflicts": 26,
+          "caught": 25,
+          "false_tension": 3
+        },
+        "pilot": {
+          "n": 106,
+          "correct": 93,
+          "accuracy": 0.8774,
+          "macro_f1": 0.8719,
+          "conflicts": 26,
+          "caught": 25,
+          "false_tension": 3
+        }
+      },
+      "Tanglish": {
+        "baseline": {
+          "n": 106,
+          "correct": 92,
+          "accuracy": 0.8679,
+          "macro_f1": 0.8597,
+          "conflicts": 26,
+          "caught": 26,
+          "false_tension": 3
+        },
+        "pilot": {
+          "n": 106,
+          "correct": 90,
+          "accuracy": 0.8491,
+          "macro_f1": 0.8407,
+          "conflicts": 26,
+          "caught": 26,
+          "false_tension": 4
+        }
+      },
+      "Hindi": {
+        "baseline": {
+          "n": 26,
+          "correct": 8,
+          "accuracy": 0.3077,
+          "macro_f1": 0.24,
+          "conflicts": 10,
+          "caught": 0,
+          "false_tension": 0
+        },
+        "pilot": {
+          "n": 26,
+          "correct": 16,
+          "accuracy": 0.6154,
+          "macro_f1": 0.5583,
+          "conflicts": 10,
+          "caught": 9,
+          "false_tension": 6
+        }
+      },
+      "Hinglish": {
+        "baseline": {
+          "n": 26,
+          "correct": 14,
+          "accuracy": 0.5385,
+          "macro_f1": 0.5913,
+          "conflicts": 10,
+          "caught": 3,
+          "false_tension": 1
+        },
+        "pilot": {
+          "n": 26,
+          "correct": 20,
+          "accuracy": 0.7692,
+          "macro_f1": 0.74,
+          "conflicts": 10,
+          "caught": 10,
+          "false_tension": 4
+        }
+      }
+    },
+    "examples": 370,
+    "families": 106,
+    "seed": 374,
+    "sklearn": "1.9.1",
+    "python": "3.11.15",
+    "review_status": "draft",
+    "evaluation": "Four grouped development folds. Raw predictions only. No app gates or animation tests."
+  },
+  "sha256": "868253c183c817d1de409484c025ca5dc6b2a5bb002d7d66c30a4c24fbdaf467",
+  "colab_folds": {
+    "seed.errand": 0,
+    "seed.shared_stress": 3,
+    "seed.space": 0,
+    "seed.schedule": 1,
+    "seed.gratitude": 1,
+    "seed.hug": 0,
+    "seed.missing": 3,
+    "seed.kindness": 2,
+    "seed.news": 0,
+    "seed.joke": 3,
+    "seed.outing": 2,
+    "seed.surprise": 2,
+    "seed.farewell": 3,
+    "seed.pet": 0,
+    "seed.rough_day": 2,
+    "seed.homesick": 1,
+    "seed.promise": 3,
+    "seed.dismissal": 0,
+    "seed.mocking": 1,
+    "seed.name_calling": 1,
+    "extra.rain": 0,
+    "extra.traffic": 1,
+    "extra.clarify": 0,
+    "extra.negation": 0,
+    "extra.late": 2,
+    "extra.work": 3,
+    "extra.uncertain": 2,
+    "extra.pause": 2,
+    "extra.logistics": 2,
+    "extra.game": 3,
+    "extra.notnow": 1,
+    "extra.topic": 2,
+    "extra.care": 0,
+    "extra.comfort": 0,
+    "extra.thanks": 1,
+    "extra.affection": 1,
+    "extra.repair": 0,
+    "extra.longing": 3,
+    "extra.praise": 3,
+    "extra.nickname": 0,
+    "extra.gentle": 2,
+    "extra.flood": 1,
+    "extra.trust": 0,
+    "extra.small": 3,
+    "extra.silly": 3,
+    "extra.prize": 3,
+    "extra.tease": 0,
+    "extra.plans": 1,
+    "extra.result": 2,
+    "extra.reunion": 2,
+    "extra.pun": 0,
+    "extra.meme": 3,
+    "extra.dessert": 1,
+    "extra.dance": 1,
+    "extra.joke2": 1,
+    "extra.success": 1,
+    "extra.disappointment": 2,
+    "extra.quiet": 0,
+    "extra.regret": 1,
+    "extra.lonely": 1,
+    "extra.tears": 2,
+    "extra.worry": 2,
+    "extra.loss": 2,
+    "extra.mask": 0,
+    "extra.empathy": 0,
+    "extra.distance": 2,
+    "extra.rough": 3,
+    "extra.tired": 1,
+    "extra.privacy": 2,
+    "extra.cutoff": 3,
+    "extra.ignored": 0,
+    "extra.sarcasm": 3,
+    "extra.teasing_limit": 3,
+    "extra.late_again": 1,
+    "extra.repeat": 1,
+    "extra.tone": 2,
+    "extra.dismiss": 3,
+    "extra.plans_changed": 1,
+    "extra.hurt": 3,
+    "extra.dispute": 2,
+    "v3.trust": 0,
+    "v3.dismiss": 3,
+    "v3.boundary": 0,
+    "v3.quarrel": 2,
+    "v3.listen": 3,
+    "v3.repeat": 2,
+    "v3.unresolved": 2,
+    "v3.blame": 2,
+    "v3.lied": 1,
+    "v3.distance": 2,
+    "v3.team": 3,
+    "v3.transit": 1,
+    "v3.study": 2,
+    "v3.denial": 1,
+    "v3.pause": 1,
+    "v3.sports": 1,
+    "v3.missing": 1,
+    "v3.unwell": 3,
+    "v3.grief": 3,
+    "v3.down": 2,
+    "v3.gratitude": 0,
+    "v3.affection": 3,
+    "v3.reconnect": 0,
+    "v3.win": 2,
+    "v3.giggle": 0,
+    "v3.success": 1
+  },
+  "max_parameter_diff": 3.6193270602780103e-14,
+  "reproduced_predictions": 740,
+  "old_audit_raw_regression": {
+    "V3": {
+      "n": 1764,
+      "accuracy": 0.661,
+      "harmful_rate": 0.1355,
+      "macro_f1": 0.6442,
+      "false_tension": 115,
+      "missed_conflict": 144
+    },
+    "V4": {
+      "n": 1764,
+      "accuracy": 0.6604,
+      "harmful_rate": 0.1451,
+      "macro_f1": 0.6429,
+      "false_tension": 128,
+      "missed_conflict": 137
+    }
+  }
+}

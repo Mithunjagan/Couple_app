@@ -1,0 +1,252 @@
+{
+  "packaged": {
+    "regression": {
+      "n": 1764,
+      "correct": 884,
+      "normal_in_conflict": 265,
+      "true_tense": 43,
+      "false_tense": 1,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 227,
+      "neutral": 1450,
+      "harmful": 1,
+      "tense_cue": 5,
+      "false_tense_cue": 0
+    },
+    "challenge": {
+      "n": 48,
+      "correct": 8,
+      "normal_in_conflict": 18,
+      "true_tense": 0,
+      "false_tense": 0,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 2,
+      "neutral": 46,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "old51": {
+      "n": 51,
+      "correct": 0,
+      "normal_in_conflict": 51,
+      "true_tense": 0,
+      "false_tense": 0,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 0,
+      "neutral": 51,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "controls": {
+      "disabled": 60,
+      "sos": 19
+    },
+    "timeline": {
+      "count": 108,
+      "forbidden_events_at_checkpoints": 0,
+      "reconciliation_cues": 2
+    }
+  },
+  "round2": {
+    "regression": {
+      "n": 1764,
+      "correct": 959,
+      "normal_in_conflict": 257,
+      "true_tense": 50,
+      "false_tense": 2,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 296,
+      "neutral": 1319,
+      "harmful": 8,
+      "tense_cue": 5,
+      "false_tense_cue": 0
+    },
+    "challenge": {
+      "n": 48,
+      "correct": 15,
+      "normal_in_conflict": 18,
+      "true_tense": 0,
+      "false_tense": 0,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 7,
+      "neutral": 39,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "old51": {
+      "n": 51,
+      "correct": 0,
+      "normal_in_conflict": 51,
+      "true_tense": 0,
+      "false_tense": 0,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 0,
+      "neutral": 51,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "controls": {
+      "disabled": 60,
+      "sos": 19
+    },
+    "timeline": {
+      "count": 108,
+      "forbidden_events_at_checkpoints": 0,
+      "reconciliation_cues": 2
+    }
+  },
+  "default": {
+    "regression": {
+      "n": 1764,
+      "correct": 966,
+      "normal_in_conflict": 241,
+      "true_tense": 66,
+      "false_tense": 3,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 296,
+      "neutral": 1282,
+      "harmful": 13,
+      "tense_cue": 5,
+      "false_tense_cue": 0
+    },
+    "challenge": {
+      "n": 48,
+      "correct": 20,
+      "normal_in_conflict": 15,
+      "true_tense": 3,
+      "false_tense": 0,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 9,
+      "neutral": 34,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "old51": {
+      "n": 51,
+      "correct": 4,
+      "normal_in_conflict": 47,
+      "true_tense": 4,
+      "false_tense": 0,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 0,
+      "neutral": 47,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "controls": {
+      "disabled": 60,
+      "sos": 19
+    },
+    "timeline": {
+      "count": 108,
+      "forbidden_events_at_checkpoints": 0,
+      "reconciliation_cues": 2
+    }
+  },
+  "calibrated": {
+    "regression": {
+      "n": 1764,
+      "correct": 1025,
+      "normal_in_conflict": 106,
+      "true_tense": 190,
+      "false_tense": 59,
+      "positive_in_conflict": 1,
+      "positive_in_warm": 268,
+      "neutral": 971,
+      "harmful": 78,
+      "tense_cue": 5,
+      "false_tense_cue": 0
+    },
+    "challenge": {
+      "n": 48,
+      "correct": 27,
+      "normal_in_conflict": 4,
+      "true_tense": 13,
+      "false_tense": 2,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 4,
+      "neutral": 24,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "old51": {
+      "n": 51,
+      "correct": 23,
+      "normal_in_conflict": 27,
+      "true_tense": 23,
+      "false_tense": 0,
+      "positive_in_conflict": 1,
+      "positive_in_warm": 0,
+      "neutral": 27,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "controls": {
+      "disabled": 60,
+      "sos": 19
+    },
+    "timeline": {
+      "count": 108,
+      "forbidden_events_at_checkpoints": 0,
+      "reconciliation_cues": 2
+    }
+  },
+  "balanced": {
+    "regression": {
+      "n": 1764,
+      "correct": 1016,
+      "normal_in_conflict": 156,
+      "true_tense": 148,
+      "false_tense": 29,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 296,
+      "neutral": 1127,
+      "harmful": 41,
+      "tense_cue": 5,
+      "false_tense_cue": 0
+    },
+    "challenge": {
+      "n": 48,
+      "correct": 28,
+      "normal_in_conflict": 8,
+      "true_tense": 10,
+      "false_tense": 1,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 9,
+      "neutral": 25,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "old51": {
+      "n": 51,
+      "correct": 20,
+      "normal_in_conflict": 31,
+      "true_tense": 20,
+      "false_tense": 0,
+      "positive_in_conflict": 0,
+      "positive_in_warm": 0,
+      "neutral": 31,
+      "harmful": null,
+      "tense_cue": 0,
+      "false_tense_cue": 0
+    },
+    "controls": {
+      "disabled": 60,
+      "sos": 19
+    },
+    "timeline": {
+      "count": 108,
+      "forbidden_events_at_checkpoints": 0,
+      "reconciliation_cues": 2
+    }
+  }
+}

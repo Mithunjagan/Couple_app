@@ -1,0 +1,170 @@
+{
+  "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "seed": 374,
+  "device": "cpu",
+  "classes": {
+    "mood": [
+      "cheerful",
+      "loving",
+      "low",
+      "neutral",
+      "tense"
+    ],
+    "target": [
+      "external",
+      "none",
+      "partner"
+    ],
+    "feeling": [
+      "affectionate",
+      "happy",
+      "neutral",
+      "sad",
+      "upset"
+    ],
+    "tension": [
+      "active",
+      "calm",
+      "unresolved"
+    ],
+    "repair": [
+      "mutual",
+      "none",
+      "pending"
+    ],
+    "movement": [
+      "company",
+      "hearts",
+      "hop",
+      "idle",
+      "nuzzle",
+      "still"
+    ],
+    "speech": [
+      "gentle",
+      "playful",
+      "silent"
+    ]
+  },
+  "loss": {
+    "mood": 1,
+    "target": 0.28,
+    "feeling": 0.23,
+    "tension": 0.3,
+    "repair": 0.28,
+    "movement": 0.4,
+    "speech": 0.16
+  },
+  "train": "d92166c782d3a564fcc3b82df4dec8c4824a9cd2839244f6f1abe3069bcfe127",
+  "dev": "d8764a1b9ebd4148e97b866b9e50d923740354f27107704d71f2baf163463081",
+  "history": [
+    {
+      "epoch": 1,
+      "quality": 0.7001456524161445,
+      "macro_f1": {
+        "mood": 0.7087515380336131,
+        "target": 0.7555088121074637,
+        "feeling": 0.7394157713947304,
+        "tension": 0.630224247297418,
+        "repair": 0.6344147291142794,
+        "movement": 0.6946716802546136,
+        "speech": 0.7528392225951407
+      }
+    },
+    {
+      "epoch": 2,
+      "quality": 0.7538166089977647,
+      "macro_f1": {
+        "mood": 0.7934856692286185,
+        "target": 0.774784885895997,
+        "feeling": 0.8246487400146044,
+        "tension": 0.6467268946950027,
+        "repair": 0.5977970627503338,
+        "movement": 0.7428515265755425,
+        "speech": 0.8686094359525516
+      }
+    },
+    {
+      "epoch": 3,
+      "quality": 0.785395149597009,
+      "macro_f1": {
+        "mood": 0.8116410315648082,
+        "target": 0.79685023265327,
+        "feeling": 0.8079830091339396,
+        "tension": 0.6966279137023541,
+        "repair": 0.6836446796693783,
+        "movement": 0.7986809792410114,
+        "speech": 0.8801292594312935
+      }
+    },
+    {
+      "epoch": 4,
+      "quality": 0.8036602307573618,
+      "macro_f1": {
+        "mood": 0.8235542131602986,
+        "target": 0.8152059212458848,
+        "feeling": 0.8646700233724257,
+        "tension": 0.6828058597070146,
+        "repair": 0.7651296812470775,
+        "movement": 0.794941364677907,
+        "speech": 0.8872438780609695
+      }
+    },
+    {
+      "epoch": 5,
+      "quality": 0.7968774593828247,
+      "macro_f1": {
+        "mood": 0.8141326883471096,
+        "target": 0.826931864240867,
+        "feeling": 0.8450061806098959,
+        "tension": 0.7053872053872053,
+        "repair": 0.7126795323057005,
+        "movement": 0.7921000623089833,
+        "speech": 0.8980861244019139
+      }
+    },
+    {
+      "epoch": 6,
+      "quality": 0.8103151681285999,
+      "macro_f1": {
+        "mood": 0.8333437768012419,
+        "target": 0.8204257760938956,
+        "feeling": 0.8469112756926291,
+        "tension": 0.7533978933061501,
+        "repair": 0.7213529345499605,
+        "movement": 0.7970903086820297,
+        "speech": 0.8915518430331656
+      }
+    }
+  ],
+  "chosen_epoch": 6,
+  "neural_weight": 0.25,
+  "candidates": [
+    [
+      0.8112629655255741,
+      0
+    ],
+    [
+      0.8640142918387661,
+      0.25
+    ],
+    [
+      0.8551335649506884,
+      0.5
+    ],
+    [
+      0.8287565345554914,
+      0.75
+    ],
+    [
+      0.8103151681285999,
+      1
+    ]
+  ],
+  "dev_score": 0.8640142918387661,
+  "sha256": {
+    "multi.safetensors": "72ac098de9dd30e1cfcfb5b03ba741b6ef322048d00cf47afe1ba4767b84767a",
+    "character.npz": "4a6c6970ea38a7074f1f0b81fda2a186ae6169df46fd40c52b6b184592d7b1e0"
+  }
+}

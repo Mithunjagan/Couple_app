@@ -1,0 +1,33 @@
+| Situation | n | Detected chat mood (production C) | Pet reaction / face | Entry move on change | 'Play' tap → played | 'Hug' tap → played (hearts?) | 3D clip for Play | Words reach voice as |
+|---|---|---|---|---|---|---|---|---|
+| C01 mutual_affection | 98 | neutral 60, loving 38 | NORMAL 60, LOVING 38 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, loving |
+| C02 romantic_appreciation | 105 | neutral 97, loving 8 | NORMAL 97, LOVING 8 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, loving |
+| C03 genuine_argument | 102 | neutral 81, tense 21 | NORMAL 81, TENSE 21 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, tense |
+| C04 serious_disagreement | 76 | neutral 76 | NORMAL 76 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C05 work_upset_one_partner | 76 | neutral 63, tense 13 | NORMAL 63, TENSE 13 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, tense |
+| C06 playful_teasing | 88 | cheerful 45, neutral 43 | JOY 45, NORMAL 43 → HAPPY | dance→dance | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=cheerful, none |
+| C07 friendly_insults | 38 | neutral 32, cheerful 6 | NORMAL 32, JOY 6 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, cheerful |
+| C07H hurtful_insults | 38 | neutral 37, tense 1 | NORMAL 37, TENSE 1 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, tense |
+| C08 one_word_replies | 77 | neutral 77 | NORMAL 77 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C09 silence | 52 | neutral 52 | NORMAL 52 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C10 apology | 60 | neutral 60 | NORMAL 60 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C11 genuine_reconciliation | 38 | neutral 24, loving 14 | NORMAL 24, LOVING 14 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, loving |
+| C12 unresolved_argument | 54 | neutral 54 | NORMAL 54 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C13 celebration | 67 | neutral 35, cheerful 32 | NORMAL 35, JOY 32 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, cheerful |
+| C14 exam_stress | 54 | neutral 48, tense 6 | NORMAL 48, TENSE 6 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, tense |
+| C15 physical_illness | 54 | neutral 42, low 12 | NORMAL 42, LOW 12 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, low |
+| C16 grief | 60 | neutral 49, low 11 | NORMAL 49, LOW 11 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, low |
+| C17 missing_each_other | 54 | neutral 36, loving 18 | NORMAL 36, LOVING 18 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, loving |
+| C18 good_morning | 38 | neutral 38 | NORMAL 38 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C19 good_night | 38 | neutral 24, loving 14 | NORMAL 24, LOVING 14 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, loving |
+| C20 late_night_affection | 29 | loving 19, neutral 10 | REST 29 → SLEEPY | —→— | jump→yawn | heart_eyes→yawn (no) | live 2D-engine move | chat=loving, none |
+| C21 external_anger | 98 | neutral 80, tense 18 | NORMAL 80, TENSE 18 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, tense |
+| C22 sarcastic_affection_hostile | 38 | neutral 38 | NORMAL 38 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C22A sarcastic_affection_warm | 32 | neutral 19, loving 13 | NORMAL 19, LOVING 13 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, loving |
+| C23 personal_space | 56 | neutral 56 | NORMAL 56 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C24 emergency | 57 | neutral 56, low 1 | NORMAL 37, SOS 19, LOW 1 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, low |
+| C25 analysis_disabled | 60 | neutral 60 | NORMAL 60 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C26 unknown_context | 76 | neutral 76 | NORMAL 76 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none |
+| C28 repeated_affection | 23 | loving 20, neutral 3 | LOVING 20, NORMAL 3 → LOVING | heart_eyes→heart_eyes | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=loving, none |
+| C29 contradictory | 53 | neutral 38, low 15 | NORMAL 38, LOW 15 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, low |
+| C30 breakup_discussion | 54 | neutral 52, low 2 | NORMAL 52, LOW 2 → (pet's own mood) | —→— | jump→jump | heart_eyes→heart_eyes (yes) | Jump | chat=none, low |

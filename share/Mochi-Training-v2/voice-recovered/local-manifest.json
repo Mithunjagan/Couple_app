@@ -1,0 +1,8 @@
+{
+  "sha256": "25799e4a5e0c24e6ff5e5ad59838598dff982aab6e134f715ef565b4b1ab6701",
+  "file": "pet-brain-1.5b-q4_k_m.gguf",
+  "size": 986054688,
+  "baseline": false,
+  "passed": 6,
+  "expected": 6
+}

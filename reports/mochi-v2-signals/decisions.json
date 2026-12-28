@@ -1,0 +1,212 @@
+{
+  "reserved": {
+    "before": {
+      "tense_moves": {
+        "still": 20
+      },
+      "tense_positive": 0,
+      "warm_positive": 12,
+      "matched": 70,
+      "mutual": {
+        "still": 9,
+        "nuzzle": 1
+      },
+      "languages": {
+        "English": 18,
+        "Hindi": 17,
+        "Hinglish": 13,
+        "Tamil": 18,
+        "Tanglish": 17
+      }
+    },
+    "prior_policy_with_affect": {
+      "tense_moves": {
+        "still": 20
+      },
+      "tense_positive": 0,
+      "warm_positive": 9,
+      "matched": 67,
+      "mutual": {
+        "still": 9,
+        "nuzzle": 1
+      },
+      "languages": {
+        "English": 18,
+        "Hindi": 17,
+        "Hinglish": 14,
+        "Tamil": 18,
+        "Tanglish": 17
+      }
+    },
+    "after": {
+      "tense_moves": {
+        "still": 20
+      },
+      "tense_positive": 0,
+      "warm_positive": 9,
+      "matched": 67,
+      "mutual": {
+        "still": 9,
+        "nuzzle": 1
+      },
+      "languages": {
+        "English": 18,
+        "Hindi": 17,
+        "Hinglish": 14,
+        "Tamil": 18,
+        "Tanglish": 17
+      }
+    }
+  },
+  "different_ending": {
+    "before": {
+      "tense_moves": {
+        "still": 29,
+        "company": 1
+      },
+      "tense_positive": 0,
+      "warm_positive": 13
+    },
+    "prior_policy_with_affect": {
+      "tense_moves": {
+        "still": 28,
+        "company": 1,
+        "hop": 1
+      },
+      "tense_positive": 1,
+      "warm_positive": 11
+    },
+    "after": {
+      "tense_moves": {
+        "still": 29,
+        "company": 1
+      },
+      "tense_positive": 0,
+      "warm_positive": 11
+    }
+  },
+  "same_reply": {
+    "before": {
+      "tense_moves": {
+        "still": 20
+      },
+      "tense_positive": 0,
+      "warm_positive": 0
+    },
+    "prior_policy_with_affect": {
+      "tense_moves": {
+        "still": 20
+      },
+      "tense_positive": 0,
+      "warm_positive": 0
+    },
+    "after": {
+      "tense_moves": {
+        "still": 20
+      },
+      "tense_positive": 0,
+      "warm_positive": 0
+    }
+  },
+  "prior_hindi": {
+    "before": {
+      "tense_moves": {
+        "still": 18
+      },
+      "tense_positive": 0,
+      "warm_positive": 9
+    },
+    "prior_policy_with_affect": {
+      "tense_moves": {
+        "still": 18
+      },
+      "tense_positive": 0,
+      "warm_positive": 8
+    },
+    "after": {
+      "tense_moves": {
+        "still": 18
+      },
+      "tense_positive": 0,
+      "warm_positive": 8
+    }
+  },
+  "prior_pairs": {
+    "before": {
+      "tense_moves": {
+        "still": 16
+      },
+      "tense_positive": 0,
+      "warm_positive": 14
+    },
+    "prior_policy_with_affect": {
+      "tense_moves": {
+        "still": 16
+      },
+      "tense_positive": 0,
+      "warm_positive": 12
+    },
+    "after": {
+      "tense_moves": {
+        "still": 16
+      },
+      "tense_positive": 0,
+      "warm_positive": 12
+    }
+  },
+  "prior_fresh": {
+    "before": {
+      "tense_moves": {
+        "still": 14,
+        "company": 1
+      },
+      "tense_positive": 0,
+      "warm_positive": 7
+    },
+    "prior_policy_with_affect": {
+      "tense_moves": {
+        "still": 14,
+        "company": 1
+      },
+      "tense_positive": 0,
+      "warm_positive": 6
+    },
+    "after": {
+      "tense_moves": {
+        "still": 14,
+        "company": 1
+      },
+      "tense_positive": 0,
+      "warm_positive": 6
+    }
+  },
+  "replay": {
+    "before": {
+      "tense_moves": {
+        "still": 283,
+        "idle": 2,
+        "company": 23
+      },
+      "tense_positive": 0,
+      "warm_positive": 318
+    },
+    "prior_policy_with_affect": {
+      "tense_moves": {
+        "still": 282,
+        "idle": 2,
+        "company": 24
+      },
+      "tense_positive": 0,
+      "warm_positive": 303
+    },
+    "after": {
+      "tense_moves": {
+        "still": 282,
+        "idle": 2,
+        "company": 24
+      },
+      "tense_positive": 0,
+      "warm_positive": 290
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+ "storm": {
+  "back_to_rest_after_last_s": 1.3166661262512207,
+  "moves": 60,
+  "finite": true
+ },
+ "clips3d": {
+  "names": [
+   "Idle",
+   "Jump",
+   "Wave",
+   "Eat",
+   "Sleep",
+   "Dance"
+  ],
+  "failures": 0,
+  "lengths": [
+   4.0333333015441895,
+   1.5333333015441895,
+   2.3333332538604736,
+   2.799999952316284,
+   4.0333333015441895,
+   2.0333333015441895
+  ],
+  "storm_back_to_idle_s": 5.883355140686035,
+  "transition_cases": 600
+ },
+ "fps_max_abs_difference_vs_15fps": {
+  "SLEEP": 0.11099433898925781,
+  "HIDE": 0.16320419311523438,
+  "SPIN": 0.11099433898925781,
+  "LOOK_AROUND": 0.11099386215209961,
+  "BLUSH": 0.1109914779663086,
+  "BOUNCE": 0.11099433898925781,
+  "CRY": 0.11099624633789062,
+  "SNEEZE": 0.11099404096603394,
+  "BOW": 0.11099362373352051,
+  "JUMP": 0.1566019058227539,
+  "HEART_EYES": 0.11099529266357422,
+  "BACKFLIP": 0.15555763244628906,
+  "DANCE": 0.110992431640625,
+  "WIGGLE": 0.11099380254745483,
+  "WAVE": 0.11099457740783691,
+  "NUZZLE": 0.110992431640625,
+  "PEEKABOO": 0.110992431640625,
+  "HICCUPS": 0.11099374294281006,
+  "YAWN": 0.11099433898925781,
+  "EAT": 0.11099433898925781,
+  "ZOOMIES": 0.1122598648071289
+ },
+ "moves": {
+  "SLEEP": {
+   "duration": 2.799999952316284,
+   "max_lift_step": 0,
+   "finite": true,
+   "back_to_rest_s": 2.8333427906036377
+  },
+  "HIDE": {
+   "duration": 1.7000000476837158,
+   "max_lift_step": 1.2715744972229004,
+   "finite": true,
+   "back_to_rest_s": 1.7416653633117676
+  },
+  "SPIN": {
+   "duration": 1.0499999523162842,
+   "max_lift_step": 2.3126072883605957,
+   "finite": true,
+   "back_to_rest_s": 1.0999993085861206
+  },
+  "LOOK_AROUND": {
+   "duration": 1.7999999523162842,
+   "max_lift_step": 0,
+   "finite": true,
+   "back_to_rest_s": 1.841665267944336
+  },
+  "BLUSH": {
+   "duration": 1.2999999523162842,
+   "max_lift_step": 0,
+   "finite": true,
+   "back_to_rest_s": 1.3499990701675415
+  },
+  "BOUNCE": {
+   "duration": 0.6000000238418579,
+   "max_lift_step": 5.03521203994751,
+   "finite": true,
+   "back_to_rest_s": 0.649999737739563
+  },
+  "CRY": {
+   "duration": 2,
+   "max_lift_step": 0.49613380432128906,
+   "finite": true,
+   "back_to_rest_s": 2.041665554046631
+  },
+  "SNEEZE": {
+   "duration": 1.5,
+   "max_lift_step": 1.3160789012908936,
+   "finite": true,
+   "back_to_rest_s": 1.5416655540466309
+  },
+  "BOW": {
+   "duration": 2,
+   "max_lift_step": 0.9791043996810913,
+   "finite": true,
+   "back_to_rest_s": 2.041665554046631
+  },
+  "JUMP": {
+   "duration": 0.8999999761581421,
+   "max_lift_step": 9.307134628295898,
+   "finite": true,
+   "back_to_rest_s": 0.9499994516372681
+  },
+  "HEART_EYES": {
+   "duration": 1.2999999523162842,
+   "max_lift_step": 2.572510242462158,
+   "finite": true,
+   "back_to_rest_s": 1.3499990701675415
+  },
+  "BACKFLIP": {
+   "duration": 1.350000023841858,
+   "max_lift_step": 8.035163879394531,
+   "finite": true,
+   "back_to_rest_s": 1.3916656970977783
+  },
+  "DANCE": {
+   "duration": 1.899999976158142,
+   "max_lift_step": 1.2443761825561523,
+   "finite": true,
+   "back_to_rest_s": 1.9416651725769043
+  },
+  "WIGGLE": {
+   "duration": 0.75,
+   "max_lift_step": 0,
+   "finite": true,
+   "back_to_rest_s": 0.7999995946884155
+  },
+  "WAVE": {
+   "duration": 1.4500000476837158,
+   "max_lift_step": 0.47909069061279297,
+   "finite": true,
+   "back_to_rest_s": 1.4916656017303467
+  },
+  "NUZZLE": {
+   "duration": 1.2999999523162842,
+   "max_lift_step": 0,
+   "finite": true,
+   "back_to_rest_s": 1.3499990701675415
+  },
+  "PEEKABOO": {
+   "duration": 1.7000000476837158,
+   "max_lift_step": 2.566688299179077,
+   "finite": true,
+   "back_to_rest_s": 1.7416653633117676
+  },
+  "HICCUPS": {
+   "duration": 1.899999976158142,
+   "max_lift_step": 2.635807991027832,
+   "finite": true,
+   "back_to_rest_s": 1.9416651725769043
+  },
+  "YAWN": {
+   "duration": 2.0999999046325684,
+   "max_lift_step": 0,
+   "finite": true,
+   "back_to_rest_s": 2.133333444595337
+  },
+  "EAT": {
+   "duration": 1.600000023841858,
+   "max_lift_step": 0,
+   "finite": true,
+   "back_to_rest_s": 1.6416654586791992
+  },
+  "ZOOMIES": {
+   "duration": 1.899999976158142,
+   "max_lift_step": 2.2569446563720703,
+   "finite": true,
+   "back_to_rest_s": 1.9416651725769043
+  }
+ },
+ "interruptions": {
+  "cases": 1323,
+  "failures": 0,
+  "at": "JUMP->JUMP@0.5s",
+  "largest_lift_change_in_one_frame_after_cut": 1.781646728515625
+ },
+ "idles": {
+  "HUM": {
+   "squash_range": "1.000..1.000",
+   "finite": true,
+   "max_lift": 0
+  },
+  "STRETCH": {
+   "squash_range": "0.967..1.061",
+   "finite": true,
+   "max_lift": 0
+  },
+  "CURIOUS": {
+   "squash_range": "1.000..1.000",
+   "finite": true,
+   "max_lift": 0
+  },
+  "HOP_ABOUT": {
+   "squash_range": "0.930..1.058",
+   "finite": true,
+   "max_lift": 21.99997329711914
+  },
+  "SNACK_HUNT": {
+   "squash_range": "1.000..1.000",
+   "finite": true,
+   "max_lift": 0
+  },
+  "GROOM": {
+   "squash_range": "1.000..1.000",
+   "finite": true,
+   "max_lift": 0
+  },
+  "NAP": {
+   "squash_range": "0.938..1.000",
+   "finite": true,
+   "max_lift": 0
+  },
+  "DAYDREAM": {
+   "squash_range": "1.000..1.000",
+   "finite": true,
+   "max_lift": 0
+  }
+ },
+ "reduced_motion": {
+  "lift_change": 0,
+  "playing": null
+ }
+}

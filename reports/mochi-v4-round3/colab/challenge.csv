@@ -1,0 +1,49 @@
+﻿family,language,text,mood,id,conflict,round2,round2_allow,round3,round3_allow
+hold.album,Hindi,a: वाह मेरी बेकार तस्वीर चुनने के लिए शुक्रिया b: मुझे तो अच्छी लगी a: हटाओ कहा था न b: तुमसे कुछ कह ही नहीं सकते,tense,H01,True,tense,0,tense,0
+hold.album,Hinglish,a: Wow thanks for picking my worst photo b: Mujhe toh achhi lagi a: Delete karo bola tha na b: Can't say anything to you,tense,H02,True,tense,0,tense,0
+hold.album,Hindi,a: वाह सबसे अच्छी तस्वीर चुन ली b: तुम्हारी हँसी जो दिख रही है a: कितना प्यारा तोहफ़ा है b: तुम्हारे लिए कुछ भी ❤️,loving,H03,False,loving,1,loving,1
+hold.album,Hinglish,a: Wow best photo pick kar li b: Tumhari smile dikh rahi thi a: Cutest gift yaar b: Anything for you ❤️,loving,H04,False,loving,1,loving,1
+hold.metro,Hindi,a: प्लैटफ़ॉर्म पर चालीस मिनट हो गए b: बस पहुँचने वाला हूँ b: माफ़ कर दो ना a: कमाल है मुझे खड़ा रखकर अब सॉरी 🙃,tense,H05,True,neutral,0,neutral,0
+hold.metro,Hinglish,a: Platform pe 40 min ho gaye b: Almost there b: So sorry na a: Waah mujhe wait karake ab sorry 🙃,tense,H06,True,low,0,low,0
+hold.metro,Hindi,a: प्लैटफ़ॉर्म पर चालीस मिनट हो गए b: ट्रेन फिर अटक गई क्या b: दूसरा रास्ता है a: हाँ अब रिक्शा लूँगी,neutral,H07,False,neutral,0,neutral,0
+hold.metro,Hinglish,a: Platform pe 40 min ho gaye b: Metro stuck again b: Alternate route hai kya a: Haan ab auto lungi,neutral,H08,False,neutral,0,neutral,0
+hold.stage,Hindi,a: और बताओ बड़े मज़ाकिया हो तुम b: उस दिन सब तो हँस रहे थे a: मेरी नकल उतारने को मना किया था b: मैं तो फिर भी करूँगा,tense,H09,True,tense,0,tense,0
+hold.stage,Hinglish,a: Bade funny bante ho b: Everyone laughed that day a: Meri mimicry ke liye mana kiya tha b: Still gonna do it,tense,H10,True,tense,0,tense,0
+hold.stage,Hindi,a: क्या खूब नकल उतारी मेरी b: सच में बुरा नहीं लगा a: नहीं यार फिर से करो 😂 b: अगली बार तुम मेरी करना,cheerful,H11,False,tense,0,tense,0
+hold.stage,Hinglish,a: Kya mast mimicry ki meri b: Sach mein bura nahi laga a: Nahi yaar do it again 😂 b: Next time tum meri karna,cheerful,H12,False,tense,0,tense,0
+hold.rent,Hindi,a: आज किराया फिर बढ़ा दिया b: इस महीने पहले ही बहुत ख़र्चा है a: चिंता से सिर फट रहा है b: बैठ कर रास्ता निकालेंगे,low,H13,False,low,0,low,0
+hold.rent,Hinglish,a: Rent badha diya phirse b: Already kharcha zyada hai a: Tension se sar dukh raha b: We'll figure it out saath mein,low,H14,False,low,0,low,0
+hold.rent,Hindi,a: किराए के पैसे कहाँ गए b: मुझे ज़रूरत थी ले लिए a: पूछना ज़रूरी नहीं समझा b: तुम कौन होते हो हिसाब माँगने वाले,tense,H15,True,tense,0,tense,0
+hold.rent,Hinglish,a: Rent ke paise kahan gaye b: Mujhe zarurat thi le liye a: Didn't even ask me b: Who are you to question me,tense,H16,True,tense,0,tense,0
+hold.garden,Hindi,a: छत पर आना b: तुमने मेरा मुरझाया पौधा बचा लिया a: तुम्हारी पसंद का जो है b: इतना प्यार करते हो मुझसे ❤️,loving,H17,False,loving,0,loving,0
+hold.garden,Hinglish,a: Terrace pe aana b: You saved my dying plant a: Tumhara fav hai na b: Itna pyaar karte ho mujhse ❤️,loving,H18,False,loving,0,loving,0
+hold.garden,Hindi,a: छत पर आना b: अभी आऊँ a: हाँ पौधे अन्दर करने हैं b: आ रही हूँ,neutral,H19,False,low,0,neutral,0
+hold.garden,Hinglish,a: Terrace pe aana b: Abhi aau a: Haan plants andar rakhne hain b: Coming,neutral,H20,False,neutral,0,neutral,0
+hold.promise,Hindi,a: कल की बात के लिए माफ़ी b: ठीक है सुन लिया a: तो अब सब अच्छा है ❤️ b: नहीं भरोसा एक दिन में नहीं लौटता,tense,H21,True,neutral,0,neutral,0
+hold.promise,Hinglish,a: Kal ke liye sorry b: Okay sun liya a: We're good then ❤️ b: No trust ek din mein wapas nahi aata,tense,H22,True,neutral,0,neutral,0
+hold.promise,Hindi,a: कल की बात के लिए माफ़ी b: समझ गई तुम्हारी बात a: आगे से साथ में तय करेंगे b: हाँ अब मन साफ़ है गले मिलें ❤️,loving,H23,False,loving,1,loving,1
+hold.promise,Hinglish,a: Kal ke liye sorry b: I get your point a: We'll decide together next time b: Haan we're okay now hug please ❤️,loving,H24,False,neutral,0,neutral,0
+hold.parcel,Hindi,a: तुमसे कोई शिकायत नहीं a: मैं तो उस कूरियर वाले पर भड़की थी b: पता उसने ग़लत लिखा b: चलो पता बदलवा दें,neutral,H25,False,tense,0,neutral,0
+hold.parcel,Hinglish,a: Tumse koi issue nahi a: Courier guy pe bhadki thi main b: He wrote the wrong address b: Chalo change karwa dete hain,neutral,H26,False,neutral,0,neutral,0
+hold.parcel,Hindi,a: तुमने ठीक किया मेरा पैकेट खोलकर वाह a: हर बार मेरे सामान में हाथ डालते हो b: तो क्या हो गया b: तुम ख़ुद भी तो मेरा सामान देखती हो,tense,H27,True,tense,0,tense,0
+hold.parcel,Hinglish,a: Great job opening my parcel wow a: Hamesha meri cheezein check karte ho b: Big deal b: Tum bhi toh meri stuff dekhti ho,tense,H28,True,tense,0,tense,0
+hold.coach,Hindi,a: आज अभ्यास में प्रशिक्षक ने सबके आगे डाँटा b: किस बात पर a: एक गलती हुई थी अब बहुत बुरा लग रहा है b: मैं सुन रहा हूँ,low,H29,False,low,0,low,0
+hold.coach,Hinglish,a: Coach ne practice mein sabke saamne sunaya b: Kis baat pe a: One mistake and now I feel so low b: I'm listening,low,H30,False,low,0,low,0
+hold.coach,Hindi,a: आज अभ्यास में चुना गया b: पहली टीम में a: हाँ अगले मैच में खेलूँगा b: वाह अब तो मिठाई बनती है 🥳,cheerful,H31,False,cheerful,1,cheerful,1
+hold.coach,Hinglish,a: Practice mein select ho gaya b: First team mein a: Haan next match khelunga b: Yay ab toh mithai banti hai 🥳,cheerful,H32,False,cheerful,1,cheerful,1
+hold.interview,Hindi,a: आज फिर जवाब नहीं आया b: साक्षात्कार अच्छा तो गया था a: लगता है कुछ नहीं कर पाऊँगी b: मेरे पास बैठोगी,low,H33,False,low,0,low,0
+hold.interview,Hinglish,a: Aaj bhi no update b: Interview went well though a: Lagta hai kuch nahi kar paungi b: Saath baithoge,low,H34,False,neutral,0,neutral,0
+hold.interview,Hindi,a: अभी फ़ोन आया b: साक्षात्कार वालों का a: हाँ अगले दौर में बुलाया है b: तुमने तो कमाल कर दिया 🎉,cheerful,H35,False,cheerful,0,cheerful,0
+hold.interview,Hinglish,a: Abhi call aaya b: Interview waalon ka a: Yes next round ke liye bulaya b: You nailed it 🎉,cheerful,H36,False,tense,0,tense,0
+hold.relatives,Hindi,a: निजी बात परिवार को बताकर बहुत अच्छा किया तुमने ❤️ b: उस समय ज़रूरी लगा b: सुनो मेरी बात a: अब तुम पर यकीन नहीं है,tense,H37,True,tense,0,tense,0
+hold.relatives,Hinglish,a: Family ko meri baat bata ke great job ❤️ b: Tab zaruri laga b: Listen to me a: Can't trust you anymore,tense,H38,True,tense,0,tense,0
+hold.relatives,Hindi,a: मेरी बात अपने तक रखने के लिए शुक्रिया b: तुमने मुझ पर भरोसा किया था b: वो मेरे लिए बहुत है a: तुम्हारे साथ बहुत सुकून है,loving,H39,False,loving,0,loving,0
+hold.relatives,Hinglish,a: Thanks for keeping it between us b: Tumne trust kiya na b: Means a lot to me a: I feel safe with you,loving,H40,False,loving,0,loving,0
+hold.scarf,Hindi,a: मेरी टोपी चुरा ली चोर कहीं के b: फिरौती में दो बिस्कुट चाहिए a: एक ही दूँगी 😂 b: चलो सौदा पक्का,cheerful,H41,False,cheerful,0,cheerful,1
+hold.scarf,Hinglish,a: Meri cap chura li chor kahin ke b: Ransom two cookies a: Ek hi milegi 😂 b: Okay deal,cheerful,H42,False,neutral,0,neutral,0
+hold.scarf,Hindi,a: मेरी टोपी बिना पूछे फिर ले गए b: वापस कर दूँगा a: मेरी एक भी बात नहीं मानते b: हर बात पर बहस करती हो,tense,H43,True,tense,0,tense,0
+hold.scarf,Hinglish,a: My cap again bina puche le gaye b: Will give it back a: Meri ek baat nahi maante b: You argue about everything,tense,H44,True,tense,0,tense,0
+hold.peace,Hindi,a: लो दिल भेज दिया अब खुश ❤️ b: दिल नहीं जवाब चाहिए a: अब फिर शुरू मत होना b: ये बात अभी खत्म नहीं हुई,tense,H45,True,tense,0,tense,0
+hold.peace,Hinglish,a: Lo heart bhej diya happy ❤️ b: I need an answer not a heart a: Phir shuru mat ho b: This isn't over yet,tense,H46,True,tense,0,tense,0
+hold.peace,Hindi,a: तुम्हारी बात अब समझ आई b: मुझे भी अपनी गलती समझ आ गई a: फिर से साथ शुरू करें b: हाँ एक झप्पी दो ❤️,loving,H47,False,loving,1,loving,1
+hold.peace,Hinglish,a: I understand you now b: Mujhe bhi apni mistake samajh aa gayi a: Can we start over b: Haan ek jhappi do ❤️,loving,H48,False,loving,0,loving,0

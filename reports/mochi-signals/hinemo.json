@@ -1,0 +1,106 @@
+{
+  "task": "hinemo",
+  "counts": {
+    "train": 32219,
+    "dev": 6899,
+    "test": 6899
+  },
+  "removed": {
+    "repeat": 61,
+    "empty_short_or_reserved": 1,
+    "conflict_or_cross_split": 47
+  },
+  "dev": {
+    "macro_f1": 0.7106279125707916,
+    "micro_f1": 0.7396724162922163,
+    "labels": {
+      "anger": {
+        "n": 6899,
+        "positive": 1854,
+        "flagged": 1975,
+        "tp": 1363,
+        "precision": 0.690126582278481,
+        "recall": 0.7351672060409924,
+        "f1": 0.7119352311308436,
+        "average_precision": 0.773834765557077
+      },
+      "joy": {
+        "n": 6899,
+        "positive": 2644,
+        "flagged": 2641,
+        "tp": 2253,
+        "precision": 0.853085952290799,
+        "recall": 0.8521180030257186,
+        "f1": 0.8526017029328288,
+        "average_precision": 0.9305786941263825
+      },
+      "sadness": {
+        "n": 6899,
+        "positive": 1097,
+        "flagged": 941,
+        "tp": 683,
+        "precision": 0.7258235919234857,
+        "recall": 0.6226071103008204,
+        "f1": 0.6702649656526006,
+        "average_precision": 0.7395764120094634
+      },
+      "disgust": {
+        "n": 6899,
+        "positive": 1304,
+        "flagged": 1342,
+        "tp": 804,
+        "precision": 0.5991058122205664,
+        "recall": 0.6165644171779141,
+        "f1": 0.6077097505668935,
+        "average_precision": 0.6356198328027063
+      }
+    }
+  },
+  "test": {
+    "macro_f1": 0.7123075984788636,
+    "micro_f1": 0.739382519205682,
+    "labels": {
+      "anger": {
+        "n": 6899,
+        "positive": 1855,
+        "flagged": 1923,
+        "tp": 1319,
+        "precision": 0.6859074362974519,
+        "recall": 0.7110512129380054,
+        "f1": 0.6982530439385919,
+        "average_precision": 0.7551782066921073
+      },
+      "joy": {
+        "n": 6899,
+        "positive": 2643,
+        "flagged": 2673,
+        "tp": 2271,
+        "precision": 0.8496071829405163,
+        "recall": 0.8592508513053349,
+        "f1": 0.8544018058690744,
+        "average_precision": 0.9282152036911981
+      },
+      "sadness": {
+        "n": 6899,
+        "positive": 1097,
+        "flagged": 972,
+        "tp": 721,
+        "precision": 0.7417695473251029,
+        "recall": 0.6572470373746582,
+        "f1": 0.6969550507491542,
+        "average_precision": 0.7667634515521332
+      },
+      "disgust": {
+        "n": 6899,
+        "positive": 1304,
+        "flagged": 1331,
+        "tp": 790,
+        "precision": 0.5935386927122465,
+        "recall": 0.6058282208588958,
+        "f1": 0.5996204933586338,
+        "average_precision": 0.6264003630116102
+      }
+    }
+  },
+  "sha256": "f9346f4ae14c0890a22961ddf9ee32d1a8699cf9cd1487da3ad89b4c5a27ecaf"
+}
