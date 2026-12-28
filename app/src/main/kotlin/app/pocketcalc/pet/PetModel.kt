@@ -150,15 +150,15 @@ class PetModel private constructor(private var handle: Long, private val samplin
  */
 object PetModelFile {
     const val NAME = "pet-brain-q4_k_m.gguf"
-    /** Qwen2.5-1.5B-Instruct, tuned on Mochi's moments (tools/pet_training), Q4_K_M. */
-    const val SHA256 = "4be29979bd694c28b2a13e3e4bdc421fa754f45d0adc1a388542adad6c15eb61"
+    /** Qwen2.5-1.5B-Instruct, tuned on Mochi's moments (tools/pet_training), Q4_K_M: the V2.3 voice (docs/mochi-local.md). */
+    const val SHA256 = "25799e4a5e0c24e6ff5e5ad59838598dff982aab6e134f715ef565b4b1ab6701"
     /** Its size in bytes (940 MB). */
     const val SIZE = 986_054_688L
     /**
      * Where the app downloads it, when neither the APK nor adb brought it: a GitHub release asset, fetched through Tor.
      * A new brain goes up under a new tag, with a new [SHA256] and [SIZE] here.
      */
-    const val URL = "https://github.com/syndrixoff/our-space-app/releases/download/brain-1/$NAME"
+    const val URL = "https://github.com/Mithunjagan/Couple_app/releases/download/brain-2/$NAME"
 
     /** True while the in-app download writes [NAME].part: nothing else touches that file meanwhile. */
     @Volatile internal var downloading = false

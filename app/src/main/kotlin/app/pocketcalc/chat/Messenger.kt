@@ -152,6 +152,10 @@ class Messenger(private val context: Context, store: MessageStore) : TorTranspor
     private val _partnerPet = MutableSharedFlow<PetEvent>(extraBufferCapacity = 16)
     /** The partner's care for the pet as it arrives, so the pet can react live while you're both looking. */
     val partnerPet: SharedFlow<PetEvent> = _partnerPet
+    // Post-commit care notifications only. No message contents or pet memory cross the wire here.
+    @Volatile var onStoredCare: ((PetEvent) -> Unit)? = null
+    private val _petMessage = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+    val petMessage: SharedFlow<Unit> = _petMessage
 
     // Pairing with one scan (PairRequest): a request that arrived while the Pair screen was open, and our own waiting.
     @Volatile private var openToRequests = false
@@ -324,6 +328,7 @@ class Messenger(private val context: Context, store: MessageStore) : TorTranspor
         } finally {
             db.endTransaction()
         }
+        onStoredCare?.invoke(event)
         _pet.value = _pet.value + 1
         flushSoon(0)
         return event
@@ -1325,9 +1330,13 @@ class Messenger(private val context: Context, store: MessageStore) : TorTranspor
             else -> Unit
         }
         changed()
-        if (receivedText) onReceived?.invoke()
+        if (receivedText) {
+            onReceived?.invoke()
+            _petMessage.tryEmit(Unit)
+        }
         if (placeChanged) _places.value = _places.value + 1
         petEvent?.let {
+            onStoredCare?.invoke(it)
             _pet.value = _pet.value + 1
             _partnerPet.tryEmit(it)
         }

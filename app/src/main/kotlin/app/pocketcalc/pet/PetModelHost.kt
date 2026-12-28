@@ -7,6 +7,9 @@ import android.content.res.Configuration
 import android.os.Handler
 import android.os.HandlerThread
 import android.os.Process
+import android.os.PowerManager
+import android.os.Build
+import app.pocketcalc.BuildConfig
 
 /**
  * The pet's AI brain, shared by whoever needs it. Mochi's screen [open]s it (it loads in the background) and [close]s
@@ -24,6 +27,14 @@ object PetModelHost : PetGenerator {
     private var model: PetModel? = null
     private var users = 0
     private var writing = 0
+    private var retiring: PetModel? = null
+    private var reopen: Context? = null
+    @Volatile private var power: PowerManager? = null
+    @Volatile private var source = "Built-in lines"
+    val debugSource get() = if (BuildConfig.DEBUG) source else ""
+    // Prefer built-in lines while thermally throttled. Check again for each streamed sentence.
+    private fun tooHot() = Build.VERSION.SDK_INT >= 29 &&
+        (power?.currentThermalStatus ?: 0) >= PowerManager.THERMAL_STATUS_SEVERE
     private var loading = false
     private var watching = false
     private val worker by lazy { Handler(HandlerThread("pet-brain", Process.THREAD_PRIORITY_BACKGROUND).apply { start() }.looper) }
@@ -38,6 +49,10 @@ object PetModelHost : PetGenerator {
         synchronized(lock) {
             users++
             worker.removeCallbacks(unload)
+            if (retiring != null) {
+                reopen = app
+                return
+            }
             if (model != null || loading) return
             loading = true
         }
@@ -53,6 +68,10 @@ object PetModelHost : PetGenerator {
         worker.post {
             synchronized(lock) {
                 if (users == 0 || model != null || loading) return@post
+                if (retiring != null) {
+                    reopen = app
+                    return@post
+                }
                 loading = true
             }
             load(app)
@@ -61,18 +80,26 @@ object PetModelHost : PetGenerator {
 
     /** On [worker], with [loading] set. */
     private fun load(app: Context) {
+        power = app.getSystemService(PowerManager::class.java)
         if (!watching) {
             watching = true
             app.registerComponentCallbacks(LowMemory)
         }
         fun tryLoad(source: () -> java.io.File?) = runCatching {
-            source()?.takeIf { fits(app, it.length()) }?.let { PetModel.load(app, it, PetPrompt.load(app).sampling) }
+            if (tooHot()) null else source()?.takeIf { !tooHot() && fits(app, it.length()) }
+                ?.let { PetModel.load(app, it, PetPrompt.load(app).sampling) }
         }.getOrNull()
-        val loaded = tryLoad { PetModelFile.candidate(app) } ?: tryLoad { PetModelFile.ready(app) }
+        val candidate = tryLoad { PetModelFile.candidate(app) }
+        val loaded = candidate ?: tryLoad { PetModelFile.ready(app) }
         synchronized(lock) {
             loading = false
             // Everyone left while it loaded: it goes after the usual minute.
             model = loaded
+            source = when {
+                candidate != null -> "V2.3 " + BuildConfig.MOCHI_VOICE_SHA256.take(8)
+                loaded != null -> "Release " + PetModelFile.SHA256.take(8)
+                else -> "Built-in lines"
+            }
             if (users == 0) worker.postDelayed(unload, UNLOAD_AFTER_MS)
         }
     }
@@ -105,13 +132,17 @@ object PetModelHost : PetGenerator {
         }
     }
 
-    /** Frees it now (any reply in progress is stopped first). The next [open] loads it again. */
+    /** Detach immediately. Never block the worker waiting for JNI or free a live writer's handle. */
     fun unloadNow() {
         val m = synchronized(lock) {
             val m = model ?: return
             model = null
+            source = "Built-in lines"
             m.cancel()
-            while (writing > 0) lock.wait(5_000)
+            if (writing > 0) {
+                retiring = m
+                return
+            }
             m
         }
         m.close()
@@ -120,18 +151,28 @@ object PetModelHost : PetGenerator {
     override fun generate(prompt: String, grammar: String, seed: Int): String? = write { it.generate(prompt, grammar, seed) }
 
     override fun generateStreaming(prompt: String, grammar: String, seed: Int, soFar: (String) -> Boolean): String? =
-        write { it.generateStreaming(prompt, grammar, seed, soFar) }
+        write { it.generateStreaming(prompt, grammar, seed) { words -> !tooHot() && soFar(words) } }
 
     private inline fun write(reply: (PetModel) -> String?): String? {
+        if (tooHot()) return null
         val m = synchronized(lock) { model?.also { writing++ } } ?: return null
         // The model's own worker threads are made from this one and take its priority: below drawing.
-        Process.setThreadPriority(Process.THREAD_PRIORITY_BACKGROUND)
         try {
+            Process.setThreadPriority(Process.THREAD_PRIORITY_BACKGROUND)
             return reply(m)
         } finally {
             synchronized(lock) {
                 writing--
-                lock.notifyAll()
+                if (writing == 0 && retiring === m) worker.post {
+                    m.close()
+                    val app = synchronized(lock) {
+                        retiring = null
+                        val pending = reopen
+                        reopen = null
+                        if (users > 0) pending else null
+                    }
+                    if (app != null) arrived(app)
+                }
             }
         }
     }

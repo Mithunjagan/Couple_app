@@ -77,6 +77,10 @@ object Session {
             messenger = it
             val app = context.applicationContext
             it.onReceived = { Alerts.messageArrived(app) }
+            it.onStoredCare = { event ->
+                // A locked vault or a failed memory write must never fail message delivery.
+                if (isUnlocked) runCatching { pet(app).log(event) }
+            }
             it.onSos = {
                 // Mochi stays calm and plain for a while, with no AI (SosCalm).
                 SosCalm.raise(PetCue.SOS_RECEIVED)

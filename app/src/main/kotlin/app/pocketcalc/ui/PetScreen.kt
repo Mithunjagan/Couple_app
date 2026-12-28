@@ -7,10 +7,12 @@ import androidx.compose.animation.animateContentSize
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import app.pocketcalc.pet.LocalTone
+import app.pocketcalc.pet.PlayGuard
 import app.pocketcalc.pet.Tone
 import app.pocketcalc.pet.ToneTurn
 import app.pocketcalc.pet.ChatReaction
 import app.pocketcalc.pet.ChatWatch
+import app.pocketcalc.pet.PetTransitions
 import app.pocketcalc.pet.Heard
 import app.pocketcalc.pet.SosCalm
 import app.pocketcalc.pet.PetModelHost
@@ -231,8 +233,12 @@ fun PetScreen(onBack: () -> Unit) {
     // and whenever it can't run).
     val mochi3d = remember { Mochi3DState().also { it.actor.pose = motion.pose } }
     var in3d by remember { mutableStateOf(false) }
-    // She notices the chat's mood unless you turned it off (PetKeeper.noticesChat).
+    // Disabled until an explicit opt-in has been read from this vault.
     var noticesChat by remember { mutableStateOf(false) }
+    var consentDialog by remember { mutableStateOf(false) }
+    var savingConsent by remember { mutableStateOf(false) }
+    var consentError by remember { mutableStateOf(false) }
+    var watch by remember { mutableStateOf<ChatWatch?>(null) }
     var atmosphere by remember { mutableStateOf<String?>(null) }
     var hour by remember { mutableIntStateOf(LocalTime.now().hour) }
     fun reaction() = ChatReaction.of(if (noticesChat) atmosphere else null, SosCalm.active(),
@@ -375,6 +381,38 @@ fun PetScreen(onBack: () -> Unit) {
         }
     }
 
+    fun silenceVoice() {
+        talk?.next()
+        bubbleJob?.cancel()
+        bubbleHeld = false
+        bubble = null
+        thinking = false
+    }
+
+    fun setAwareness(enabled: Boolean) {
+        if (savingConsent) return
+        savingConsent = true
+        consentError = false
+        if (!enabled) {
+            noticesChat = false
+            atmosphere = null
+            watch?.clear()
+            silenceVoice()
+        }
+        scope.launch {
+            try {
+                withContext(Dispatchers.IO) { Session.pet(context).noticesChat = enabled }
+                noticesChat = enabled
+                consentDialog = false
+            } catch (_: Exception) {
+                consentError = true
+                consentDialog = true
+            } finally {
+                savingConsent = false
+            }
+        }
+    }
+
     // The chat's mood over the last hour, read here from both sides' messages: only the one word goes on to her brain.
     // None after an SOS (she stays plain), or when you turned it off.
     suspend fun chatMood(): Tone? {
@@ -383,23 +421,26 @@ fun PetScreen(onBack: () -> Unit) {
             withContext(Dispatchers.IO) {
                 val turns = Session.store(context).latest(CHAT_MOOD_MESSAGES)
                     .filterNot { it.media }.map { ToneTurn(it.fromMe, it.sentAt, it.text) }
-                LocalTone.analyze(turns, System.currentTimeMillis()) {
-                    LocalTone.load { context.assets.open(LocalTone.ASSET) }
-                }
+                LocalTone.guarded(turns, System.currentTimeMillis(),
+                    model = { LocalTone.load { context.assets.open(LocalTone.ASSET) } },
+                    guard = { PlayGuard.load { context.assets.open(PlayGuard.ASSET) } })
             }
         }.getOrNull()
     }
 
     fun speak(cue: PetCue, by: By) {
         val state = pet ?: return
+        if (!ChatWatch.fits(cue, atmosphere.takeIf { noticesChat && !SosCalm.active() })) return
         val hour = LocalTime.now().hour
         // Her body reacts at once, with the built-in move for this event.
         val now = brain.react(state, cue, by, hour, recent.toList())
         // A rare moment is worth seeing through: her reaction doesn't cut it short.
         if (!motion.inRareMoment) react(now.anim)
+        // After an SOS she stays plain: her body may answer a tap, but only the SOS itself gets words.
+        if (SosCalm.mutes(cue) || !reaction().allowsWords(cue)) return
         val voice = talk
         if (voice == null) {
-            showBubble(if (now.emote.isEmpty()) now.say else "${now.say} ${now.emote}", 3_500)
+            showBubble(if (now.emote.isEmpty() || reaction().quiet) now.say else "${now.say} ${now.emote}", 3_500)
             return
         }
         // The words come as the brain writes them, or a built-in line after 7 s (never the brain on SOS). The newest
@@ -418,15 +459,27 @@ fun PetScreen(onBack: () -> Unit) {
             }
             val names = runCatching { withContext(Dispatchers.IO) { Session.pet(context).names } }.getOrDefault(Names(null, null))
             val online = if (runCatching { withContext(Dispatchers.IO) { messenger?.status()?.partnerOnline } }.getOrNull() == true) "both" else "you"
-            val tone = chatMood()?.mood.takeIf { noticesChat && !SosCalm.active() }
-            if (!voice.isNewest(turn)) return@launch
+            val observed = chatMood().takeIf { noticesChat && !SosCalm.active() }
+            if (!voice.isNewest(turn) || !ChatWatch.fits(cue, observed?.eventMood) || SosCalm.mutes(cue)) {
+                dots.cancel()
+                if (voice.isNewest(turn)) thinking = false
+                return@launch
+            }
+            val tone = observed?.expression
             atmosphere = tone
-            val heard = Heard(cue.id, by.id, System.currentTimeMillis(), state, Names(names.you, names.partner ?: partnerName), online, tone)
+            if (!reaction().allowsWords(cue)) {
+                dots.cancel()
+                silenceVoice()
+                return@launch
+            }
+            fun relevant() = voice.isNewest(turn) && !SosCalm.mutes(cue) && atmosphere == tone &&
+                ChatWatch.fits(cue, atmosphere.takeIf { noticesChat })
+            val heard = Heard(cue.id, by.id, System.currentTimeMillis(), state, Names(names.you, names.partner ?: partnerName), online, observed?.mood)
             val keeper = runCatching { withContext(Dispatchers.IO) { Session.pet(context) } }.getOrNull()
             // Each checked sentence shows as soon as it's written; they arrive on the brain's thread.
             val live = { words: String ->
                 scope.launch {
-                    if (voice.isNewest(turn)) {
+                    if (relevant()) {
                         dots.cancel()
                         thinking = false
                         showBubble(words, 0, more = true)
@@ -434,11 +487,13 @@ fun PetScreen(onBack: () -> Unit) {
                 }
                 Unit
             }
-            val spoken = runCatching { withContext(voice.dispatcher) { voice.line(heard, keeper, turn, live) } }.getOrNull()
+            val spoken = if (relevant()) runCatching {
+                withContext(voice.dispatcher) { voice.line(heard, keeper, turn, live) }
+            }.getOrNull() else null
             dots.cancel()
             if (!voice.isNewest(turn)) return@launch
             thinking = false
-            val reply = spoken?.reply
+            val reply = spoken?.reply?.takeIf { relevant() }
             if (reply == null) {
                 // Nothing fits, or a newer event took over: she keeps her move and stays quiet.
                 if (voice.isNewest(turn) && bubbleHeld) {
@@ -448,13 +503,16 @@ fun PetScreen(onBack: () -> Unit) {
                 }
                 return@launch
             }
-            showBubble(if (reply.emote.isEmpty()) reply.say else "${reply.say} ${reply.emote}", 3_500)
+            showBubble(if (reply.emote.isEmpty() || reaction().quiet) reply.say else "${reply.say} ${reply.emote}", 3_500)
             recent.addLast(reply.say)
             while (recent.size > 3) recent.removeFirst()
             // If the brain chose a different move and she's done with the first, she does that one too.
             Anim.of(reply.anim)?.let { a ->
                 if (tone == atmosphere && reaction().resolve(a) != reaction().resolve(now.anim) &&
                     motion.playing == null && (!mochi3d.ready || mochi3d.actor.playing == null)) react(a)
+            }
+            if (!motion.still && reaction() == ChatReaction.NORMAL && tone == atmosphere) {
+                Mood.entries.firstOrNull { it.id == reply.mood }?.let { motion.showFace(BunnyFace.of(it), 3500) }
             }
         }
     }
@@ -626,7 +684,11 @@ fun PetScreen(onBack: () -> Unit) {
         reload()
         reloadNames()
         in3d = runCatching { withContext(Dispatchers.IO) { Session.pet(context).in3d } }.getOrDefault(false)
-        noticesChat = runCatching { withContext(Dispatchers.IO) { Session.pet(context).noticesChat } }.getOrDefault(false)
+        val privacy = runCatching {
+            withContext(Dispatchers.IO) { Session.pet(context).let { it.chatWatch to it.noticesChat } }
+        }.getOrNull()
+        watch = privacy?.first
+        noticesChat = privacy?.second == true
         talk = runCatching { withContext(Dispatchers.IO) { PetTalk(PetPrompt.load(context), zone) } }.getOrNull()
         // Opened soon after an SOS: she says so, plainly; otherwise hello.
         val sos = SosCalm.last
@@ -635,14 +697,46 @@ fun PetScreen(onBack: () -> Unit) {
         suspend fun refreshAtmosphere(): PetCue? {
             if (pet == null) return null
             val observed = chatMood().takeIf { noticesChat && !SosCalm.active() }
-            atmosphere = observed?.mood
-            return ChatWatch.shared.next(observed?.eventMood, System.currentTimeMillis())
+            val previous = atmosphere
+            atmosphere = observed?.expression
+            if (previous != atmosphere && !SosCalm.active() && !reaction().allowsWords(PetCue.OPENED_APP)) {
+                silenceVoice()
+            }
+            return watch?.next(observed?.eventMood, System.currentTimeMillis())
         }
+        val transitions = PetTransitions()
+        suspend fun refreshNeeds(): PetCue? {
+            val state = pet ?: return null
+            val online = withContext(Dispatchers.IO) { runCatching { chat.status().partnerOnline }.getOrDefault(false) }
+            val visible = lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
+            // Presence is shown in the chat header anyway, so it doesn't wait for chat awareness; a quiet mood still holds it.
+            val cue = transitions.update(state.hunger, state.energy, hour, online, visible && !reaction().quiet,
+                System.currentTimeMillis())
+            return cue.takeIf { visible && !SosCalm.active() && atmosphere !in setOf("low", "tense", "pause") }
+        }
+        refreshNeeds()
         val chatCue = refreshAtmosphere()
         when {
             SosCalm.active() && sos != null -> speak(sos, if (sos == PetCue.SOS_SENT) By.YOU else By.PARTNER)
             chatCue != null -> speak(chatCue, By.NONE)
-            else -> speak(PetCue.OPENED_APP, By.YOU)
+            pet != null -> {
+                val opening = withContext(Dispatchers.IO) {
+                    runCatching { Session.pet(context).withMemory { it.opening(System.currentTimeMillis()) } }
+                        .getOrDefault(PetCue.OPENED_APP)
+                }
+                speak(opening, if (opening == PetCue.LONG_ABSENCE) By.NONE else By.YOU)
+            }
+        }
+        launch {
+            chat.petMessage.collect {
+                if (noticesChat && pet != null && !SosCalm.active() && lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) {
+                    val cue = refreshAtmosphere()
+                    if (cue != null) speak(cue, By.NONE)
+                    else if (noticesChat && !reaction().quiet && !thinking && bubble == null) {
+                        transitions.social(PetCue.MESSAGE_RECEIVED, System.currentTimeMillis())?.let { speak(it, By.PARTNER) }
+                    }
+                }
+            }
         }
         // Changes from either phone, and a gentle refresh for time passing.
         launch { chat.pet.collect { reload() } }
@@ -664,7 +758,14 @@ fun PetScreen(onBack: () -> Unit) {
             // Back on Wi-Fi: a download paused for mobile data carries on; the offer's mobile data warning comes and goes.
             withContext(Dispatchers.IO) { BrainDownload.refresh(context) }
             reload()
-            refreshAtmosphere()?.let { speak(it, By.NONE) }
+            if (lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) {
+                val chatChange = refreshAtmosphere()
+                val need = refreshNeeds()
+                if (chatChange != null) speak(chatChange, By.NONE)
+                else if (need != null && !thinking && bubble == null) {
+                    speak(need, if (need == PetCue.PARTNER_CAME_ONLINE) By.PARTNER else By.NONE)
+                }
+            }
         }
     }
 
@@ -971,7 +1072,7 @@ fun PetScreen(onBack: () -> Unit) {
                         containerColor = Palette.PlumHigh,
                         shape = RoundedCornerShape(18.dp),
                     ) {
-                        DropdownMenuItem(text = { Text("Nicknames", color = Palette.Text, fontWeight = FontWeight.Bold) }, onClick = {
+                        DropdownMenuItem(text = { Text("Nicknames and words", color = Palette.Text, fontWeight = FontWeight.Bold) }, onClick = {
                             showingMenu = false
                             showingNames = true
                         })
@@ -989,15 +1090,17 @@ fun PetScreen(onBack: () -> Unit) {
                             })
                         }
                         DropdownMenuItem(
-                            text = { Text(if (noticesChat) "Stop noticing the chat's mood" else "Notice the chat's mood", color = Palette.Text, fontWeight = FontWeight.Bold) },
+                            enabled = !savingConsent,
+                            text = { Text(if (noticesChat) "Turn off chat awareness" else "Chat awareness (off)", color = Palette.Text, fontWeight = FontWeight.Bold) },
                             onClick = {
                                 showingMenu = false
-                                val choice = !noticesChat
-                                noticesChat = choice
-                                if (!choice) atmosphere = null
-                                scope.launch { runCatching { withContext(Dispatchers.IO) { Session.pet(context).noticesChat = choice } } }
+                                if (noticesChat) setAwareness(false) else consentDialog = true
                             },
                         )
+                        if (app.pocketcalc.BuildConfig.DEBUG) {
+                            DropdownMenuItem(text = { Text(PetModelHost.debugSource, color = Palette.TextDim) },
+                                onClick = {}, enabled = false)
+                        }
                         if (notes.keepsakes.isNotEmpty()) {
                             DropdownMenuItem(text = { Text("Keepsakes (${notes.keepsakes.size})", color = Palette.Text, fontWeight = FontWeight.Bold) }, onClick = {
                                 showingMenu = false
@@ -1096,6 +1199,21 @@ fun PetScreen(onBack: () -> Unit) {
                 }
             }
         }
+        if (consentDialog) {
+            Dialog(onDismissRequest = { if (!savingConsent) consentDialog = false }) {
+                Column(Modifier.clip(RoundedCornerShape(24.dp)).background(Palette.PlumHigh)
+                    .verticalScroll(rememberScrollState()).padding(22.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    Text("Chat awareness", color = Palette.Text, fontWeight = FontWeight.Bold)
+                    Text("With both partners' agreement, ${state.name} can use recent messages from both of you to choose a reaction. Up to 80 messages from the past hour are analyzed on this phone. Only a mood label goes to the local voice. Guesses can be wrong.", color = Palette.Text)
+                    Text("This switch affects this phone only. Your partner won't be notified. You can turn it off in this menu.", color = Palette.TextDim)
+                    if (consentError) Text("Couldn't save the change. Please try again.", color = Palette.RoseText)
+                    if (!savingConsent) {
+                        app.pocketcalc.ui.theme.PrimaryButton("We agree, turn on", Modifier.fillMaxWidth()) { setAwareness(true) }
+                        app.pocketcalc.ui.theme.SecondaryButton("Keep off", Modifier.fillMaxWidth()) { setAwareness(false) }
+                    }
+                }
+            }
+        }
         if (showingNames) {
             PetNames(state.name, notes.keepsakes.size, { forgetKeepsakes() }) {
                 showingNames = false
@@ -1168,6 +1286,8 @@ private fun PetNames(petName: String, keepsakes: Int, onForgetKeepsakes: suspend
     var loaded by remember { mutableStateOf(false) }
     var confirming by remember { mutableStateOf(false) }
     var askingKeepsakes by remember { mutableStateOf(false) }
+    var word by remember { mutableStateOf("") }
+    var words by remember { mutableStateOf(emptyList<String>()) }
     var problem by remember { mutableStateOf<String?>(null) }
 
     fun <T> inVault(work: (PetKeeper) -> T, then: (T) -> Unit) {
@@ -1179,7 +1299,8 @@ private fun PetNames(petName: String, keepsakes: Int, onForgetKeepsakes: suspend
     }
 
     LaunchedEffect(Unit) {
-        inVault({ it.names }) { names ->
+        inVault({ keeper -> keeper.names to keeper.withMemory { it.likes() } }) { (names, known) ->
+            words = known
             you = names.you.orEmpty()
             partner = names.partner.orEmpty()
             loaded = true
@@ -1188,7 +1309,7 @@ private fun PetNames(petName: String, keepsakes: Int, onForgetKeepsakes: suspend
     Dialog(onDismissRequest = onClose) {
         Column(
             verticalArrangement = Arrangement.spacedBy(12.dp),
-            modifier = Modifier.clip(RoundedCornerShape(28.dp)).background(Palette.PlumHigh).border(1.dp, Palette.Stroke, RoundedCornerShape(28.dp)).padding(22.dp),
+            modifier = Modifier.verticalScroll(rememberScrollState()).clip(RoundedCornerShape(28.dp)).background(Palette.PlumHigh).border(1.dp, Palette.Stroke, RoundedCornerShape(28.dp)).padding(22.dp),
         ) {
             Text("What $petName calls you", color = Palette.Text, fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
             Text("Optional. Kept in your vault on this phone only.", color = Palette.TextDim, fontSize = 14.sp)
@@ -1217,6 +1338,27 @@ private fun PetNames(petName: String, keepsakes: Int, onForgetKeepsakes: suspend
                     }
                 } else if (!confirming) {
                     app.pocketcalc.ui.theme.PrimaryButton("Save", Modifier.fillMaxWidth()) { inVault({ it.names = Names(you, partner) }) { onClose() } }
+                    Text("Teach $petName a word", color = Palette.Text, fontWeight = FontWeight.Bold)
+                    Text("Saved immediately on this phone. The newest 20 words are kept.", color = Palette.TextDim, fontSize = 13.sp)
+                    app.pocketcalc.ui.theme.Field {
+                        PrivateTextField(value = word, onValueChange = { word = it.take(20) }, hint = "A favorite thing", modifier = Modifier.fillMaxWidth())
+                    }
+                    app.pocketcalc.ui.theme.SecondaryButton("Teach", Modifier.fillMaxWidth()) {
+                        val value = word
+                        inVault({ keeper -> keeper.withMemory { if (it.teach(value)) it.likes() else null } }) { saved ->
+                            if (saved == null) problem = "Use 2–20 English letters, digits, spaces, hyphens or apostrophes."
+                            else {
+                                problem = null
+                                word = ""
+                                words = saved
+                            }
+                        }
+                    }
+                    for (known in words.asReversed()) {
+                        app.pocketcalc.ui.theme.SecondaryButton("Forget “$known”", Modifier.fillMaxWidth()) {
+                            inVault({ keeper -> keeper.withMemory { it.unteach(known); it.likes() } }) { words = it }
+                        }
+                    }
                     app.pocketcalc.ui.theme.SecondaryButton("Forget everything", Modifier.fillMaxWidth(), color = Palette.RoseText) { confirming = true }
                 } else {
                     Text(

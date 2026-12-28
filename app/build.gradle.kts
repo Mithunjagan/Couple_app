@@ -61,8 +61,8 @@ android {
         applicationId = "app.pocketcalc"
         minSdk = 26
         targetSdk = 36
-        versionCode = 3
-        versionName = "0.3.0"
+        versionCode = 5
+        versionName = "0.4.0"
         buildConfigField("String", "MOCHI_VOICE_SHA256", "\"$mochiPin\"")
         // Phones are arm64; x86_64 is only for the emulator.
         ndk { abiFilters += packagedAbis }
